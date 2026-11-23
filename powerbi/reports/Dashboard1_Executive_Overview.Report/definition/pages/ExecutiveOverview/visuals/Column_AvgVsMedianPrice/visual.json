@@ -1,0 +1,94 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "Column_AvgVsMedianPrice",
+  "position": {
+    "x": 640,
+    "y": 442,
+    "z": 12000,
+    "height": 232,
+    "width": 624
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_property_type"
+                    }
+                  },
+                  "Property": "property_type_label"
+                }
+              },
+              "queryRef": "dim_property_type.property_type_label",
+              "nativeQueryRef": "property_type_label",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_type_summary"
+                    }
+                  },
+                  "Property": "avg_listing_price"
+                }
+              },
+              "queryRef": "fact_property_type_summary.avg_listing_price",
+              "nativeQueryRef": "avg_listing_price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_type_summary"
+                    }
+                  },
+                  "Property": "median_listing_price"
+                }
+              },
+              "queryRef": "fact_property_type_summary.median_listing_price",
+              "nativeQueryRef": "median_listing_price"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Average vs. Median Listing Price by Property Type'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_9",
+  "position": {
+    "x": 16,
+    "y": 188,
+    "z": 9000,
+    "height": 252,
+    "width": 430
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_model"
+                    }
+                  },
+                  "Property": "model_display_name"
+                }
+              },
+              "queryRef": "dim_model.model_display_name",
+              "nativeQueryRef": "model_display_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_model_leaderboard"
+                    }
+                  },
+                  "Property": "val_log_rmse"
+                }
+              },
+              "queryRef": "fact_model_leaderboard.val_log_rmse",
+              "nativeQueryRef": "val_log_rmse"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_model_leaderboard"
+                    }
+                  },
+                  "Property": "val_log_r2"
+                }
+              },
+              "queryRef": "fact_model_leaderboard.val_log_r2",
+              "nativeQueryRef": "val_log_r2"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_model_leaderboard"
+                    }
+                  },
+                  "Property": "val_dollar_mape"
+                }
+              },
+              "queryRef": "fact_model_leaderboard.val_dollar_mape",
+              "nativeQueryRef": "val_dollar_mape"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_model_leaderboard"
+                    }
+                  },
+                  "Property": "model_status"
+                }
+              },
+              "queryRef": "fact_model_leaderboard.model_status",
+              "nativeQueryRef": "model_status"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

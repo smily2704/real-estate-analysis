@@ -1,0 +1,81 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_10",
+  "position": {
+    "x": 456,
+    "y": 188,
+    "z": 10000,
+    "height": 252,
+    "width": 450
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_feature_importance"
+                    }
+                  },
+                  "Property": "feature_name"
+                }
+              },
+              "queryRef": "fact_feature_importance.feature_name",
+              "nativeQueryRef": "feature_name",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_feature_importance"
+                    }
+                  },
+                  "Property": "feature_category"
+                }
+              },
+              "queryRef": "fact_feature_importance.feature_category",
+              "nativeQueryRef": "feature_category",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_feature_importance"
+                    }
+                  },
+                  "Property": "importance_pct"
+                }
+              },
+              "queryRef": "fact_feature_importance.importance_pct",
+              "nativeQueryRef": "importance_pct"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

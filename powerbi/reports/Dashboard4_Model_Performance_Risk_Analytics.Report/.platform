@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Dashboard4_Model_Performance_Risk_Analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1273a8cc-aed3-4ac4-90a5-d5dc2080ec72"
+  }
+}

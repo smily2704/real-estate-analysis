@@ -1,0 +1,94 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_13",
+  "position": {
+    "x": 566,
+    "y": 450,
+    "z": 13,
+    "height": 220,
+    "width": 344
+  },
+  "visual": {
+    "visualType": "donutChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_geography"
+                    }
+                  },
+                  "Property": "is_metro_area"
+                }
+              },
+              "queryRef": "dim_geography.is_metro_area",
+              "nativeQueryRef": "is_metro_area",
+              "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "Geo City Average Listing Price"
+                }
+              },
+              "queryRef": "fact_city_summary.Geo City Average Listing Price",
+              "nativeQueryRef": "Geo City Average Listing Price"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "Geo City Portfolio Value"
+                }
+              },
+              "queryRef": "fact_city_summary.Geo City Portfolio Value",
+              "nativeQueryRef": "Geo City Portfolio Value"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "Geo City Listing Count"
+                }
+              },
+              "queryRef": "fact_city_summary.Geo City Listing Count",
+              "nativeQueryRef": "Geo City Listing Count"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

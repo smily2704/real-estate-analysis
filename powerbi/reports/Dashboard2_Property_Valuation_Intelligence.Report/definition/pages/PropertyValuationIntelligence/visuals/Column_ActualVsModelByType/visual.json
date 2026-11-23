@@ -1,0 +1,94 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "Column_ActualVsModelByType",
+  "position": {
+    "x": 854,
+    "y": 210,
+    "z": 12,
+    "height": 224,
+    "width": 410
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_property_type"
+                    }
+                  },
+                  "Property": "property_type_label"
+                }
+              },
+              "queryRef": "dim_property_type.property_type_label",
+              "nativeQueryRef": "property_type_label",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "Sample Average Actual Listing Price"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.Sample Average Actual Listing Price",
+              "nativeQueryRef": "Sample Average Actual Listing Price"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "Sample Average Smearing-Adjusted Model Estimate"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.Sample Average Smearing-Adjusted Model Estimate",
+              "nativeQueryRef": "Sample Average Smearing-Adjusted Model Estimate"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Actual Listing Price vs. Smeared Model Estimate by Type'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_12",
+  "position": {
+    "x": 16,
+    "y": 450,
+    "z": 12,
+    "height": 220,
+    "width": 540
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_metro_distance_gradient"
+                    }
+                  },
+                  "Property": "distance_band_label"
+                }
+              },
+              "queryRef": "fact_metro_distance_gradient.distance_band_label",
+              "nativeQueryRef": "distance_band_label",
+              "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_metro_distance_gradient"
+                    }
+                  },
+                  "Property": "avg_listing_price"
+                }
+              },
+              "queryRef": "fact_metro_distance_gradient.avg_listing_price",
+              "nativeQueryRef": "avg_listing_price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_metro_distance_gradient"
+                    }
+                  },
+                  "Property": "median_listing_price"
+                }
+              },
+              "queryRef": "fact_metro_distance_gradient.median_listing_price",
+              "nativeQueryRef": "median_listing_price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_metro_distance_gradient"
+                    }
+                  },
+                  "Property": "avg_price_per_sqft"
+                }
+              },
+              "queryRef": "fact_metro_distance_gradient.avg_price_per_sqft",
+              "nativeQueryRef": "avg_price_per_sqft"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_metro_distance_gradient"
+                    }
+                  },
+                  "Property": "total_portfolio_usd"
+                }
+              },
+              "queryRef": "fact_metro_distance_gradient.total_portfolio_usd",
+              "nativeQueryRef": "total_portfolio_usd"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_metro_distance_gradient"
+                    }
+                  },
+                  "Property": "listing_count"
+                }
+              },
+              "queryRef": "fact_metro_distance_gradient.listing_count",
+              "nativeQueryRef": "listing_count"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

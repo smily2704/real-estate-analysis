@@ -1,0 +1,105 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# PySpark / Hadoop / Java logs & checkpoints
+derby.log
+metastore_db/
+spark-warehouse/
+*.checkpoint
+checkpoint/
+_SUCCESS
+*.crc
+.sparkStaging/
+
+# -------------------------------------------------------------
+# Large Datasets & Temp Files (Exceeds GitHub 100MB file limit)
+# -------------------------------------------------------------
+realestatedataset-texas-2026-09.csv
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/temp/*
+!data/temp/.gitkeep
+
+# -------------------------------------------------------------
+# Governed Power BI Data (ALLOW: essential for teammate to run reports!)
+# -------------------------------------------------------------
+!data/powerbi/
+!data/powerbi/*.csv
+!data/powerbi/*.json
+!data/powerbi/*.dax
+!data/powerbi/.gitkeep
+
+# -------------------------------------------------------------
+# Trained Models and Large Artifacts
+# -------------------------------------------------------------
+models/saved/*
+!models/saved/.gitkeep
+!models/saved/*_parameters.json
+*.pkl
+*.joblib
+*.h5
+*.model
+
+# -------------------------------------------------------------
+# Power BI User-specific and Local Cache Settings
+# -------------------------------------------------------------
+**/localSettings.json
+**/editorSettings.json
+**/cache.abf*
+*.tmp
+
+# -------------------------------------------------------------
+# Local Scratch & Temporary Diagnostic Scripts
+# -------------------------------------------------------------
+scratch/
+query
+apply_pagefile_as_admin.bat
+restore_pagefile_as_admin.bat
+launch_powerbi_setup.bat
+
+# Environment & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+*.log
+logs/*.log
+!logs/.gitkeep
+.env.local

@@ -1,0 +1,105 @@
+{
+  "split": "val",
+  "sample_count": 1007338,
+  "log_metrics": {
+    "mae": 0.3055,
+    "rmse": 0.48,
+    "r2": 0.6846
+  },
+  "dollar_metrics_naive": {
+    "mae": 115943.42,
+    "rmse": 795670.42,
+    "mape_pct": 39.38,
+    "actual_total_usd": 391641781935.0,
+    "predicted_total_usd": 348929419201.9,
+    "portfolio_coverage_pct": 89.09
+  },
+  "dollar_metrics_smeared": {
+    "smearing_factor": 1.135003,
+    "mae": 124467.24,
+    "rmse": 790779.45,
+    "mape_pct": 46.77,
+    "predicted_total_usd": 396035848135.49,
+    "portfolio_coverage_pct": 101.12
+  },
+  "model_name": "tree_decision_tree",
+  "model_title": "Decision Tree Regressor",
+  "model_family": "tree",
+  "feature_count": 47,
+  "hyperparameters": {
+    "maxBins": 64,
+    "maxDepth": 10,
+    "minInstancesPerNode": 20
+  },
+  "timing": {
+    "train_duration_sec": 219.51,
+    "smearing_calc_duration_sec": 26.36,
+    "val_eval_duration_sec": 28.89,
+    "total_duration_sec": 274.76
+  },
+  "memory": {
+    "ram_start_gb": 0.74,
+    "ram_end_gb": 0.89,
+    "ram_used_pct": 87.9
+  },
+  "tree_metadata": {
+    "depth": 10,
+    "num_nodes": 1877
+  },
+  "feature_importances": {
+    "sqft": 0.544337,
+    "property_type_idx": 0.108677,
+    "lot_sqft": 0.085125,
+    "dist_to_nearest_metro": 0.078419,
+    "top_city_idx": 0.028018,
+    "year_built": 0.018915,
+    "baths": 0.018086,
+    "county_listing_density": 0.014691,
+    "is_rural": 0.013177,
+    "lot_sqft_is_missing": 0.012086,
+    "dist_to_austin": 0.011941,
+    "year_built_is_missing": 0.011711,
+    "property_age": 0.007978,
+    "dist_to_dallas": 0.007976,
+    "sqft_is_missing": 0.007037,
+    "amenity_score": 0.004451,
+    "status_idx": 0.003881,
+    "lot_to_living_ratio": 0.003701,
+    "central_air_is_missing": 0.002822,
+    "dist_to_houston": 0.002403,
+    "hoa_fee": 0.001677,
+    "lng": 0.001644,
+    "baths_is_missing": 0.001605,
+    "bed_bath_ratio": 0.001432,
+    "total_rooms": 0.00143,
+    "beds_is_missing": 0.001381,
+    "lat": 0.001236,
+    "zip_listing_density": 0.000987,
+    "heating_type_idx": 0.0008,
+    "sqft_per_room": 0.000619,
+    "dist_to_san_antonio": 0.000514,
+    "central_air": 0.000465,
+    "fireplace": 0.000199,
+    "city_listing_density": 0.000163,
+    "garage": 0.000144,
+    "source_count": 0.000123,
+    "waterfront": 0.00011,
+    "hoa_fee_is_missing": 3e-05,
+    "garage_is_missing": 7e-06,
+    "beds": 1e-06,
+    "pool": 0.0,
+    "basement": 0.0,
+    "is_metro_area": 0.0,
+    "is_new_construction": 0.0,
+    "is_distressed_listing": 0.0,
+    "is_special_listing": 0.0,
+    "has_previous_sale": 0.0
+  },
+  "smearing_methodology": "Calibrated strictly on in-sample training residuals (N=8,072,998). Due to computational constraints on the 7.33 GB RAM system, out-of-fold cross-validation was not performed. In-sample residuals for non-linear tree models may exhibit slight optimistic bias, so the resulting smearing factor is documented as an empirical training estimate rather than an unbiased factor. Applied fixed training-derived smearing factor to validation predictions. Never calibrated on validation or test.",
+  "integrity_check": {
+    "test_dataset_accessed": false,
+    "test_records_evaluated": 0,
+    "train_records_used": 8072998,
+    "val_records_used": 1007338
+  }
+}

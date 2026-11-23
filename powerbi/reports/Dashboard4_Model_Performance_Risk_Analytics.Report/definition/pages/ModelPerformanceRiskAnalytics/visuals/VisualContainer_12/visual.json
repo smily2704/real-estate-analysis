@@ -1,0 +1,122 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_12",
+  "position": {
+    "x": 16,
+    "y": 446,
+    "z": 12000,
+    "height": 230,
+    "width": 710
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_subgroup_diagnostics"
+                    }
+                  },
+                  "Property": "subgroup_label"
+                }
+              },
+              "queryRef": "fact_subgroup_diagnostics.subgroup_label",
+              "nativeQueryRef": "subgroup_label",
+              "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_subgroup_diagnostics"
+                    }
+                  },
+                  "Property": "log_rmse"
+                }
+              },
+              "queryRef": "fact_subgroup_diagnostics.log_rmse",
+              "nativeQueryRef": "log_rmse"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_subgroup_diagnostics"
+                    }
+                  },
+                  "Property": "smeared_coverage_pct"
+                }
+              },
+              "queryRef": "fact_subgroup_diagnostics.smeared_coverage_pct",
+              "nativeQueryRef": "smeared_coverage_pct"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_subgroup_diagnostics"
+                    }
+                  },
+                  "Property": "record_count"
+                }
+              },
+              "queryRef": "fact_subgroup_diagnostics.record_count",
+              "nativeQueryRef": "record_count"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_subgroup_diagnostics"
+                    }
+                  },
+                  "Property": "actual_usd"
+                }
+              },
+              "queryRef": "fact_subgroup_diagnostics.actual_usd",
+              "nativeQueryRef": "actual_usd"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_subgroup_diagnostics"
+                    }
+                  },
+                  "Property": "naive_dollar_mape"
+                }
+              },
+              "queryRef": "fact_subgroup_diagnostics.naive_dollar_mape",
+              "nativeQueryRef": "naive_dollar_mape"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

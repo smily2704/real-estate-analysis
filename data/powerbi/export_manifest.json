@@ -1,0 +1,299 @@
+{
+  "pipeline_phase": "Phase 5B",
+  "export_timestamp": "2026-11-11T22:57:20+0530",
+  "total_files_exported": 15,
+  "total_export_size_mb": 20.68,
+  "certified_smearing_factor": 1.097178,
+  "files": [
+    {
+      "file_name": "fact_property_type_summary.csv",
+      "row_count": 8,
+      "column_count": 11,
+      "file_size_bytes": 1053,
+      "columns": [
+        "property_type_key",
+        "listing_count",
+        "market_share_pct",
+        "avg_listing_price",
+        "median_listing_price",
+        "avg_sqft",
+        "avg_price_per_sqft",
+        "total_portfolio_usd",
+        "naive_portfolio_usd",
+        "smeared_portfolio_usd",
+        "smeared_coverage_pct"
+      ],
+      "tier": "Tier 1 Fact",
+      "population_source": "Full Cleaned Dataset (10,088,402 records)"
+    },
+    {
+      "file_name": "fact_city_summary.csv",
+      "row_count": 1554,
+      "column_count": 11,
+      "file_size_bytes": 141051,
+      "columns": [
+        "city_name",
+        "county_fips",
+        "listing_count",
+        "market_share_pct",
+        "avg_listing_price",
+        "median_listing_price",
+        "avg_sqft",
+        "avg_price_per_sqft",
+        "dist_to_nearest_metro",
+        "total_portfolio_usd",
+        "smeared_portfolio_usd"
+      ],
+      "tier": "Tier 1 Fact",
+      "population_source": "Full Cleaned Dataset (10,088,402 records)"
+    },
+    {
+      "file_name": "fact_county_summary.csv",
+      "row_count": 365,
+      "column_count": 10,
+      "file_size_bytes": 25167,
+      "columns": [
+        "county_fips",
+        "county_name",
+        "listing_count",
+        "county_density_rank",
+        "market_share_pct",
+        "avg_listing_price",
+        "median_listing_price",
+        "avg_price_per_sqft",
+        "is_metro_county",
+        "total_portfolio_usd"
+      ],
+      "tier": "Tier 1 Fact",
+      "population_source": "Full Cleaned Dataset (10,088,402 records)"
+    },
+    {
+      "file_name": "fact_price_band_summary.csv",
+      "row_count": 5,
+      "column_count": 8,
+      "file_size_bytes": 602,
+      "columns": [
+        "price_band_key",
+        "price_band_label",
+        "listing_count",
+        "market_share_pct",
+        "total_portfolio_usd",
+        "naive_portfolio_usd",
+        "smeared_portfolio_usd",
+        "smeared_coverage_pct"
+      ],
+      "tier": "Tier 1 Fact",
+      "population_source": "Full Cleaned Dataset (10,088,402 records)"
+    },
+    {
+      "file_name": "fact_metro_distance_gradient.csv",
+      "row_count": 5,
+      "column_count": 8,
+      "file_size_bytes": 574,
+      "columns": [
+        "distance_band_key",
+        "distance_band_label",
+        "listing_count",
+        "market_share_pct",
+        "avg_listing_price",
+        "median_listing_price",
+        "avg_price_per_sqft",
+        "total_portfolio_usd"
+      ],
+      "tier": "Tier 1 Fact",
+      "population_source": "Full Cleaned Dataset (10,088,402 records)"
+    },
+    {
+      "file_name": "fact_model_leaderboard.csv",
+      "row_count": 7,
+      "column_count": 21,
+      "file_size_bytes": 1418,
+      "columns": [
+        "model_key",
+        "model_name",
+        "model_family",
+        "predictor_count",
+        "val_log_rmse",
+        "val_log_mae",
+        "val_log_r2",
+        "val_dollar_mae",
+        "val_dollar_rmse",
+        "val_dollar_mape",
+        "val_portfolio_coverage_pct",
+        "smearing_factor",
+        "smeared_coverage_pct",
+        "test_log_rmse",
+        "test_log_mae",
+        "test_log_r2",
+        "test_dollar_mae",
+        "test_dollar_rmse",
+        "test_dollar_mape",
+        "test_smeared_coverage_pct",
+        "model_status"
+      ],
+      "tier": "Tier 1 Fact",
+      "population_source": "GBT Model Artifacts / Governance"
+    },
+    {
+      "file_name": "fact_feature_importance.csv",
+      "row_count": 47,
+      "column_count": 5,
+      "file_size_bytes": 2647,
+      "columns": [
+        "feature_name",
+        "importance_rank",
+        "importance_weight",
+        "importance_pct",
+        "feature_category"
+      ],
+      "tier": "Tier 1 Fact",
+      "population_source": "GBT Model Artifacts / Governance"
+    },
+    {
+      "file_name": "fact_subgroup_diagnostics.csv",
+      "row_count": 28,
+      "column_count": 14,
+      "file_size_bytes": 3592,
+      "columns": [
+        "dimension_type",
+        "subgroup_label",
+        "record_count",
+        "pct_of_test",
+        "actual_usd",
+        "log_mae",
+        "log_rmse",
+        "naive_dollar_mae",
+        "naive_dollar_rmse",
+        "naive_dollar_mape",
+        "smeared_dollar_mae",
+        "smeared_dollar_rmse",
+        "smeared_dollar_mape",
+        "smeared_coverage_pct"
+      ],
+      "tier": "Tier 1 Fact",
+      "population_source": "Certified Phase 4 Holdout Evaluation (1,008,066 records)"
+    },
+    {
+      "file_name": "fact_property_valuation_sample.csv",
+      "row_count": 100000,
+      "column_count": 21,
+      "file_size_bytes": 21404838,
+      "columns": [
+        "property_id",
+        "parcel_apn",
+        "street_address",
+        "city_name",
+        "zip_code",
+        "county_fips",
+        "latitude",
+        "longitude",
+        "property_type_key",
+        "beds",
+        "baths",
+        "sqft",
+        "year_built",
+        "property_age",
+        "actual_price",
+        "predicted_price_naive",
+        "predicted_price_smeared",
+        "price_difference",
+        "valuation_deviation_pct",
+        "valuation_status_key",
+        "valuation_status_label"
+      ],
+      "tier": "Tier 2 Sample",
+      "population_source": "Curated 100,000-Property Sample from Full Cleaned Population"
+    },
+    {
+      "file_name": "dim_geography.csv",
+      "row_count": 1554,
+      "column_count": 7,
+      "file_size_bytes": 104517,
+      "columns": [
+        "city_name",
+        "county_fips",
+        "county_name",
+        "metro_region",
+        "is_metro_area",
+        "latitude",
+        "longitude"
+      ],
+      "tier": "Tier 3 Dimension",
+      "population_source": "Full Cleaned Dataset (10,088,402 records)"
+    },
+    {
+      "file_name": "dim_property_type.csv",
+      "row_count": 8,
+      "column_count": 4,
+      "file_size_bytes": 417,
+      "columns": [
+        "property_type_key",
+        "property_type_label",
+        "property_category",
+        "sort_order"
+      ],
+      "tier": "Tier 3 Dimension",
+      "population_source": "Conformed Domain Dimension"
+    },
+    {
+      "file_name": "dim_price_band.csv",
+      "row_count": 5,
+      "column_count": 5,
+      "file_size_bytes": 280,
+      "columns": [
+        "price_band_key",
+        "price_band_label",
+        "min_price",
+        "max_price",
+        "sort_order"
+      ],
+      "tier": "Tier 3 Dimension",
+      "population_source": "Conformed Domain Dimension"
+    },
+    {
+      "file_name": "dim_age_group.csv",
+      "row_count": 5,
+      "column_count": 5,
+      "file_size_bytes": 218,
+      "columns": [
+        "age_group_key",
+        "age_group_label",
+        "min_age",
+        "max_age",
+        "sort_order"
+      ],
+      "tier": "Tier 3 Dimension",
+      "population_source": "Conformed Domain Dimension"
+    },
+    {
+      "file_name": "dim_valuation_status.csv",
+      "row_count": 5,
+      "column_count": 5,
+      "file_size_bytes": 492,
+      "columns": [
+        "valuation_status_key",
+        "valuation_status_label",
+        "opportunity_class",
+        "color_hex",
+        "sort_order"
+      ],
+      "tier": "Tier 3 Dimension",
+      "population_source": "Conformed Domain Dimension"
+    },
+    {
+      "file_name": "dim_model.csv",
+      "row_count": 8,
+      "column_count": 5,
+      "file_size_bytes": 585,
+      "columns": [
+        "model_key",
+        "model_display_name",
+        "model_family",
+        "model_rank",
+        "is_champion"
+      ],
+      "tier": "Tier 3 Dimension",
+      "population_source": "GBT Model Artifacts / Governance"
+    }
+  ]
+}

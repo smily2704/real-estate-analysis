@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_7",
+  "position": {
+    "x": 766,
+    "y": 110,
+    "z": 7000,
+    "height": 72,
+    "width": 238
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_model_leaderboard"
+                    }
+                  },
+                  "Property": "Certified Test Dollar MAPE"
+                }
+              },
+              "queryRef": "fact_model_leaderboard.Certified Test Dollar MAPE",
+              "nativeQueryRef": "Certified Test Dollar MAPE"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

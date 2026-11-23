@@ -1,0 +1,6 @@
+age_group_key,age_group_label,min_age,max_age,sort_order
+age_1,1. Under 5 yrs (New),0,4,1
+age_2,2. 5 - 15 yrs,5,14,2
+age_3,3. 15 - 30 yrs,15,29,3
+age_4,4. 30 - 50 yrs,30,49,4
+age_5,5. 50+ yrs (Historic),50,200,5

@@ -1,0 +1,136 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "Bar_Top10Cities",
+  "position": {
+    "x": 16,
+    "y": 442,
+    "z": 11000,
+    "height": 232,
+    "width": 610
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "city_name"
+                }
+              },
+              "queryRef": "fact_city_summary.city_name",
+              "nativeQueryRef": "city_name",
+              "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "City Average Listing Price"
+                }
+              },
+              "queryRef": "fact_city_summary.City Average Listing Price",
+              "nativeQueryRef": "City Average Listing Price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "total_portfolio_usd"
+                }
+              },
+              "queryRef": "fact_city_summary.total_portfolio_usd",
+              "nativeQueryRef": "total_portfolio_usd"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "City Listing Count"
+                }
+              },
+              "queryRef": "fact_city_summary.City Listing Count",
+              "nativeQueryRef": "City Listing Count"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {}
+            }
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "concatenateLabels": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top 10 Texas Cities by Listing Count (with Avg Price)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

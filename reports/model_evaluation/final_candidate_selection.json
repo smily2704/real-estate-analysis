@@ -1,0 +1,169 @@
+{
+  "phase": "4C",
+  "selection_timestamp": "2026-11-11T00:30:00+05:30",
+  "objective": "Final candidate model selection based on comprehensive pre-test validation audit",
+  "candidate_selected": {
+    "model_name": "tree_gbt",
+    "title": "Gradient-Boosted Trees Regressor (GBT)",
+    "family": "tree",
+    "feature_count": 47,
+    "hyperparameters": {
+      "maxBins": 64,
+      "maxIter": 50,
+      "maxDepth": 6,
+      "stepSize": 0.1,
+      "subsamplingRate": 0.8
+    },
+    "tree_structure": {
+      "num_trees": 50,
+      "total_num_nodes": 6342,
+      "average_nodes_per_tree": 126.84,
+      "max_depth": 6
+    },
+    "validation_performance": {
+      "log_rmse": 0.4226,
+      "log_mae": 0.2552,
+      "log_r2": 0.7555,
+      "naive_dollar_mae": 97136.59,
+      "naive_dollar_rmse": 786471.85,
+      "naive_dollar_mape": 32.70,
+      "naive_portfolio_coverage_pct": 91.43,
+      "smearing_factor": 1.097178,
+      "smeared_dollar_mae": 103112.20,
+      "smeared_dollar_rmse": 785107.08,
+      "smeared_dollar_mape": 37.17,
+      "smeared_portfolio_coverage_pct": 100.31
+    },
+    "model_saved_path": "models/saved/tree_gbt",
+    "parameters_path": "models/saved/tree_gbt_parameters.json",
+    "metrics_path": "reports/model_evaluation/tree_gbt_val_metrics.json",
+    "reproducibility_audit": "VERIFIED_EXACT_MATCH"
+  },
+  "model_rankings_and_comparison": [
+    {
+      "rank": 1,
+      "model_name": "tree_gbt",
+      "title": "Gradient-Boosted Trees Regressor (GBT)",
+      "family": "tree",
+      "features": 47,
+      "log_rmse": 0.4226,
+      "log_mae": 0.2552,
+      "log_r2": 0.7555,
+      "naive_dollar_mae": 97136.59,
+      "smeared_dollar_mae": 103112.20,
+      "smearing_factor": 1.097178,
+      "smeared_coverage": 100.31,
+      "status": "SELECTED_FINAL_CANDIDATE"
+    },
+    {
+      "rank": 2,
+      "model_name": "tree_decision_tree",
+      "title": "Decision Tree Regressor",
+      "family": "tree",
+      "features": 47,
+      "log_rmse": 0.4800,
+      "log_mae": 0.3055,
+      "log_r2": 0.6846,
+      "naive_dollar_mae": 115943.42,
+      "smeared_dollar_mae": 124467.24,
+      "smearing_factor": 1.135003,
+      "smeared_coverage": 101.12,
+      "status": "BENCHMARK_RUNNER_UP"
+    },
+    {
+      "rank": 3,
+      "model_name": "linear_regression_ols",
+      "title": "Ordinary Least Squares Linear Regression",
+      "family": "linear",
+      "features": 57,
+      "log_rmse": 0.5772,
+      "log_mae": 0.3729,
+      "log_r2": 0.5439,
+      "naive_dollar_mae": 176876.04,
+      "smeared_dollar_mae": 4431512690.12,
+      "smearing_factor": 12047.700557,
+      "smeared_coverage": 1139925.05,
+      "status": "UNREGULARIZED_SMEARING_EXPLOSION"
+    },
+    {
+      "rank": 4,
+      "model_name": "linear_regression_ridge",
+      "title": "Ridge Regression (L2 Regularized)",
+      "family": "linear",
+      "features": 57,
+      "log_rmse": 0.5885,
+      "log_mae": 0.3840,
+      "log_r2": 0.5260,
+      "naive_dollar_mae": 165445.06,
+      "smeared_dollar_mae": 185608.43,
+      "smearing_factor": 1.214886,
+      "smeared_coverage": 106.78,
+      "status": "BEST_LINEAR_MODEL"
+    },
+    {
+      "rank": 5,
+      "model_name": "linear_regression_lasso",
+      "title": "Lasso Regression (L1 Regularized)",
+      "family": "linear",
+      "features": 57,
+      "log_rmse": 0.5908,
+      "log_mae": 0.3834,
+      "log_r2": 0.5222,
+      "naive_dollar_mae": 175702.43,
+      "smeared_dollar_mae": 198618.91,
+      "smearing_factor": 1.216339,
+      "smeared_coverage": 110.57,
+      "status": "SPARSE_LINEAR_MODEL_30_ACTIVE"
+    },
+    {
+      "rank": 6,
+      "model_name": "baseline_mean",
+      "title": "Baseline Constant Mean Predictor",
+      "family": "baseline",
+      "features": 0,
+      "log_rmse": 0.8547,
+      "log_mae": 0.6088,
+      "log_r2": 0.0000,
+      "naive_dollar_mae": 216361.38,
+      "smeared_dollar_mae": 238266.41,
+      "smearing_factor": 1.439483,
+      "smeared_coverage": 99.92,
+      "status": "MEAN_BASELINE"
+    },
+    {
+      "rank": 7,
+      "model_name": "baseline_median",
+      "title": "Baseline Constant Median Predictor",
+      "family": "baseline",
+      "features": 0,
+      "log_rmse": 0.8565,
+      "log_mae": 0.6069,
+      "log_r2": -0.0042,
+      "naive_dollar_mae": 215837.47,
+      "smeared_dollar_mae": null,
+      "smearing_factor": null,
+      "smeared_coverage": null,
+      "status": "MEDIAN_BASELINE"
+    }
+  ],
+  "random_forest_post_mortem": {
+    "status": "FAILED_OUT_OF_MEMORY",
+    "hyperparameters": {
+      "maxBins": 64,
+      "numTrees": 50,
+      "maxDepth": 12,
+      "subsamplingRate": 0.8
+    },
+    "failure_point": "Stage 24 (leaf-split search at depth 11-12)",
+    "exception": "java.lang.OutOfMemoryError: Java heap space",
+    "diagnosis": "Concurrent histogram bin allocation across 50 deep trees exceeded 4GB JVM heap (6.16e8 bins). Preserved per instructions without forcing retry."
+  },
+  "pretest_audit_summary": {
+    "feature_store_leakage": "ZERO_LEAKAGE_CONFIRMED",
+    "validation_target_integrity": "NO_ZEROS_NO_NEGATIVES_NO_NULLS",
+    "test_partition_status": "STRICTLY_SEALED_0_RECORDS_ACCESSED",
+    "gbt_reproducibility": "100_PERCENT_REPRODUCIBLE",
+    "smearing_validation_divergence": 0.002117
+  },
+  "readiness_for_phase4c_step2": true
+}

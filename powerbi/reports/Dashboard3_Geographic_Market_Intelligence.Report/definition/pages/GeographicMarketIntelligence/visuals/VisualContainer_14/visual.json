@@ -1,0 +1,94 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_14",
+  "position": {
+    "x": 920,
+    "y": 450,
+    "z": 14,
+    "height": 220,
+    "width": 344
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_county_summary"
+                    }
+                  },
+                  "Property": "county_name"
+                }
+              },
+              "queryRef": "fact_county_summary.county_name",
+              "nativeQueryRef": "county_name",
+              "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_county_summary"
+                    }
+                  },
+                  "Property": "Geo County Average Listing Price (TREATAS)"
+                }
+              },
+              "queryRef": "fact_county_summary.Geo County Average Listing Price (TREATAS)",
+              "nativeQueryRef": "Geo County Average Listing Price (TREATAS)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_county_summary"
+                    }
+                  },
+                  "Property": "Geo County Portfolio Value (TREATAS)"
+                }
+              },
+              "queryRef": "fact_county_summary.Geo County Portfolio Value (TREATAS)",
+              "nativeQueryRef": "Geo County Portfolio Value (TREATAS)"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_county_summary"
+                    }
+                  },
+                  "Property": "Geo County Listing Count (TREATAS)"
+                }
+              },
+              "queryRef": "fact_county_summary.Geo County Listing Count (TREATAS)",
+              "nativeQueryRef": "Geo County Listing Count (TREATAS)"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

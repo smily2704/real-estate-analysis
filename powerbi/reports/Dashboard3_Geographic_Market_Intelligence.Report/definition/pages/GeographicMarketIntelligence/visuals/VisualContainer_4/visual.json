@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_4",
+  "position": {
+    "x": 766,
+    "y": 70,
+    "z": 4,
+    "height": 78,
+    "width": 238
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "Geo City Average Listing Price"
+                }
+              },
+              "queryRef": "fact_city_summary.Geo City Average Listing Price",
+              "nativeQueryRef": "Geo City Average Listing Price"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

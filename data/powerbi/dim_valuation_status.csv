@@ -1,0 +1,6 @@
+valuation_status_key,valuation_status_label,opportunity_class,color_hex,sort_order
+undervalued_sig,Significantly Undervalued (> +25%),High Investment Opportunity,#2E7D32,1
+undervalued_mod,Moderately Undervalued (+10% to +25%),Attractive Value,#7CB342,2
+fair_value,Fairly Valued (-10% to +10%),Fair Market Value,#757575,3
+overvalued_mod,Moderately Overvalued (-25% to -10%),Premium Asking Price,#FFA000,4
+overvalued_sig,Significantly Overvalued (< -25%),High Risk / Overpriced,#C62828,5

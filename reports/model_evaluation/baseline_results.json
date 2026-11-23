@@ -1,0 +1,69 @@
+{
+  "status": "SUCCESS",
+  "phase": "Phase 4B - Step 1",
+  "task": "Baseline Models Training and Evaluation",
+  "training_baseline_values": {
+    "train_mean_log_price": 12.505719,
+    "train_median_log_price": 12.560244,
+    "exp_train_mean_log_price": 269876.21,
+    "exp_train_median_log_price": 284999.87,
+    "train_mean_dollar_price": 388482.29,
+    "train_median_dollar_price": 285000.0,
+    "calculation_duration_sec": 13.46
+  },
+  "mean_baseline_validation": {
+    "split": "val",
+    "sample_count": 1007338,
+    "log_metrics": {
+      "mae": 0.6088,
+      "rmse": 0.8547,
+      "r2": -0.0
+    },
+    "dollar_metrics_naive": {
+      "mae": 216361.38,
+      "rmse": 930760.66,
+      "mape_pct": 100.95,
+      "actual_total_usd": 391641781935.0,
+      "predicted_total_usd": 271856656408.92,
+      "portfolio_coverage_pct": 69.41
+    },
+    "dollar_metrics_smeared": {
+      "smearing_factor": 1.439483,
+      "mae": 238266.41,
+      "rmse": 923133.42,
+      "predicted_total_usd": 391332972909.17,
+      "portfolio_coverage_pct": 99.92
+    },
+    "eval_duration_sec": 5.61
+  },
+  "median_baseline_validation": {
+    "split": "val",
+    "sample_count": 1007338,
+    "log_metrics": {
+      "mae": 0.6069,
+      "rmse": 0.8565,
+      "r2": -0.0042
+    },
+    "dollar_metrics_naive": {
+      "mae": 215837.47,
+      "rmse": 928949.61,
+      "mape_pct": 106.41,
+      "actual_total_usd": 391641781935.0,
+      "predicted_total_usd": 287091198150.54,
+      "portfolio_coverage_pct": 73.3
+    },
+    "eval_duration_sec": 3.42
+  },
+  "execution_metadata": {
+    "total_duration_sec": 37.09,
+    "train_records_evaluated": 8072998,
+    "val_records_evaluated": 1007338,
+    "test_records_evaluated": 0,
+    "test_dataset_accessed": false,
+    "system_ram_total_gb": 7.33,
+    "system_ram_available_start_gb": 1.21,
+    "system_ram_available_end_gb": 0.62,
+    "spark_driver_memory": "4g",
+    "spark_executor_memory": "4g"
+  }
+}

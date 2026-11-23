@@ -1,0 +1,1555 @@
+city_name,county_fips,county_name,metro_region,is_metro_area,latitude,longitude
+Houston,48201,Harris,Houston Metro,1,29.781169,-95.43188
+San Antonio,48029,Bexar,San Antonio Metro,1,29.476255,-98.544564
+Austin,48453,Travis,Austin Metro,1,30.297285,-97.773383
+Dallas,48113,Dallas,Dallas-Fort Worth Metro,1,32.806837,-96.780042
+Fort Worth,48439,Tarrant,Dallas-Fort Worth Metro,1,32.766114,-97.344299
+El Paso,48141,El Paso,Border / Valley,1,31.79613,-106.362818
+Katy,48157,Fort Bend,Houston Metro,1,29.795241,-95.781638
+Spring,48201,Harris,Houston Metro,1,30.0979,-95.467804
+Corpus Christi,48355,Nueces,Central / Rural Texas,1,27.717939,-97.397697
+Arlington,48439,Tarrant,Dallas-Fort Worth Metro,1,32.692085,-97.126261
+Lubbock,48303,Lubbock,Panhandle / Plains,1,33.547515,-101.899666
+Laredo,48479,Webb,Border / Valley,1,27.526116,-99.468906
+Amarillo,48375,Potter,Panhandle / Plains,0,35.181494,-101.869004
+Conroe,48339,Montgomery,Houston Metro,1,30.283911,-95.426144
+Plano,48085,Collin,Dallas-Fort Worth Metro,1,33.053172,-96.745108
+Cypress,48201,Harris,Houston Metro,1,29.959043,-95.696767
+Richmond,48157,Fort Bend,Houston Metro,1,29.626941,-95.740715
+Humble,48201,Harris,Houston Metro,1,29.990343,-95.228726
+Garland,48113,Dallas,Dallas-Fort Worth Metro,1,32.906772,-96.632105
+Mckinney,48085,Collin,Dallas-Fort Worth Metro,1,33.199792,-96.674187
+Brownsville,48061,Cameron,Border / Valley,1,25.941988,-97.481847
+Odessa,48135,Ector,Panhandle / Plains,1,31.861101,-102.391796
+Frisco,48121,Denton,Dallas-Fort Worth Metro,1,33.150871,-96.826844
+New Braunfels,48091,Comal,San Antonio Metro,1,29.712561,-98.123379
+Tyler,48423,Smith,East Texas,1,32.3332,-95.298293
+Midland,48329,Midland,Panhandle / Plains,1,32.004985,-102.095292
+Georgetown,48491,Williamson,Austin Metro,1,30.66256,-97.713228
+Round Rock,48491,Williamson,Austin Metro,1,30.527852,-97.665433
+Sugar Land,48157,Fort Bend,Houston Metro,1,29.599052,-95.632453
+Mission,48215,Hidalgo,Border / Valley,1,26.246014,-98.336119
+Edinburg,48215,Hidalgo,Border / Valley,0,26.314456,-98.148721
+Killeen,48027,Bell,Central / Rural Texas,1,31.081677,-97.734598
+Irving,48113,Dallas,Dallas-Fort Worth Metro,1,32.850184,-96.965481
+Waco,48309,McLennan,Central / Rural Texas,1,31.564764,-97.153326
+Grand Prairie,48439,Tarrant,Dallas-Fort Worth Metro,1,32.692508,-97.019986
+Beaumont,48245,Jefferson,East Texas,0,30.071535,-94.159782
+Abilene,48441,Taylor,Panhandle / Plains,1,32.427102,-99.747841
+Leander,48491,Williamson,Austin Metro,1,30.559741,-97.874189
+Missouri City,48157,Fort Bend,Houston Metro,1,29.554941,-95.531286
+Pearland,48157,Fort Bend,Houston Metro,1,29.555139,-95.328447
+Mcallen,48215,Hidalgo,Border / Valley,1,26.235277,-98.239173
+San Angelo,48451,Tom Green,Central / Rural Texas,1,31.453007,-100.463145
+Tomball,48201,Harris,Houston Metro,1,30.070974,-95.609663
+Pflugerville,48453,Travis,Austin Metro,1,30.449431,-97.601187
+Denton,48121,Denton,Dallas-Fort Worth Metro,1,33.201652,-97.125715
+Montgomery,48339,Montgomery,Houston Metro,1,30.35625,-95.640444
+Baytown,48201,Harris,Houston Metro,1,29.777084,-94.959882
+Mesquite,48113,Dallas,Dallas-Fort Worth Metro,1,32.775342,-96.604246
+Cleveland,48291,Liberty,Houston Metro,1,30.281448,-95.058126
+Pasadena,48201,Harris,Houston Metro,1,29.675148,-95.178644
+Bryan,48041,Brazos,Central / Rural Texas,1,30.68358,-96.362905
+Longview,48183,Gregg,East Texas,0,32.510008,-94.742722
+Carrollton,48121,Denton,Dallas-Fort Worth Metro,1,33.000302,-96.889823
+Magnolia,48339,Montgomery,Houston Metro,1,30.186662,-95.683766
+Wichita Falls,48485,Wichita,Panhandle / Plains,1,33.890334,-98.522315
+Temple,48027,Bell,Central / Rural Texas,1,31.093749,-97.379839
+Victoria,48469,Victoria,Central / Rural Texas,0,28.82033,-97.013948
+Harlingen,48061,Cameron,Border / Valley,0,26.195587,-97.714624
+College Station,48041,Brazos,Central / Rural Texas,1,30.579207,-96.298901
+League City,48167,Galveston,Houston Metro,1,29.499857,-95.093613
+Weatherford,48367,Parker,Dallas-Fort Worth Metro,1,32.761448,-97.791825
+Allen,48085,Collin,Dallas-Fort Worth Metro,1,33.104432,-96.666377
+Granbury,48221,Hood,Central / Rural Texas,1,32.433226,-97.747955
+Kyle,48209,Hays,Austin Metro,1,29.997662,-97.845127
+Galveston,48167,Galveston,Houston Metro,1,29.255934,-94.862279
+Richardson,48113,Dallas,Dallas-Fort Worth Metro,1,32.967585,-96.713609
+Boerne,48259,Kendall,San Antonio Metro,1,29.783749,-98.686298
+Lufkin,48005,Angelina,Central / Rural Texas,1,31.33353,-94.733606
+Seguin,48187,Guadalupe,San Antonio Metro,1,29.563953,-97.96975
+Burleson,48251,Johnson,Dallas-Fort Worth Metro,1,32.535731,-97.312251
+Weslaco,48215,Hidalgo,Border / Valley,1,26.168409,-97.987305
+Cedar Park,48491,Williamson,Austin Metro,1,30.502979,-97.825086
+Forney,48257,Kaufman,Dallas-Fort Worth Metro,1,32.755191,-96.449101
+Rosenberg,48157,Fort Bend,Houston Metro,1,29.536039,-95.791541
+Mansfield,48439,Tarrant,Dallas-Fort Worth Metro,1,32.577785,-97.126689
+Lewisville,48121,Denton,Dallas-Fort Worth Metro,1,33.038647,-97.00643
+Pharr,48215,Hidalgo,Border / Valley,1,26.181166,-98.187585
+San Marcos,48209,Hays,Austin Metro,1,29.875591,-97.948755
+Huntsville,48471,Walker,Central / Rural Texas,1,30.732441,-95.521058
+Waxahachie,48139,Ellis,Dallas-Fort Worth Metro,1,32.404444,-96.841148
+Orange,48361,Orange,East Texas,0,30.13394,-93.807126
+Flower Mound,48121,Denton,Dallas-Fort Worth Metro,1,33.032416,-97.075834
+Converse,48029,Bexar,San Antonio Metro,1,29.490317,-98.310758
+Willis,48339,Montgomery,Houston Metro,1,30.435873,-95.493693
+Rockwall,48397,Rockwall,Dallas-Fort Worth Metro,1,32.913549,-96.444569
+Livingston,48373,Polk,Central / Rural Texas,0,30.705128,-94.93876
+Little Elm,48121,Denton,Dallas-Fort Worth Metro,1,33.187876,-96.924555
+Wylie,48085,Collin,Dallas-Fort Worth Metro,1,33.013617,-96.546772
+Alvin,48039,Brazoria,Houston Metro,1,29.415051,-95.25327
+Aubrey,48121,Denton,Dallas-Fort Worth Metro,1,33.251123,-96.946071
+Nacogdoches,48347,Nacogdoches,Central / Rural Texas,0,31.620692,-94.640428
+Sherman,48181,Grayson,Central / Rural Texas,0,33.63402,-96.614197
+Buda,48209,Hays,Austin Metro,1,30.074215,-97.820591
+Texarkana,48037,Bowie,East Texas,0,33.431417,-94.110645
+Rosharon,48157,Fort Bend,Houston Metro,1,29.450087,-95.444376
+Kerrville,48265,Kerr,Central / Rural Texas,1,30.044136,-99.155945
+Rowlett,48113,Dallas,Dallas-Fort Worth Metro,1,32.912275,-96.546
+North Richland Hills,48439,Tarrant,Dallas-Fort Worth Metro,1,32.861383,-97.219174
+San Benito,48061,Cameron,Border / Valley,1,26.112435,-97.632949
+Eagle Pass,48323,Maverick,Border / Valley,1,28.70173,-100.469138
+Porter,48339,Montgomery,Houston Metro,1,30.106105,-95.255167
+Hutto,48491,Williamson,Austin Metro,1,30.542793,-97.554041
+Keller,48439,Tarrant,Dallas-Fort Worth Metro,1,32.928581,-97.237664
+Friendswood,48201,Harris,Houston Metro,1,29.516834,-95.190561
+Princeton,48085,Collin,Dallas-Fort Worth Metro,1,33.151331,-96.507432
+Manor,48453,Travis,Austin Metro,1,30.344433,-97.530022
+Cleburne,48251,Johnson,Dallas-Fort Worth Metro,1,32.34636,-97.388351
+New Caney,48339,Montgomery,Houston Metro,1,30.166973,-95.20338
+Celina,48085,Collin,Dallas-Fort Worth Metro,1,33.302791,-96.779107
+Bastrop,48021,Bastrop,Austin Metro,1,30.122386,-97.321717
+Dayton,48291,Liberty,Houston Metro,1,30.039841,-94.901284
+Port Arthur,48245,Jefferson,East Texas,0,29.906824,-93.945106
+Texas City,48167,Galveston,Houston Metro,1,29.400454,-94.957314
+Royse City,48397,Rockwall,Central / Rural Texas,1,32.966157,-96.315356
+Crosby,48201,Harris,Houston Metro,1,29.921705,-95.070919
+Donna,48215,Hidalgo,Border / Valley,0,26.188767,-98.056162
+Midlothian,48139,Ellis,Dallas-Fort Worth Metro,1,32.472689,-96.975155
+Desoto,48113,Dallas,Dallas-Fort Worth Metro,1,32.592387,-96.862892
+Fredericksburg,48171,Gillespie,Central / Rural Texas,1,30.27921,-98.875801
+Del Rio,48465,Val Verde,Central / Rural Texas,1,29.395258,-100.90292
+The Colony,48121,Denton,Dallas-Fort Worth Metro,1,33.082821,-96.893416
+Schertz,48187,Guadalupe,San Antonio Metro,1,29.573765,-98.256171
+Prosper,48121,Denton,Dallas-Fort Worth Metro,1,33.242851,-96.813785
+Rockport,48007,Aransas,Central / Rural Texas,0,28.053433,-97.056956
+Greenville,48231,Hunt,Central / Rural Texas,1,33.118037,-96.101163
+Socorro,48141,El Paso,Border / Valley,0,31.654242,-106.264285
+Marshall,48203,Harrison,Central / Rural Texas,1,32.530262,-94.34846
+Liberty Hill,48491,Williamson,Austin Metro,1,30.679027,-97.892596
+Hockley,48201,Harris,Houston Metro,1,30.055136,-95.805987
+Euless,48439,Tarrant,Dallas-Fort Worth Metro,1,32.843573,-97.092004
+Fulshear,48157,Fort Bend,Houston Metro,1,29.710296,-95.890714
+Elgin,48453,Travis,Austin Metro,1,30.333823,-97.380945
+Cedar Hill,48113,Dallas,Dallas-Fort Worth Metro,1,32.587336,-96.947078
+Denison,48181,Grayson,Central / Rural Texas,0,33.7455,-96.552062
+Dickinson,48167,Galveston,Houston Metro,1,29.459256,-95.064666
+Belton,48027,Bell,Central / Rural Texas,0,31.073126,-97.488876
+Canyon Lake,48091,Comal,San Antonio Metro,1,29.880358,-98.25248
+Rio Grande City,48427,Starr,Border / Valley,0,26.372332,-98.781062
+Angleton,48039,Brazoria,Houston Metro,1,29.170247,-95.441724
+Copperas Cove,48099,Coryell,Central / Rural Texas,1,31.135462,-97.915465
+Brenham,48477,Washington,Central / Rural Texas,1,30.179636,-96.403745
+Terrell,48257,Kaufman,Dallas-Fort Worth Metro,1,32.742284,-96.264115
+La Porte,48201,Harris,Houston Metro,1,29.660469,-95.056173
+Azle,48497,Wise,Dallas-Fort Worth Metro,1,32.90565,-97.55005
+Corsicana,48349,Navarro,Central / Rural Texas,1,32.078754,-96.459767
+Manvel,48039,Brazoria,Houston Metro,1,29.496762,-95.38183
+Bedford,48439,Tarrant,Dallas-Fort Worth Metro,1,32.84689,-97.137752
+Palestine,48001,Anderson,Central / Rural Texas,1,31.777932,-95.638734
+Grapevine,48439,Tarrant,Dallas-Fort Worth Metro,1,32.929686,-97.097641
+Paris,48277,Lamar,Central / Rural Texas,1,33.660351,-95.530855
+Lancaster,48113,Dallas,Dallas-Fort Worth Metro,1,32.603663,-96.783574
+Crowley,48439,Tarrant,Dallas-Fort Worth Metro,1,32.576032,-97.377939
+Kingwood,48201,Harris,Houston Metro,1,30.061267,-95.183953
+San Juan,48215,Hidalgo,Border / Valley,1,26.204354,-98.149383
+Alamo,48215,Hidalgo,Border / Valley,1,26.188985,-98.114979
+Hurst,48439,Tarrant,Dallas-Fort Worth Metro,1,32.834553,-97.179306
+Argyle,48121,Denton,Dallas-Fort Worth Metro,1,33.11226,-97.169806
+Haslet,48121,Denton,Dallas-Fort Worth Metro,1,32.968574,-97.379899
+Cibolo,48187,Guadalupe,San Antonio Metro,1,29.587937,-98.229804
+Dripping Springs,48209,Hays,Austin Metro,1,30.219744,-98.090501
+Vidor,48361,Orange,East Texas,1,30.158396,-94.008309
+Brownwood,48049,Brown,Central / Rural Texas,1,31.736081,-99.016189
+Anna,48085,Collin,Dallas-Fort Worth Metro,1,33.348354,-96.552014
+Coppell,48113,Dallas,Dallas-Fort Worth Metro,1,32.970244,-96.982212
+Fresno,48157,Fort Bend,Houston Metro,1,29.531962,-95.473849
+Duncanville,48113,Dallas,Dallas-Fort Worth Metro,1,32.646387,-96.909982
+Ennis,48139,Ellis,Dallas-Fort Worth Metro,1,32.33244,-96.613735
+Alvarado,48251,Johnson,Dallas-Fort Worth Metro,1,32.43331,-97.206495
+Gainesville,48097,Cooke,Central / Rural Texas,0,33.629933,-97.122178
+Big Spring,48227,Howard,Central / Rural Texas,1,32.241299,-101.457863
+Floresville,48493,Wilson,San Antonio Metro,1,29.171952,-98.195818
+Del Valle,48021,Bastrop,Austin Metro,1,30.151487,-97.61166
+Helotes,48029,Bexar,San Antonio Metro,1,29.581667,-98.697265
+Mabank,48257,Kaufman,Dallas-Fort Worth Metro,1,32.321284,-96.096172
+Mercedes,48215,Hidalgo,Border / Valley,0,26.176267,-97.919557
+Spring Branch,48091,Comal,San Antonio Metro,1,29.890412,-98.391342
+Athens,48213,Henderson,Central / Rural Texas,1,32.193178,-95.845244
+Deer Park,48201,Harris,Houston Metro,1,29.685383,-95.117203
+Gilmer,48459,Upshur,Central / Rural Texas,0,32.716377,-94.937571
+Mount Pleasant,48449,Titus,Central / Rural Texas,1,33.176166,-94.972562
+Red Oak,48139,Ellis,Dallas-Fort Worth Metro,1,32.525579,-96.805707
+Alice,48249,Jim Wells,Central / Rural Texas,0,27.744121,-98.081726
+Jarrell,48491,Williamson,Austin Metro,1,30.812575,-97.60004
+La Marque,48167,Galveston,Houston Metro,1,29.377949,-95.003404
+Channelview,48201,Harris,Houston Metro,1,29.791834,-95.132729
+Sulphur Springs,48223,Hopkins,Central / Rural Texas,1,33.134075,-95.598831
+Stephenville,48143,Erath,Central / Rural Texas,0,32.238503,-98.212179
+Southlake,48439,Tarrant,Dallas-Fort Worth Metro,1,32.946965,-97.15429
+Harker Heights,48027,Bell,Central / Rural Texas,1,31.062474,-97.651729
+Bulverde,48091,Comal,San Antonio Metro,1,29.764208,-98.436058
+Aledo,48367,Parker,Dallas-Fort Worth Metro,1,32.708064,-97.610437
+Kingsville,48273,Kleberg,Central / Rural Texas,1,27.521274,-97.857445
+Jacksonville,48073,Cherokee,Central / Rural Texas,0,31.955991,-95.256769
+Brookshire,48473,Waller,Houston Metro,1,29.791496,-95.944464
+Springtown,48367,Parker,Dallas-Fort Worth Metro,1,32.963375,-97.699359
+Haltom City,48439,Tarrant,Dallas-Fort Worth Metro,1,32.8222,-97.273559
+Jasper,48241,Jasper,Central / Rural Texas,1,30.926983,-94.038362
+Henderson,48401,Rusk,Central / Rural Texas,0,32.152795,-94.79658
+Santa Fe,48167,Galveston,Houston Metro,1,29.375371,-95.099362
+Lake Jackson,48039,Brazoria,Houston Metro,1,29.043179,-95.443361
+Colleyville,48439,Tarrant,Dallas-Fort Worth Metro,1,32.888487,-97.149796
+Lockhart,48055,Caldwell,Austin Metro,1,29.881506,-97.672502
+Mineral Wells,48363,Palo Pinto,Central / Rural Texas,0,32.803644,-98.110793
+Robstown,48355,Nueces,Central / Rural Texas,0,27.811296,-97.701526
+Decatur,48497,Wise,Dallas-Fort Worth Metro,1,33.235628,-97.547341
+Kilgore,48183,Gregg,East Texas,0,32.386885,-94.873881
+Waller,48473,Waller,Houston Metro,1,30.097801,-95.920874
+Lumberton,48199,Hardin,Central / Rural Texas,0,30.248343,-94.208541
+Kaufman,48257,Kaufman,Dallas-Fort Worth Metro,1,32.58219,-96.280835
+Joshua,48251,Johnson,Dallas-Fort Worth Metro,1,32.468787,-97.414062
+Quinlan,48231,Hunt,Central / Rural Texas,1,32.907587,-96.111683
+Uvalde,48463,Uvalde,Central / Rural Texas,0,29.244019,-99.796906
+Burnet,48053,Burnet,Central / Rural Texas,1,30.773221,-98.281338
+Sealy,48015,Austin,Central / Rural Texas,0,29.776979,-96.161646
+Marble Falls,48053,Burnet,Central / Rural Texas,1,30.568298,-98.269433
+Taylor,48491,Williamson,Austin Metro,1,30.576703,-97.41649
+Port Aransas,48355,Nueces,Central / Rural Texas,0,27.801096,-97.092466
+Lindale,48423,Smith,East Texas,1,32.516187,-95.424135
+Justin,48121,Denton,Dallas-Fort Worth Metro,1,33.068464,-97.321422
+Sachse,48113,Dallas,Dallas-Fort Worth Metro,1,32.976233,-96.584421
+Wimberley,48209,Hays,Austin Metro,1,30.019923,-98.124293
+Nederland,48245,Jefferson,East Texas,0,29.974126,-94.001394
+Bay City,48321,Matagorda,Central / Rural Texas,1,28.950452,-95.929482
+Cedar Creek,48021,Bastrop,Austin Metro,1,30.097346,-97.498297
+Spicewood,48453,Travis,Austin Metro,1,30.421495,-98.081467
+El Campo,48481,Wharton,Central / Rural Texas,1,29.20605,-96.277876
+Woodway,48309,McLennan,Central / Rural Texas,0,31.500983,-97.235742
+Caldwell,48051,Burleson,Central / Rural Texas,0,30.526039,-96.689543
+Farmers Branch,48113,Dallas,Dallas-Fort Worth Metro,1,32.929341,-96.880577
+Bandera,48019,Bandera,Central / Rural Texas,1,29.70975,-99.050636
+South Padre Island,48061,Cameron,Border / Valley,0,26.115228,-97.169299
+Roanoke,48121,Denton,Dallas-Fort Worth Metro,1,33.032539,-97.19964
+Gatesville,48099,Coryell,Central / Rural Texas,0,31.418633,-97.741904
+Wharton,48481,Wharton,Central / Rural Texas,0,29.31004,-96.100753
+Los Fresnos,48061,Cameron,Border / Valley,1,26.095574,-97.48021
+Canyon,48381,Randall,Panhandle / Plains,1,34.983882,-101.918421
+Beeville,48025,Bee,Central / Rural Texas,0,28.411183,-97.755852
+Benbrook,48439,Tarrant,Dallas-Fort Worth Metro,1,32.679653,-97.463831
+Seabrook,48201,Harris,Houston Metro,1,29.576552,-95.034664
+Pampa,48179,Gray,Central / Rural Texas,0,35.539542,-100.96053
+Hempstead,48473,Waller,Houston Metro,1,30.099941,-96.051591
+Sanger,48121,Denton,Dallas-Fort Worth Metro,1,33.359362,-97.190761
+Melissa,48085,Collin,Dallas-Fort Worth Metro,1,33.290117,-96.562986
+Brazoria,48039,Brazoria,Houston Metro,1,29.015666,-95.589988
+Pleasanton,48013,Atascosa,Central / Rural Texas,1,28.991363,-98.46753
+Silsbee,48199,Hardin,Central / Rural Texas,0,30.38605,-94.186749
+Needville,48157,Fort Bend,Houston Metro,1,29.402605,-95.816152
+Fate,48397,Rockwall,Dallas-Fort Worth Metro,1,32.941387,-96.381824
+Huffman,48201,Harris,Houston Metro,1,30.064454,-95.110414
+Wills Point,48231,Hunt,Central / Rural Texas,1,32.723493,-95.999536
+Splendora,48339,Montgomery,Houston Metro,1,30.229398,-95.158781
+Graham,48503,Young,Central / Rural Texas,0,33.08102,-98.580942
+Plainview,48189,Hale,Central / Rural Texas,0,34.193086,-101.726666
+Navasota,48185,Grimes,Central / Rural Texas,0,30.371749,-96.051176
+La Vernia,48493,Wilson,San Antonio Metro,1,29.333395,-98.11476
+Trinity,48455,Trinity,Central / Rural Texas,1,30.933979,-95.31152
+Whitney,48217,Hill,Central / Rural Texas,0,31.974397,-97.353714
+Liberty,48291,Liberty,Houston Metro,1,30.082696,-94.758802
+Port Lavaca,48057,Calhoun,Central / Rural Texas,0,28.613044,-96.611469
+Freeport,48039,Brazoria,Houston Metro,1,28.984404,-95.334451
+Andrews,48003,Andrews,Central / Rural Texas,1,32.320363,-102.538003
+Canton,48467,Van Zandt,Central / Rural Texas,0,32.520302,-95.880824
+Saginaw,48439,Tarrant,Dallas-Fort Worth Metro,1,32.867352,-97.371527
+Watauga,48439,Tarrant,Dallas-Fort Worth Metro,1,32.872029,-97.250472
+Clint,48141,El Paso,Border / Valley,0,31.669944,-106.183546
+Portland,48409,San Patricio,Central / Rural Texas,0,27.890897,-97.319708
+Pittsburg,48063,Camp,Central / Rural Texas,0,32.988966,-94.975935
+Bullard,48423,Smith,East Texas,1,32.128145,-95.371355
+Horizon City,48141,El Paso,Border / Valley,0,31.684232,-106.194653
+Horseshoe Bay,48299,Llano,Central / Rural Texas,1,30.55172,-98.380399
+Bellville,48015,Austin,Central / Rural Texas,0,29.968702,-96.256073
+Mineola,48499,Wood,Central / Rural Texas,1,32.681614,-95.474835
+Kemp,48213,Henderson,Central / Rural Texas,1,32.364028,-96.228481
+Stafford,48201,Harris,Houston Metro,1,29.622774,-95.573256
+Lampasas,48281,Lampasas,Central / Rural Texas,1,31.070696,-98.186816
+Coldspring,48407,San Jacinto,Central / Rural Texas,0,30.620811,-95.135603
+Aransas Pass,48007,Aransas,Central / Rural Texas,1,27.919507,-97.155051
+Seagoville,48113,Dallas,Dallas-Fort Worth Metro,1,32.652741,-96.550147
+Center,48419,Shelby,Central / Rural Texas,1,31.766922,-94.184755
+Balch Springs,48113,Dallas,Dallas-Fort Worth Metro,1,32.718908,-96.612575
+Gonzales,48177,Gonzales,Central / Rural Texas,0,29.508127,-97.454341
+Kingsland,48299,Llano,Central / Rural Texas,1,30.664355,-98.448955
+Farmersville,48085,Collin,Dallas-Fort Worth Metro,1,33.159965,-96.357666
+Dale,48055,Caldwell,Austin Metro,1,29.982682,-97.585226
+Pottsboro,48181,Grayson,Central / Rural Texas,0,33.817153,-96.694104
+Bellaire,48201,Harris,Central / Rural Texas,1,29.703033,-95.460967
+Hereford,48117,Deaf Smith,Central / Rural Texas,1,34.827844,-102.407551
+Smithville,48021,Bastrop,Austin Metro,1,30.016761,-97.177652
+La Feria,48061,Cameron,Border / Valley,0,26.159741,-97.823345
+Poteet,48013,Atascosa,Central / Rural Texas,1,29.086687,-98.612806
+Von Ormy,48029,Bexar,San Antonio Metro,1,29.238185,-98.61167
+Venus,48139,Ellis,Dallas-Fort Worth Metro,1,32.4491,-97.093077
+Flint,48423,Smith,East Texas,1,32.202793,-95.396946
+Levelland,48219,Hockley,Central / Rural Texas,0,33.583573,-102.359954
+Corinth,48121,Denton,Dallas-Fort Worth Metro,1,33.144308,-97.070176
+Bonham,48147,Fannin,Central / Rural Texas,0,33.591377,-96.179738
+Crandall,48257,Kaufman,Dallas-Fort Worth Metro,1,32.641975,-96.439557
+Roma,48427,Starr,Border / Valley,0,26.423257,-98.99433
+Universal City,48029,Bexar,San Antonio Metro,1,29.5511,-98.308618
+Hondo,48325,Medina,San Antonio Metro,1,29.375011,-99.109381
+Murphy,48085,Collin,Dallas-Fort Worth Metro,1,33.021248,-96.611215
+Carthage,48365,Panola,Central / Rural Texas,0,32.143081,-94.342428
+Groves,48245,Jefferson,East Texas,0,29.94299,-93.919353
+Whitesboro,48181,Grayson,Central / Rural Texas,0,33.68169,-96.920426
+Crockett,48225,Houston,Central / Rural Texas,1,31.32193,-95.474019
+Buna,48241,Jasper,Central / Rural Texas,1,30.428368,-93.971227
+Lago Vista,48453,Travis,Austin Metro,1,30.441053,-97.996886
+Snyder,48415,Scurry,Central / Rural Texas,1,32.717681,-100.920565
+Elmendorf,48029,Bexar,San Antonio Metro,1,29.222047,-98.371881
+Dumas,48341,Moore,Central / Rural Texas,0,35.876153,-101.97376
+Van Alstyne,48181,Grayson,Central / Rural Texas,1,33.421956,-96.573021
+Gladewater,48183,Gregg,East Texas,0,32.528144,-94.950984
+Winnsboro,48223,Hopkins,Central / Rural Texas,0,32.920716,-95.272765
+La Grange,48149,Fayette,Central / Rural Texas,0,29.910744,-96.878323
+The Woodlands,48339,Montgomery,Houston Metro,1,30.171849,-95.552977
+Woodville,48457,Tyler,Central / Rural Texas,1,30.758458,-94.384466
+Cuero,48123,DeWitt,Central / Rural Texas,0,29.085681,-97.283897
+Zapata,48505,Zapata,Central / Rural Texas,0,26.892836,-99.256603
+Lakeway,48453,Travis,Austin Metro,1,30.358752,-97.983831
+Hemphill,48403,Sabine,Central / Rural Texas,1,31.312827,-93.757784
+Glenn Heights,48113,Dallas,Dallas-Fort Worth Metro,1,32.543531,-96.84979
+Pecos,48389,Reeves,Central / Rural Texas,1,31.415769,-103.497884
+Caddo Mills,48231,Hunt,Central / Rural Texas,1,33.058733,-96.232908
+Hewitt,48309,McLennan,Central / Rural Texas,0,31.451538,-97.197998
+Goldthwaite,48411,San Saba,Central / Rural Texas,0,31.449281,-98.528751
+Mexia,48293,Limestone,Central / Rural Texas,0,31.666584,-96.488778
+Hallettsville,48285,Lavaca,Central / Rural Texas,0,29.42569,-96.915098
+Shepherd,48407,San Jacinto,Central / Rural Texas,0,30.487879,-94.994029
+Bowie,48337,Montague,Central / Rural Texas,0,33.547307,-97.856379
+Salado,48027,Bell,Central / Rural Texas,1,30.951591,-97.547804
+Kirbyville,48351,Newton,Central / Rural Texas,0,30.676288,-93.930362
+Lavon,48085,Collin,Dallas-Fort Worth Metro,1,33.022511,-96.435105
+Whitehouse,48423,Smith,East Texas,0,32.223982,-95.223154
+Mathis,48409,San Patricio,Central / Rural Texas,0,28.100901,-97.84189
+Sweetwater,48353,Nolan,Central / Rural Texas,0,32.470861,-100.39616
+Yoakum,48285,Lavaca,Central / Rural Texas,0,29.268271,-97.131576
+Lorena,48309,McLennan,Central / Rural Texas,0,31.415708,-97.202561
+Rockdale,48331,Milam,Central / Rural Texas,0,30.661218,-97.010588
+Fort Stockton,48371,Pecos,Central / Rural Texas,1,30.895779,-102.876415
+San Elizario,48141,El Paso,Border / Valley,0,31.5816,-106.264153
+Chandler,48467,Van Zandt,Central / Rural Texas,0,32.257579,-95.50201
+Somerville,48051,Burleson,Central / Rural Texas,1,30.366676,-96.577759
+Borger,48233,Hutchinson,Central / Rural Texas,0,35.662809,-101.406343
+Bridgeport,48497,Wise,Dallas-Fort Worth Metro,0,33.191787,-97.801727
+Devine,48325,Medina,San Antonio Metro,1,29.170171,-98.91195
+Onalaska,48373,Polk,Central / Rural Texas,0,30.821564,-95.110443
+Highland Village,48121,Denton,Dallas-Fort Worth Metro,1,33.086534,-97.06365
+Emory,48379,Rains,Central / Rural Texas,0,32.865882,-95.762193
+Vernon,48487,Wilbarger,Central / Rural Texas,0,34.144968,-99.303483
+Sinton,48409,San Patricio,Central / Rural Texas,0,28.049086,-97.532721
+Blanco,48031,Blanco,Central / Rural Texas,1,30.08678,-98.402456
+Edna,48239,Jackson,Central / Rural Texas,0,28.983504,-96.662257
+Palacios,48239,Jackson,Central / Rural Texas,0,28.726992,-96.271191
+Llano,48299,Llano,Central / Rural Texas,1,30.72526,-98.636869
+Kountze,48199,Hardin,Central / Rural Texas,0,30.33979,-94.322801
+Atlanta,48067,Cass,Central / Rural Texas,0,33.110998,-94.183443
+Hallsville,48203,Harrison,Central / Rural Texas,0,32.526436,-94.577833
+Adkins,48029,Bexar,San Antonio Metro,1,29.342057,-98.24076
+Cameron,48331,Milam,Central / Rural Texas,0,30.854397,-96.966787
+Port Neches,48245,Jefferson,East Texas,0,29.978277,-93.962209
+Highlands,48201,Harris,Houston Metro,1,29.821759,-95.050774
+Comanche,48093,Comanche,Central / Rural Texas,0,31.918725,-98.59269
+Atascosa,48029,Bexar,San Antonio Metro,1,29.280198,-98.735132
+Hillsboro,48217,Hill,Central / Rural Texas,0,32.012554,-97.127278
+Marion,48187,Guadalupe,San Antonio Metro,1,29.574473,-98.157701
+Jefferson,48315,Marion,Central / Rural Texas,1,32.776393,-94.366129
+Castroville,48325,Medina,San Antonio Metro,1,29.365708,-98.881348
+Godley,48251,Johnson,Dallas-Fort Worth Metro,0,32.454461,-97.525216
+Quitman,48499,Wood,Central / Rural Texas,0,32.814812,-95.44209
+Huntington,48005,Angelina,Central / Rural Texas,0,31.272448,-94.536763
+Live Oak,48029,Bexar,San Antonio Metro,1,29.550103,-98.341681
+Pipe Creek,48019,Bandera,Central / Rural Texas,1,29.692294,-98.938136
+Rhome,48497,Wise,Dallas-Fort Worth Metro,1,33.080801,-97.455958
+White Settlement,48439,Tarrant,Dallas-Fort Worth Metro,1,32.758014,-97.464047
+Nevada,48085,Collin,Dallas-Fort Worth Metro,1,33.061506,-96.376043
+Seminole,48165,Gaines,Central / Rural Texas,1,32.71561,-102.663221
+New Boston,48037,Bowie,East Texas,0,33.458287,-94.437336
+Kempner,48099,Coryell,Central / Rural Texas,0,31.085689,-97.959727
+Hidalgo,48215,Hidalgo,Border / Valley,1,26.106659,-98.23659
+Krum,48121,Denton,Dallas-Fort Worth Metro,1,33.266753,-97.248101
+Forest Hill,48439,Tarrant,Dallas-Fort Worth Metro,1,32.661118,-97.266738
+Graford,48363,Palo Pinto,Central / Rural Texas,1,32.9008,-98.404495
+Giddings,48287,Lee,Central / Rural Texas,1,30.177472,-96.932478
+Bertram,48053,Burnet,Central / Rural Texas,1,30.740226,-98.064546
+Breckenridge,48429,Stephens,Central / Rural Texas,0,32.757377,-98.923907
+South Houston,48201,Harris,Houston Metro,1,29.661598,-95.229054
+Webster,48201,Harris,Houston Metro,1,29.542982,-95.137974
+Palmview,48215,Hidalgo,Border / Valley,0,26.232583,-98.382796
+Ingleside,48409,San Patricio,Central / Rural Texas,0,27.867937,-97.204565
+Alton,48215,Hidalgo,Border / Valley,0,26.287086,-98.305555
+Burkburnett,48485,Wichita,Panhandle / Plains,1,34.082652,-98.571591
+Clyde,48059,Callahan,Central / Rural Texas,0,32.361777,-99.518737
+Dublin,48093,Comanche,Central / Rural Texas,0,32.088923,-98.339797
+Rusk,48073,Cherokee,Central / Rural Texas,0,31.799426,-95.158105
+West Columbia,48039,Brazoria,Houston Metro,1,29.151985,-95.645291
+Northlake,48121,Denton,Dallas-Fort Worth Metro,1,33.095074,-97.242294
+De Kalb,48037,Bowie,East Texas,0,33.490383,-94.624238
+Saint Hedwig,48029,Bexar,San Antonio Metro,1,29.449636,-98.210842
+Luling,48177,Gonzales,Central / Rural Texas,1,29.689415,-97.651201
+Bacliff,48167,Galveston,Houston Metro,1,29.506598,-94.987632
+Bridge City,48361,Orange,East Texas,0,30.030855,-93.837552
+Monahans,48475,Ward,Central / Rural Texas,0,31.580881,-102.896452
+Ferris,48139,Ellis,Dallas-Fort Worth Metro,1,32.522614,-96.657052
+Troup,48073,Cherokee,Central / Rural Texas,1,32.137609,-95.118177
+Lytle,48013,Atascosa,Central / Rural Texas,1,29.217987,-98.784293
+Heath,48397,Rockwall,Dallas-Fort Worth Metro,1,32.839965,-96.47277
+Wolfforth,48303,Lubbock,Panhandle / Plains,0,33.496374,-102.006294
+Fairfield,48161,Freestone,Central / Rural Texas,0,31.732787,-96.145994
+Iowa Park,48485,Wichita,Panhandle / Plains,0,33.944951,-98.677337
+Crystal Beach,48167,Galveston,Houston Metro,0,29.455684,-94.633477
+Hitchcock,48167,Galveston,Houston Metro,0,29.342001,-95.008398
+Dalhart,48205,Hartley,Central / Rural Texas,0,36.067536,-102.516472
+Boyd,48497,Wise,Dallas-Fort Worth Metro,1,33.045303,-97.59869
+Lamesa,48115,Dawson,Central / Rural Texas,0,32.730616,-101.954798
+Pilot Point,48121,Denton,Dallas-Fort Worth Metro,1,33.370119,-96.938922
+Clifton,48035,Bosque,Central / Rural Texas,1,31.816863,-97.514193
+Trophy Club,48121,Denton,Dallas-Fort Worth Metro,1,33.002852,-97.1901
+Columbus,48089,Colorado,Central / Rural Texas,1,29.710506,-96.562537
+Franklin,48395,Robertson,Central / Rural Texas,1,31.044353,-96.434903
+Sweeny,48039,Brazoria,Houston Metro,1,29.06647,-95.717517
+Grandview,48251,Johnson,Dallas-Fort Worth Metro,1,32.27803,-97.211654
+Commerce,48231,Hunt,Central / Rural Texas,0,33.250878,-95.917877
+Buffalo,48289,Leon,Central / Rural Texas,0,31.447594,-96.033071
+Edcouch,48215,Hidalgo,Border / Valley,0,26.327207,-97.987628
+Mont Belvieu,48071,Chambers,Houston Metro,1,29.850878,-94.855428
+Canutillo,48141,El Paso,Border / Valley,0,31.933318,-106.586091
+Mc Gregor,48309,McLennan,Central / Rural Texas,0,31.456385,-97.366892
+Groesbeck,48293,Limestone,Central / Rural Texas,0,31.505006,-96.497834
+Paradise,48497,Wise,Dallas-Fort Worth Metro,1,33.102936,-97.717202
+Grand Saline,48467,Van Zandt,Central / Rural Texas,0,32.651059,-95.701703
+Penitas,48215,Hidalgo,Border / Valley,0,26.292739,-98.445381
+Clute,48039,Brazoria,Houston Metro,1,29.031796,-95.403189
+Kennedale,48439,Tarrant,Dallas-Fort Worth Metro,1,32.645539,-97.212234
+Pearsall,48163,Frio,Central / Rural Texas,0,28.892657,-99.095779
+Goliad,48175,Goliad,Central / Rural Texas,0,28.702217,-97.393472
+Raymondville,48489,Willacy,Central / Rural Texas,0,26.481703,-97.790042
+New Waverly,48407,San Jacinto,Central / Rural Texas,0,30.547238,-95.447585
+Jourdanton,48013,Atascosa,Central / Rural Texas,1,28.909803,-98.566151
+Hearne,48395,Robertson,Central / Rural Texas,0,30.88175,-96.538557
+Pinehurst,48339,Montgomery,Houston Metro,1,30.151523,-95.67127
+East Bernard,48157,Fort Bend,Houston Metro,0,29.506003,-96.078312
+Ben Wheeler,48467,Van Zandt,Central / Rural Texas,1,32.427837,-95.665608
+Madisonville,48313,Madison,Central / Rural Texas,0,30.958155,-95.91082
+Gun Barrel City,48213,Henderson,Central / Rural Texas,1,32.323212,-96.139418
+Iowa Colony,48039,Brazoria,Houston Metro,1,29.439696,-95.432628
+Hamilton,48193,Hamilton,Central / Rural Texas,0,31.695982,-98.134438
+Glen Rose,48425,Somervell,Central / Rural Texas,0,32.226838,-97.758544
+Valley View,48097,Cooke,Central / Rural Texas,0,33.475754,-97.123334
+Fairview,48085,Collin,Dallas-Fort Worth Metro,1,33.138896,-96.612705
+Comfort,48259,Kendall,San Antonio Metro,1,29.971149,-98.901423
+Grapeland,48225,Houston,Central / Rural Texas,0,31.503999,-95.452415
+Malakoff,48213,Henderson,Central / Rural Texas,1,32.188624,-96.017196
+Coleman,48083,Coleman,Central / Rural Texas,0,31.83932,-99.435325
+Weimar,48089,Colorado,Central / Rural Texas,1,29.680376,-96.751725
+Lucas,48085,Collin,Dallas-Fort Worth Metro,1,33.088044,-96.578839
+Alpine,48043,Brewster,Central / Rural Texas,1,30.308773,-103.649094
+Ponder,48121,Denton,Dallas-Fort Worth Metro,1,33.203493,-97.31052
+Marlin,48145,Falls,Central / Rural Texas,0,31.310813,-96.883172
+Nocona,48337,Montague,Central / Rural Texas,0,33.804988,-97.703101
+Lake Dallas,48121,Denton,Dallas-Fort Worth Metro,1,33.131896,-97.02235
+Rio Hondo,48061,Cameron,Border / Valley,0,26.254155,-97.52585
+Carrizo Springs,48127,Dimmit,Central / Rural Texas,1,28.525987,-99.856529
+San Leon,48167,Galveston,Houston Metro,1,29.489354,-94.935467
+Winnie,48245,Jefferson,East Texas,0,29.820835,-94.377902
+George West,48297,Live Oak,Central / Rural Texas,1,28.309577,-98.113258
+West,48309,McLennan,Central / Rural Texas,0,31.773406,-97.095865
+Frankston,48213,Henderson,Central / Rural Texas,1,32.070022,-95.502228
+Selma,48187,Guadalupe,San Antonio Metro,1,29.58203,-98.313555
+Fabens,48141,El Paso,Border / Valley,0,31.505649,-106.152953
+Clarksville,48387,Red River,Central / Rural Texas,0,33.634849,-95.046331
+Perryton,48357,Ochiltree,Central / Rural Texas,0,36.381184,-100.808622
+Heartland,48257,Kaufman,Dallas-Fort Worth Metro,1,32.684774,-96.455399
+Brookeland,48403,Sabine,Central / Rural Texas,1,31.092091,-94.012225
+Schulenburg,48149,Fayette,Central / Rural Texas,0,29.683782,-96.915572
+Jacksboro,48237,Jack,Central / Rural Texas,1,33.215621,-98.179215
+Plantersville,48185,Grimes,Central / Rural Texas,0,30.298166,-95.857853
+University Park,48113,Dallas,Dallas-Fort Worth Metro,1,32.844834,-96.795838
+Bedias,48185,Grimes,Central / Rural Texas,0,30.734815,-95.913523
+Brownfield,48445,Terry,Central / Rural Texas,0,33.175026,-102.268474
+Anahuac,48071,Chambers,Houston Metro,1,29.744425,-94.671526
+Brady,48307,McCulloch,Central / Rural Texas,0,31.132222,-99.340136
+Slaton,48303,Lubbock,Panhandle / Plains,0,33.44897,-101.657666
+Colorado City,48335,Mitchell,Central / Rural Texas,0,32.37948,-100.878868
+Highland Park,48113,Dallas,Dallas-Fort Worth Metro,1,32.830829,-96.801889
+Diboll,48005,Angelina,Central / Rural Texas,0,31.199656,-94.769166
+Centerville,48289,Leon,Central / Rural Texas,0,31.266653,-95.891436
+Cisco,48133,Eastland,Central / Rural Texas,0,32.366395,-99.002247
+Maxwell,48055,Caldwell,Austin Metro,1,29.909772,-97.830948
+Natalia,48325,Medina,San Antonio Metro,1,29.192361,-98.844517
+Teague,48161,Freestone,Central / Rural Texas,0,31.628157,-96.269784
+Whitewright,48181,Grayson,Central / Rural Texas,0,33.49541,-96.409202
+Sunnyvale,48113,Dallas,Dallas-Fort Worth Metro,1,32.802569,-96.569394
+Johnson City,48031,Blanco,Central / Rural Texas,1,30.276676,-98.396784
+Crystal City,48507,Zavala,Central / Rural Texas,0,28.690031,-99.824787
+Mount Vernon,48159,Franklin,Central / Rural Texas,0,33.146784,-95.212573
+Nolanville,48027,Bell,Central / Rural Texas,0,31.076158,-97.605345
+Eustace,48213,Henderson,Central / Rural Texas,0,32.311308,-95.997268
+Driftwood,48209,Hays,Austin Metro,1,30.11499,-98.021082
+Moody,48309,McLennan,Central / Rural Texas,1,31.292659,-97.375351
+Eastland,48133,Eastland,Central / Rural Texas,1,32.389204,-98.795206
+Alba,48499,Wood,Central / Rural Texas,0,32.791409,-95.619843
+Florence,48053,Burnet,Central / Rural Texas,1,30.835153,-97.807834
+Port Isabel,48061,Cameron,Border / Valley,0,26.07259,-97.218785
+Manchaca,48209,Hays,Austin Metro,1,30.131839,-97.838603
+Ingram,48265,Kerr,Central / Rural Texas,1,30.080912,-99.261256
+Orange Grove,48249,Jim Wells,Central / Rural Texas,0,27.966554,-97.980121
+Daingerfield,48343,Morris,Central / Rural Texas,1,33.024363,-94.733971
+Tuscola,48441,Taylor,Panhandle / Plains,0,32.246292,-99.825672
+Hawkins,48499,Wood,Central / Rural Texas,0,32.642106,-95.230912
+Pointblank,48407,San Jacinto,Central / Rural Texas,0,30.772761,-95.193799
+Lexington,48287,Lee,Central / Rural Texas,1,30.410464,-97.043665
+Tolar,48221,Hood,Central / Rural Texas,0,32.372067,-97.91349
+Gordonville,48181,Grayson,Central / Rural Texas,1,33.835449,-96.844548
+Stockdale,48493,Wilson,San Antonio Metro,1,29.261337,-97.951631
+Shallowater,48303,Lubbock,Panhandle / Plains,0,33.687915,-102.000335
+San Augustine,48405,San Augustine,Central / Rural Texas,1,31.49817,-94.124653
+Leonard,48147,Fannin,Central / Rural Texas,0,33.38429,-96.257594
+Overton,48401,Rusk,Central / Rural Texas,1,32.27267,-94.943136
+Lone Oak,48231,Hunt,Central / Rural Texas,1,32.988418,-95.939411
+Falfurrias,48047,Brooks,Central / Rural Texas,0,27.227964,-98.141456
+China Spring,48309,McLennan,Central / Rural Texas,1,31.671661,-97.306965
+Mason,48319,Mason,Central / Rural Texas,0,30.728615,-99.206489
+Lakehills,48019,Bandera,Central / Rural Texas,1,29.601993,-98.94262
+Wallis,48157,Fort Bend,Houston Metro,1,29.634007,-96.050173
+Galena Park,48201,Harris,Houston Metro,1,29.739196,-95.243167
+Kenedy,48255,Karnes,Central / Rural Texas,0,28.787929,-97.859307
+Richland Hills,48439,Tarrant,Dallas-Fort Worth Metro,1,32.810825,-97.227328
+Somerset,48029,Bexar,San Antonio Metro,1,29.19167,-98.665558
+Waskom,48203,Harrison,Central / Rural Texas,0,32.463922,-94.093911
+Kemah,48167,Galveston,Houston Metro,1,29.539425,-95.037849
+Sandia,48297,Live Oak,Central / Rural Texas,1,28.051438,-97.897083
+Muleshoe,48017,Bailey,Central / Rural Texas,0,34.231745,-102.746358
+Kermit,48495,Winkler,Central / Rural Texas,0,31.85539,-103.085924
+Taft,48409,San Patricio,Central / Rural Texas,0,27.978199,-97.377057
+Merkel,48441,Taylor,Panhandle / Plains,0,32.477684,-99.993454
+Hooks,48037,Bowie,East Texas,0,33.483616,-94.273909
+Early,48049,Brown,Central / Rural Texas,0,31.746034,-98.924654
+Lipan,48143,Erath,Central / Rural Texas,1,32.535157,-98.013357
+Paige,48021,Bastrop,Austin Metro,1,30.191494,-97.148133
+Odem,48409,San Patricio,Central / Rural Texas,0,27.950952,-97.595501
+Sargent,48321,Matagorda,Central / Rural Texas,0,28.795343,-95.649922
+Newton,48351,Newton,Central / Rural Texas,0,30.820412,-93.754652
+Big Sandy,48459,Upshur,Central / Rural Texas,0,32.634352,-95.079496
+Harper,48171,Gillespie,Central / Rural Texas,0,30.292797,-99.26347
+Henrietta,48077,Clay,Central / Rural Texas,0,33.769771,-98.21971
+Yorktown,48123,DeWitt,Central / Rural Texas,1,28.977865,-97.4966
+Yantis,48499,Wood,Central / Rural Texas,0,32.908337,-95.575971
+Blue Ridge,48085,Collin,Dallas-Fort Worth Metro,1,33.299688,-96.394404
+Hico,48193,Hamilton,Central / Rural Texas,0,31.985034,-98.036674
+Scurry,48257,Kaufman,Dallas-Fort Worth Metro,1,32.471251,-96.367196
+Howe,48181,Grayson,Central / Rural Texas,0,33.517468,-96.616979
+Diana,48459,Upshur,Central / Rural Texas,0,32.715477,-94.717211
+River Oaks,48439,Tarrant,Dallas-Fort Worth Metro,0,32.770581,-97.398055
+Palmer,48139,Ellis,Dallas-Fort Worth Metro,1,32.436996,-96.688187
+Poolville,48367,Parker,Dallas-Fort Worth Metro,1,32.959475,-97.861317
+Shiner,48285,Lavaca,Central / Rural Texas,0,29.437447,-97.164954
+Sour Lake,48199,Hardin,Central / Rural Texas,0,30.148319,-94.386407
+Troy,48027,Bell,Central / Rural Texas,0,31.200298,-97.299994
+Childress,48075,Childress,Central / Rural Texas,0,34.425209,-100.218648
+Chico,48497,Wise,Dallas-Fort Worth Metro,0,33.300015,-97.834895
+Linden,48067,Cass,Central / Rural Texas,0,33.009594,-94.372479
+Beasley,48157,Fort Bend,Houston Metro,1,29.48394,-95.957616
+Zavalla,48005,Angelina,Central / Rural Texas,1,31.153453,-94.360033
+Addison,48113,Dallas,Dallas-Fort Worth Metro,1,32.955196,-96.839918
+Timpson,48419,Shelby,Central / Rural Texas,0,31.891255,-94.401984
+Newark,48497,Wise,Dallas-Fort Worth Metro,0,33.003133,-97.475197
+Karnack,48203,Harrison,Central / Rural Texas,1,32.660073,-94.161665
+Eagle Lake,48089,Colorado,Central / Rural Texas,0,29.56454,-96.325203
+Elsa,48215,Hidalgo,Border / Valley,0,26.31229,-97.995445
+Kirby,48029,Bexar,San Antonio Metro,1,29.460028,-98.388716
+Fritch,48233,Hutchinson,Central / Rural Texas,0,35.640271,-101.588376
+Kerens,48349,Navarro,Central / Rural Texas,1,32.10145,-96.217132
+Junction,48267,Kimble,Central / Rural Texas,1,30.482245,-99.775012
+Streetman,48161,Freestone,Central / Rural Texas,0,31.912826,-96.233797
+Cove,48071,Chambers,Houston Metro,1,29.810631,-94.843992
+Elkhart,48001,Anderson,Central / Rural Texas,0,31.632793,-95.560634
+May,48049,Brown,Central / Rural Texas,0,31.909433,-98.987453
+Alamo Heights,48029,Bexar,San Antonio Metro,1,29.484046,-98.46728
+Littlefield,48279,Lamb,Central / Rural Texas,0,33.914581,-102.333035
+White Oak,48183,Gregg,East Texas,0,32.534606,-94.860893
+Collinsville,48181,Grayson,Central / Rural Texas,0,33.549135,-96.908147
+Sullivan City,48215,Hidalgo,Border / Valley,0,26.288371,-98.557584
+Windcrest,48029,Bexar,San Antonio Metro,1,29.51802,-98.377136
+Cotulla,48283,La Salle,Central / Rural Texas,1,28.432456,-99.226757
+Alvord,48497,Wise,Dallas-Fort Worth Metro,1,33.359346,-97.690466
+Karnes City,48255,Karnes,Central / Rural Texas,0,28.888366,-97.9067
+Santa Rosa,48061,Cameron,Border / Valley,0,26.291618,-97.852246
+New Ulm,48089,Colorado,Central / Rural Texas,0,29.901174,-96.49343
+Hughes Springs,48067,Cass,Central / Rural Texas,1,33.010322,-94.616098
+Honey Grove,48147,Fannin,Central / Rural Texas,0,33.615655,-95.907701
+Anderson,48185,Grimes,Central / Rural Texas,0,30.518916,-95.990981
+Three Rivers,48297,Live Oak,Central / Rural Texas,0,28.483549,-98.1681
+Trinidad,48213,Henderson,Central / Rural Texas,0,32.201591,-96.111796
+Hickory Creek,48121,Denton,Dallas-Fort Worth Metro,1,33.11373,-97.040624
+Edgewood,48467,Van Zandt,Central / Rural Texas,1,32.696954,-95.865718
+Gunter,48181,Grayson,Central / Rural Texas,1,33.446295,-96.725916
+Celeste,48231,Hunt,Central / Rural Texas,0,33.276022,-96.203858
+Ballinger,48399,Runnels,Central / Rural Texas,0,31.743713,-99.957895
+Corrigan,48373,Polk,Central / Rural Texas,0,31.006105,-94.804173
+De Leon,48093,Comanche,Central / Rural Texas,0,32.112176,-98.549886
+Valley Mills,48099,Coryell,Central / Rural Texas,0,31.662322,-97.482185
+Millsap,48367,Parker,Dallas-Fort Worth Metro,1,32.716069,-97.995212
+Winona,48423,Smith,East Texas,1,32.461438,-95.109819
+Leakey,48385,Real,Central / Rural Texas,0,29.7536,-99.755439
+Hebbronville,48247,Jim Hogg,Central / Rural Texas,0,27.301225,-98.683225
+Flatonia,48149,Fayette,Central / Rural Texas,1,29.726549,-97.136142
+Denver City,48501,Yoakum,Central / Rural Texas,0,32.966164,-102.825039
+Murchison,48467,Van Zandt,Central / Rural Texas,0,32.317009,-95.705569
+Colmesneil,48457,Tyler,Central / Rural Texas,0,30.904735,-94.373253
+Oakwood,48161,Freestone,Central / Rural Texas,0,31.555495,-95.873109
+Wilmer,48113,Dallas,Dallas-Fort Worth Metro,1,32.601255,-96.684464
+Burton,48477,Washington,Central / Rural Texas,0,30.189244,-96.584909
+Iola,48185,Grimes,Central / Rural Texas,0,30.69643,-96.107112
+Mullin,48333,Mills,Central / Rural Texas,0,31.551584,-98.698155
+Port O Connor,48057,Calhoun,Central / Rural Texas,0,28.442536,-96.431965
+Robinson,48309,McLennan,Central / Rural Texas,0,31.472378,-97.125474
+Van,48467,Van Zandt,Central / Rural Texas,0,32.529789,-95.638173
+Thorndale,48331,Milam,Central / Rural Texas,1,30.622378,-97.186675
+Shelbyville,48419,Shelby,Central / Rural Texas,0,31.727131,-93.945575
+Warren,48457,Tyler,Central / Rural Texas,0,30.60661,-94.401936
+Arp,48423,Smith,East Texas,0,32.266571,-95.078114
+San Saba,48411,San Saba,Central / Rural Texas,0,31.195357,-98.724915
+Bishop,48355,Nueces,Central / Rural Texas,0,27.593306,-97.78025
+San Diego,48249,Jim Wells,Central / Rural Texas,0,27.777209,-98.247136
+Normangee,48289,Leon,Central / Rural Texas,0,31.049909,-96.124729
+Mico,48325,Medina,San Antonio Metro,1,29.546429,-98.896038
+Kingsbury,48187,Guadalupe,San Antonio Metro,1,29.668158,-97.827146
+Brownsboro,48213,Henderson,Central / Rural Texas,0,32.296791,-95.600929
+Everman,48439,Tarrant,Dallas-Fort Worth Metro,1,32.630616,-97.283988
+Inez,48469,Victoria,Central / Rural Texas,0,28.891554,-96.826763
+Oak Point,48121,Denton,Dallas-Fort Worth Metro,1,33.18156,-96.978556
+Cooper,48119,Delta,Central / Rural Texas,0,33.385098,-95.688322
+Pollok,48005,Angelina,Central / Rural Texas,0,31.434341,-94.857473
+Larue,48213,Henderson,Central / Rural Texas,0,32.143059,-95.64877
+Jersey Village,48201,Harris,Houston Metro,1,29.890655,-95.568071
+Bells,48181,Grayson,Central / Rural Texas,0,33.621857,-96.424153
+Jewett,48289,Leon,Central / Rural Texas,0,31.351913,-96.191251
+Maud,48037,Bowie,East Texas,0,33.350047,-94.313715
+Wolfe City,48231,Hunt,Central / Rural Texas,0,33.347232,-96.068975
+Stanton,48329,Midland,Panhandle / Plains,0,32.130682,-101.837161
+Brackettville,48271,Kinney,Central / Rural Texas,0,29.31214,-100.419121
+Joaquin,48419,Shelby,Central / Rural Texas,0,31.937966,-94.064099
+Trenton,48147,Fannin,Central / Rural Texas,0,33.425902,-96.330847
+La Joya,48215,Hidalgo,Border / Valley,0,26.248374,-98.477157
+Parker,48085,Collin,Dallas-Fort Worth Metro,1,33.062776,-96.62251
+Fayetteville,48149,Fayette,Central / Rural Texas,0,29.934386,-96.667265
+Tulia,48437,Swisher,Central / Rural Texas,0,34.541149,-101.760932
+Wake Village,48037,Bowie,East Texas,0,33.425018,-94.114437
+Red Rock,48021,Bastrop,Austin Metro,1,29.949382,-97.441683
+Dilley,48163,Frio,Central / Rural Texas,0,28.684188,-99.186318
+Seadrift,48057,Calhoun,Central / Rural Texas,0,28.412424,-96.69103
+Alto,48073,Cherokee,Central / Rural Texas,0,31.63191,-95.062255
+Tool,48213,Henderson,Central / Rural Texas,1,32.285661,-96.172788
+Chappell Hill,48477,Washington,Central / Rural Texas,0,30.129295,-96.262204
+Louise,48481,Wharton,Central / Rural Texas,1,29.132689,-96.400416
+Holly Lake Ranch,48499,Wood,Central / Rural Texas,0,32.71679,-95.195105
+Rocksprings,48137,Edwards,Central / Rural Texas,0,30.005396,-100.14674
+Hutchins,48113,Dallas,Dallas-Fort Worth Metro,1,32.642639,-96.706177
+Anson,48253,Jones,Central / Rural Texas,1,32.737595,-99.885355
+Queen City,48067,Cass,Central / Rural Texas,1,33.191044,-94.149709
+Campbell,48231,Hunt,Central / Rural Texas,0,33.143056,-95.941349
+Ore City,48203,Harrison,Central / Rural Texas,0,32.813203,-94.721225
+Terrell Hills,48029,Bexar,San Antonio Metro,1,29.477599,-98.446931
+Seymour,48023,Baylor,Central / Rural Texas,0,33.595501,-99.268281
+Leon Valley,48029,Bexar,San Antonio Metro,1,29.492287,-98.616088
+Haskell,48207,Haskell,Central / Rural Texas,0,33.145163,-99.714294
+Tatum,48365,Panola,Central / Rural Texas,0,32.313733,-94.570753
+Refugio,48391,Refugio,Central / Rural Texas,0,28.321356,-97.284637
+Marquez,48289,Leon,Central / Rural Texas,0,31.245376,-96.226697
+Naples,48343,Morris,Central / Rural Texas,1,33.168812,-94.659285
+Surfside Beach,48039,Brazoria,Houston Metro,0,28.958988,-95.280123
+Groveton,48455,Trinity,Central / Rural Texas,1,31.082991,-95.131626
+Nixon,48177,Gonzales,Central / Rural Texas,1,29.301437,-97.767099
+Olney,48503,Young,Central / Rural Texas,0,33.362161,-98.758351
+Lovelady,48225,Houston,Central / Rural Texas,0,31.114798,-95.490353
+Ganado,48239,Jackson,Central / Rural Texas,0,29.020543,-96.503692
+Avinger,48315,Marion,Central / Rural Texas,0,32.852193,-94.57141
+Damon,48039,Brazoria,Houston Metro,1,29.298759,-95.666406
+Itasca,48217,Hill,Central / Rural Texas,1,32.161747,-97.151934
+Hawley,48253,Jones,Central / Rural Texas,0,32.628121,-99.812451
+Baird,48059,Callahan,Central / Rural Texas,0,32.372892,-99.395983
+Mart,48309,McLennan,Central / Rural Texas,0,31.552531,-96.841439
+Harleton,48203,Harrison,Central / Rural Texas,0,32.678716,-94.550736
+Granger,48491,Williamson,Austin Metro,1,30.717719,-97.453614
+Sunset,48337,Montague,Central / Rural Texas,0,33.445999,-97.775657
+Richwood,48039,Brazoria,Houston Metro,1,29.073032,-95.412806
+Powderly,48277,Lamar,Central / Rural Texas,0,33.802423,-95.514897
+Crane,48103,Crane,Central / Rural Texas,0,31.394388,-102.352086
+Washington,48477,Washington,Central / Rural Texas,0,30.292602,-96.201442
+Gardendale,48135,Ector,Panhandle / Plains,0,32.021282,-102.351114
+Tenaha,48419,Shelby,Central / Rural Texas,0,31.940576,-94.238933
+Willow Park,48367,Parker,Dallas-Fort Worth Metro,0,32.749278,-97.649164
+Riesel,48309,McLennan,Central / Rural Texas,0,31.475615,-96.926738
+Meadows Place,48157,Fort Bend,Houston Metro,1,29.652465,-95.589729
+Sonora,48435,Sutton,Central / Rural Texas,0,30.553802,-100.630811
+Weston Lakes,48157,Fort Bend,Houston Metro,0,29.665171,-95.936149
+Elm Mott,48309,McLennan,Central / Rural Texas,0,31.685527,-97.089667
+Friona,48369,Parmer,Central / Rural Texas,0,34.631615,-102.720464
+Muenster,48097,Cooke,Central / Rural Texas,0,33.657804,-97.380317
+Dimmitt,48069,Castro,Central / Rural Texas,0,34.544992,-102.320488
+Rice,48349,Navarro,Central / Rural Texas,0,32.227766,-96.489532
+Waelder,48177,Gonzales,Central / Rural Texas,0,29.70763,-97.306026
+Fort Davis,48243,Jeff Davis,Central / Rural Texas,0,30.600799,-103.969372
+Omaha,48343,Morris,Central / Rural Texas,0,33.171996,-94.758068
+Garrison,48347,Nacogdoches,Central / Rural Texas,0,31.814315,-94.531091
+Laguna Vista,48061,Cameron,Border / Valley,0,26.110248,-97.301263
+Hubbard,48217,Hill,Central / Rural Texas,0,31.844131,-96.79648
+Post,48169,Garza,Central / Rural Texas,0,33.199276,-101.397284
+Bangs,48049,Brown,Central / Rural Texas,0,31.710247,-99.141631
+Boling,48481,Wharton,Central / Rural Texas,0,29.271775,-95.948039
+Shavano Park,48029,Bexar,San Antonio Metro,1,29.58615,-98.560038
+Keene,48251,Johnson,Dallas-Fort Worth Metro,0,32.392723,-97.329594
+Ranger,48133,Eastland,Central / Rural Texas,0,32.473761,-98.685963
+Lake Worth,48439,Tarrant,Dallas-Fort Worth Metro,0,32.812581,-97.43824
+Scroggins,48159,Franklin,Central / Rural Texas,0,33.042201,-95.19367
+Spearman,48195,Hansford,Central / Rural Texas,1,36.191875,-101.199124
+Burkeville,48351,Newton,Central / Rural Texas,0,31.065853,-93.63035
+Center Point,48265,Kerr,Central / Rural Texas,0,29.940228,-99.035644
+Goodrich,48373,Polk,Central / Rural Texas,0,30.592966,-94.922886
+Menard,48327,Menard,Central / Rural Texas,0,30.895325,-99.805138
+Stamford,48253,Jones,Central / Rural Texas,0,32.926897,-99.796935
+Castle Hills,48029,Bexar,San Antonio Metro,1,29.519686,-98.516702
+Ozona,48105,Crockett,Central / Rural Texas,1,30.696947,-101.220836
+Presidio,48377,Presidio,Central / Rural Texas,0,29.586228,-104.361617
+Crawford,48309,McLennan,Central / Rural Texas,1,31.561795,-97.403856
+Bluff Dale,48143,Erath,Central / Rural Texas,0,32.319335,-98.018579
+Bogata,48387,Red River,Central / Rural Texas,0,33.459653,-95.17717
+Buchanan Dam,48299,Llano,Central / Rural Texas,0,30.749158,-98.461342
+Electra,48485,Wichita,Panhandle / Plains,0,34.008369,-98.90693
+Jonestown,48453,Travis,Austin Metro,1,30.476624,-97.933474
+Matagorda,48321,Matagorda,Central / Rural Texas,0,28.677845,-95.976512
+Canadian,48211,Hemphill,Central / Rural Texas,0,35.902838,-100.369116
+Axtell,48309,McLennan,Central / Rural Texas,0,31.656286,-96.961921
+Broaddus,48405,San Augustine,Central / Rural Texas,1,31.236684,-94.210595
+Cumby,48223,Hopkins,Central / Rural Texas,0,33.116725,-95.815891
+Thrall,48491,Williamson,Austin Metro,1,30.559264,-97.27491
+Cresson,48367,Parker,Dallas-Fort Worth Metro,1,32.545155,-97.624706
+Blossom,48277,Lamar,Central / Rural Texas,0,33.65966,-95.373714
+Beach City,48071,Chambers,Houston Metro,1,29.71999,-94.860061
+Point,48379,Rains,Central / Rural Texas,0,32.868867,-95.84471
+North Zulch,48313,Madison,Central / Rural Texas,0,30.894368,-96.091371
+Italy,48139,Ellis,Dallas-Fort Worth Metro,1,32.183607,-96.879901
+Eldorado,48413,Schleicher,Central / Rural Texas,0,30.868921,-100.569987
+Martindale,48055,Caldwell,Austin Metro,1,29.83281,-97.851967
+Bremond,48395,Robertson,Central / Rural Texas,0,31.170997,-96.66617
+Hideaway,48423,Smith,East Texas,0,32.483269,-95.456143
+Mountain Home,48385,Real,Central / Rural Texas,0,30.166689,-99.451358
+Runaway Bay,48497,Wise,Dallas-Fort Worth Metro,0,33.173007,-97.880796
+Falls City,48255,Karnes,Central / Rural Texas,1,28.993946,-98.043726
+Fischer,48091,Comal,San Antonio Metro,1,29.958929,-98.234313
+Winters,48399,Runnels,Central / Rural Texas,0,31.962007,-99.96077
+Fair Oaks Ranch,48091,Comal,San Antonio Metro,1,29.750085,-98.643297
+Eddy,48309,McLennan,Central / Rural Texas,0,31.296568,-97.252681
+Edgecliff Village,48439,Tarrant,Dallas-Fort Worth Metro,0,32.654534,-97.342272
+Floydada,48153,Floyd,Central / Rural Texas,0,33.972987,-101.326936
+Providence Village,48121,Denton,Dallas-Fort Worth Metro,1,33.243176,-96.951042
+Rio Vista,48251,Johnson,Dallas-Fort Worth Metro,0,32.221728,-97.396976
+Round Top,48149,Fayette,Central / Rural Texas,0,30.048109,-96.703982
+Bartlett,48331,Milam,Central / Rural Texas,0,30.796408,-97.417534
+Big Lake,48383,Reagan,Central / Rural Texas,0,31.203884,-101.461898
+Granite Shoals,48053,Burnet,Central / Rural Texas,1,30.593534,-98.375596
+Tahoka,48305,Lynn,Central / Rural Texas,0,33.190516,-101.822451
+Rosebud,48145,Falls,Central / Rural Texas,0,31.091059,-96.973357
+Woodsboro,48391,Refugio,Central / Rural Texas,0,28.224952,-97.315296
+Cat Spring,48015,Austin,Central / Rural Texas,0,29.819441,-96.359613
+Danbury,48039,Brazoria,Houston Metro,1,29.226783,-95.338498
+Port Bolivar,48167,Galveston,Houston Metro,0,29.438238,-94.67157
+De Berry,48365,Panola,Central / Rural Texas,0,32.293513,-94.166236
+Lometa,48281,Lampasas,Central / Rural Texas,1,31.229562,-98.391565
+Tornillo,48141,El Paso,Border / Valley,0,31.450088,-106.091067
+Fulton,48007,Aransas,Central / Rural Texas,1,28.06996,-97.04212
+Morgan,48035,Bosque,Central / Rural Texas,0,31.990437,-97.498729
+Idalou,48303,Lubbock,Panhandle / Plains,0,33.677806,-101.688938
+Ovilla,48139,Ellis,Dallas-Fort Worth Metro,1,32.525727,-96.88875
+Price,48043,Brewster,Central / Rural Texas,1,32.05626,-95.094661
+Hull,48291,Liberty,Houston Metro,1,30.189335,-94.674221
+Holland,48027,Bell,Central / Rural Texas,1,30.886869,-97.381033
+Lott,48145,Falls,Central / Rural Texas,1,31.19483,-97.050785
+Van Vleck,48321,Matagorda,Central / Rural Texas,0,29.025697,-95.875751
+Panhandle,48065,Carson,Central / Rural Texas,1,35.308569,-101.412134
+Cross Plains,48059,Callahan,Central / Rural Texas,0,32.12836,-99.176856
+Bronson,48403,Sabine,Central / Rural Texas,1,31.336681,-94.015533
+Moore,48163,Frio,Central / Rural Texas,1,29.059373,-98.982075
+Midway,48313,Madison,Central / Rural Texas,0,31.025952,-95.765775
+Marfa,48377,Presidio,Central / Rural Texas,1,30.287958,-104.018248
+Jamaica Beach,48167,Galveston,Houston Metro,0,29.190581,-94.98021
+Lake Kiowa,48097,Cooke,Central / Rural Texas,0,33.570938,-97.014628
+Rogers,48027,Bell,Central / Rural Texas,0,30.943151,-97.237249
+Meridian,48035,Bosque,Central / Rural Texas,0,31.921353,-97.681301
+Abernathy,48189,Hale,Central / Rural Texas,0,33.835479,-101.848339
+Freer,48131,Duval,Central / Rural Texas,0,27.885036,-98.605153
+Sunrise Beach,48299,Llano,Central / Rural Texas,0,30.60962,-98.435034
+Lyford,48489,Willacy,Central / Rural Texas,0,26.396112,-97.772006
+Hunt,48265,Kerr,Central / Rural Texas,1,30.047235,-99.404857
+Hollywood Park,48029,Bexar,San Antonio Metro,1,29.599788,-98.484577
+Cushing,48347,Nacogdoches,Central / Rural Texas,0,31.802876,-94.845145
+Coupland,48491,Williamson,Austin Metro,1,30.457962,-97.405049
+Albany,48417,Shackelford,Central / Rural Texas,0,32.729815,-99.28229
+Thornton,48293,Limestone,Central / Rural Texas,0,31.370928,-96.435701
+Mount Enterprise,48401,Rusk,Central / Rural Texas,0,31.939063,-94.690158
+Quanah,48197,Hardeman,Central / Rural Texas,0,34.293962,-99.75469
+Medina,48019,Bandera,Central / Rural Texas,1,29.820438,-99.27922
+Simms,48037,Bowie,East Texas,0,33.356456,-94.508111
+Shamrock,48483,Wheeler,Central / Rural Texas,0,35.215296,-100.253572
+Savoy,48147,Fannin,Central / Rural Texas,0,33.615351,-96.346454
+Blum,48217,Hill,Central / Rural Texas,0,32.11089,-97.38552
+Wellington,48087,Collingsworth,Central / Rural Texas,0,34.85688,-100.218337
+Charlotte,48013,Atascosa,Central / Rural Texas,1,28.870783,-98.703653
+Premont,48249,Jim Wells,Central / Rural Texas,0,27.370874,-98.134675
+Sumner,48277,Lamar,Central / Rural Texas,0,33.736136,-95.721074
+West Tawakoni,48231,Hunt,Central / Rural Texas,0,32.898827,-96.028986
+Wortham,48161,Freestone,Central / Rural Texas,0,31.807505,-96.446216
+Crossroads,48121,Denton,Dallas-Fort Worth Metro,1,33.223309,-96.984506
+Tioga,48181,Grayson,Central / Rural Texas,0,33.471334,-96.913787
+Avery,48387,Red River,Central / Rural Texas,0,33.544841,-94.785376
+Detroit,48387,Red River,Central / Rural Texas,0,33.688099,-95.263558
+Saint Paul,48085,Collin,Dallas-Fort Worth Metro,1,33.0554,-96.554458
+Lantana,48121,Denton,Dallas-Fort Worth Metro,1,33.092697,-97.11921
+Bee Cave,48453,Travis,Austin Metro,1,30.312751,-97.968279
+Stinnett,48233,Hutchinson,Central / Rural Texas,0,35.829319,-101.45332
+Rancho Viejo,48061,Cameron,Border / Valley,0,26.035855,-97.553563
+Beckville,48365,Panola,Central / Rural Texas,0,32.237478,-94.433659
+Sadler,48181,Grayson,Central / Rural Texas,0,33.731499,-96.845401
+Gordon,48363,Palo Pinto,Central / Rural Texas,0,32.581069,-98.320505
+Calvert,48395,Robertson,Central / Rural Texas,0,30.991128,-96.669927
+Pt Aransas,48355,Nueces,Central / Rural Texas,0,27.801663,-97.098587
+Moulton,48285,Lavaca,Central / Rural Texas,0,29.570256,-97.118082
+Covington,48217,Hill,Central / Rural Texas,0,32.16917,-97.275573
+Shady Shores,48121,Denton,Dallas-Fort Worth Metro,1,33.159941,-97.038575
+Gary,48365,Panola,Central / Rural Texas,0,32.030326,-94.397207
+Clarendon,48129,Donley,Central / Rural Texas,1,34.924657,-100.897309
+Robert Lee,48081,Coke,Central / Rural Texas,1,31.89755,-100.513761
+Milano,48331,Milam,Central / Rural Texas,0,30.697685,-96.870605
+Nash,48037,Bowie,East Texas,1,33.430448,-94.140048
+Frost,48349,Navarro,Central / Rural Texas,0,32.0283,-96.78235
+Rising Star,48133,Eastland,Central / Rural Texas,0,32.106436,-98.970342
+Bayou Vista,48167,Galveston,Houston Metro,0,29.325686,-94.939135
+Hudson Oaks,48367,Parker,Dallas-Fort Worth Metro,0,32.745659,-97.703526
+Mcgregor,48309,McLennan,Central / Rural Texas,0,31.453547,-97.371517
+Kennard,48225,Houston,Central / Rural Texas,0,31.345672,-95.172191
+Hamlin,48253,Jones,Central / Rural Texas,0,32.873429,-100.120439
+Hale Center,48189,Hale,Central / Rural Texas,0,34.064153,-101.853936
+Memphis,48191,Hall,Central / Rural Texas,1,34.723624,-100.537072
+Christoval,48451,Tom Green,Central / Rural Texas,0,31.192164,-100.494303
+Pt Bolivar,48167,Galveston,Houston Metro,0,29.422836,-94.686331
+Tiki Island,48167,Galveston,Houston Metro,0,29.297947,-94.916237
+West Lake Hills,48453,Travis,Austin Metro,1,30.289901,-97.805792
+Sabinal,48463,Uvalde,Central / Rural Texas,0,29.333157,-99.491508
+Evant,48193,Hamilton,Central / Rural Texas,0,31.478047,-98.138099
+Santa Anna,48083,Coleman,Central / Rural Texas,0,31.717258,-99.308767
+Snook,48051,Burleson,Central / Rural Texas,0,30.470987,-96.472466
+Richards,48185,Grimes,Central / Rural Texas,0,30.572672,-95.829148
+Santo,48363,Palo Pinto,Central / Rural Texas,0,32.618313,-98.172305
+Hungerford,48481,Wharton,Central / Rural Texas,0,29.393883,-96.049692
+Mt Pleasant,48449,Titus,Central / Rural Texas,0,33.178064,-94.968777
+Garden Ridge,48091,Comal,San Antonio Metro,1,29.640447,-98.309701
+Dawson,48349,Navarro,Central / Rural Texas,1,31.897231,-96.698223
+Monte Alto,48215,Hidalgo,Border / Valley,0,26.36777,-97.986457
+Saint Jo,48337,Montague,Central / Rural Texas,0,33.714365,-97.535772
+Skidmore,48025,Bee,Central / Rural Texas,0,28.253677,-97.683101
+Maypearl,48139,Ellis,Dallas-Fort Worth Metro,1,32.307195,-97.023881
+Uhland,48209,Hays,Austin Metro,1,29.968674,-97.80587
+Claude,48011,Armstrong,Central / Rural Texas,0,35.096688,-101.393131
+Holliday,48009,Archer,Central / Rural Texas,0,33.766989,-98.705874
+Milford,48139,Ellis,Dallas-Fort Worth Metro,1,32.124111,-96.976669
+Tow,48299,Llano,Central / Rural Texas,1,30.837347,-98.444515
+Strawn,48363,Palo Pinto,Central / Rural Texas,0,32.709929,-98.49003
+Mc Queeney,48187,Guadalupe,San Antonio Metro,1,29.606009,-98.038004
+The Hills,48453,Travis,Austin Metro,1,30.346301,-97.98649
+La Pryor,48507,Zavala,Central / Rural Texas,0,28.953051,-99.857757
+Call,48351,Newton,Central / Rural Texas,0,30.609068,-93.833249
+Double Oak,48121,Denton,Dallas-Fort Worth Metro,1,33.06745,-97.116948
+Lone Star,48343,Morris,Central / Rural Texas,0,32.922093,-94.708414
+Stratford,48421,Sherman,Central / Rural Texas,1,36.315014,-102.061543
+Meadowlakes,48053,Burnet,Central / Rural Texas,1,30.562756,-98.295943
+Purdon,48349,Navarro,Central / Rural Texas,0,31.957156,-96.634294
+Spurger,48457,Tyler,Central / Rural Texas,0,30.663382,-94.173377
+Pt,48379,Rains,Central / Rural Texas,1,32.879706,-95.869245
+Spur,48125,Dickens,Central / Rural Texas,0,33.431119,-100.824086
+Barry,48349,Navarro,Central / Rural Texas,0,32.073847,-96.639372
+Combine,48113,Dallas,Dallas-Fort Worth Metro,1,32.58569,-96.515124
+Rosanky,48055,Caldwell,Austin Metro,1,29.880459,-97.340991
+Liverpool,48039,Brazoria,Houston Metro,1,29.285028,-95.265823
+Ledbetter,48149,Fayette,Central / Rural Texas,0,30.18569,-96.770633
+Wills Pt,48467,Van Zandt,Central / Rural Texas,0,32.739477,-95.994344
+Concan,48463,Uvalde,Central / Rural Texas,0,29.51438,-99.714872
+Perrin,48237,Jack,Central / Rural Texas,0,33.008533,-98.044525
+Bivins,48067,Cass,Central / Rural Texas,0,32.953576,-94.13501
+Pineland,48403,Sabine,Central / Rural Texas,1,31.25765,-93.970588
+Harwood,48177,Gonzales,Central / Rural Texas,0,29.694488,-97.462298
+Blessing,48321,Matagorda,Central / Rural Texas,0,28.871107,-96.215214
+El Cenizo,48479,Webb,Border / Valley,0,27.340081,-99.499159
+Blanket,48049,Brown,Central / Rural Texas,0,31.821759,-98.811252
+Como,48223,Hopkins,Central / Rural Texas,0,33.016066,-95.469212
+Gregory,48409,San Patricio,Central / Rural Texas,0,27.927551,-97.294851
+Fruitvale,48467,Van Zandt,Central / Rural Texas,0,32.685923,-95.789284
+Guy,48157,Fort Bend,Central / Rural Texas,1,29.323771,-95.782903
+Camp Wood,48385,Real,Central / Rural Texas,1,29.693556,-99.980913
+Leesburg,48063,Camp,Central / Rural Texas,0,32.977732,-95.120512
+Bloomington,48469,Victoria,Central / Rural Texas,0,28.659,-96.895659
+Miles,48399,Runnels,Central / Rural Texas,0,31.573565,-100.199879
+Cockrell Hill,48113,Dallas,Dallas-Fort Worth Metro,1,32.738211,-96.888624
+Prairie View,48473,Waller,Houston Metro,0,30.079864,-95.987713
+Olmito,48061,Cameron,Border / Valley,0,26.021556,-97.536818
+Jones Creek,48039,Brazoria,Houston Metro,0,28.974799,-95.471755
+Archer City,48009,Archer,Central / Rural Texas,0,33.600315,-98.629219
+Wheeler,48483,Wheeler,Central / Rural Texas,0,35.438412,-100.257256
+La Coste,48325,Medina,San Antonio Metro,1,29.313618,-98.81787
+Poth,48493,Wilson,Central / Rural Texas,0,29.06938,-98.080718
+Cookville,48449,Titus,Central / Rural Texas,0,33.219443,-94.863972
+Garwood,48089,Colorado,Central / Rural Texas,0,29.451192,-96.452889
+Gilchrist,48167,Galveston,Houston Metro,0,29.512073,-94.509112
+Aquilla,48217,Hill,Central / Rural Texas,0,31.803759,-97.249726
+Riviera,48273,Kleberg,Central / Rural Texas,1,27.316502,-97.744474
+Seagraves,48165,Gaines,Central / Rural Texas,0,32.944219,-102.565808
+Gorman,48093,Comanche,Central / Rural Texas,0,32.213843,-98.684689
+Dalworthington Gardens,48439,Tarrant,Dallas-Fort Worth Metro,1,32.693846,-97.157679
+Roscoe,48353,Nolan,Central / Rural Texas,0,32.43319,-100.550022
+Ralls,48107,Crosby,Central / Rural Texas,0,33.680305,-101.386132
+Anthony,48141,El Paso,Border / Valley,1,31.992224,-106.560474
+Blooming Grove,48349,Navarro,Central / Rural Texas,0,32.096348,-96.712538
+Ladonia,48147,Fannin,Central / Rural Texas,0,33.424276,-95.948636
+Talco,48449,Titus,Central / Rural Texas,1,33.337084,-95.144032
+Blue Mound,48439,Tarrant,Dallas-Fort Worth Metro,0,32.8591,-97.340169
+Chilton,48145,Falls,Central / Rural Texas,1,31.296947,-97.066519
+Cottonwood Shores,48053,Burnet,Central / Rural Texas,0,30.554345,-98.327487
+Mertzon,48235,Irion,Central / Rural Texas,0,31.280432,-100.80953
+Carmine,48149,Fayette,Central / Rural Texas,0,30.159016,-96.691054
+Farwell,48369,Parmer,Central / Rural Texas,0,34.388582,-102.99862
+Evadale,48241,Jasper,Central / Rural Texas,0,30.328151,-94.077388
+Pantego,48439,Tarrant,Dallas-Fort Worth Metro,1,32.716606,-97.157338
+Rotan,48151,Fisher,Central / Rural Texas,0,32.851693,-100.463521
+Sunray,48341,Moore,Central / Rural Texas,0,36.010106,-101.818461
+Runge,48255,Karnes,Central / Rural Texas,0,28.886222,-97.717228
+Westworth Village,48439,Tarrant,Dallas-Fort Worth Metro,1,32.757772,-97.413409
+Dime Box,48287,Lee,Central / Rural Texas,1,30.356737,-96.836536
+Village Mills,48199,Hardin,Central / Rural Texas,0,30.517826,-94.42887
+Utopia,48019,Bandera,Central / Rural Texas,0,29.609637,-99.52849
+Milam,48403,Sabine,Central / Rural Texas,1,31.497599,-93.829505
+Westlake,48439,Tarrant,Dallas-Fort Worth Metro,1,32.974132,-97.19083
+Hamshire,48245,Jefferson,East Texas,0,29.862677,-94.309568
+Buckholts,48331,Milam,Central / Rural Texas,0,30.838032,-97.140813
+Ropesville,48219,Hockley,Central / Rural Texas,0,33.437144,-102.156275
+Silverton,48045,Briscoe,Central / Rural Texas,0,34.50043,-101.303524
+Telephone,48147,Fannin,Central / Rural Texas,0,33.752677,-96.030292
+Oakhurst,48407,San Jacinto,Central / Rural Texas,0,30.741116,-95.302372
+Little River Academy,48027,Bell,Central / Rural Texas,0,30.986648,-97.359621
+Bellevue,48077,Clay,Central / Rural Texas,0,33.593811,-98.035355
+Palmhurst,48215,Hidalgo,Border / Valley,0,26.262626,-98.307874
+Palo Pinto,48363,Palo Pinto,Central / Rural Texas,0,32.685896,-98.291045
+Lockney,48153,Floyd,Central / Rural Texas,0,34.109271,-101.422697
+Dodd City,48147,Fannin,Central / Rural Texas,0,33.591837,-96.079759
+Plains,48501,Yoakum,Central / Rural Texas,0,33.187363,-102.836029
+Ravenna,48147,Fannin,Central / Rural Texas,0,33.699259,-96.228911
+Oak Pt,48121,Denton,Dallas-Fort Worth Metro,1,33.182838,-96.98656
+Mc Dade,48021,Bastrop,Austin Metro,1,30.286122,-97.225353
+Olton,48279,Lamb,Central / Rural Texas,0,34.187891,-102.134368
+Morgans Pt Resort,48027,Bell,Central / Rural Texas,0,31.151818,-97.459558
+Etoile,48347,Nacogdoches,Central / Rural Texas,0,31.357301,-94.419208
+Alleyton,48089,Colorado,Central / Rural Texas,0,29.711008,-96.442223
+Abbott,48217,Hill,Central / Rural Texas,0,31.863789,-97.064978
+Forestburg,48337,Montague,Central / Rural Texas,0,33.519748,-97.545303
+Ivanhoe,48147,Fannin,Central / Rural Texas,0,33.688283,-96.090703
+Buffalo Gap,48441,Taylor,Panhandle / Plains,0,32.279807,-99.826967
+Olmos Park,48029,Bexar,San Antonio Metro,1,29.474563,-98.487704
+Wells,48073,Cherokee,Central / Rural Texas,0,31.521194,-94.987448
+Benavides,48131,Duval,Central / Rural Texas,0,27.602801,-98.414905
+Kosse,48293,Limestone,Central / Rural Texas,0,31.306904,-96.629365
+Oyster Creek,48039,Brazoria,Houston Metro,0,28.999195,-95.326274
+Shoreacres,48201,Harris,Houston Metro,1,29.620302,-95.016778
+Douglass,48347,Nacogdoches,Central / Rural Texas,0,31.652927,-94.869821
+Mount Calm,48217,Hill,Central / Rural Texas,0,31.74362,-96.879676
+Hilltop Lakes,48289,Leon,Central / Rural Texas,0,31.077359,-96.203888
+Tom Bean,48181,Grayson,Central / Rural Texas,0,33.52585,-96.488807
+Brashear,48223,Hopkins,Central / Rural Texas,0,33.047974,-95.723031
+D Hanis,48325,Medina,San Antonio Metro,1,29.348534,-99.290733
+Bartonville,48121,Denton,Dallas-Fort Worth Metro,1,33.080954,-97.150667
+Morton,48079,Cochran,Central / Rural Texas,0,33.706476,-102.738945
+Dike,48223,Hopkins,Central / Rural Texas,0,33.252435,-95.474422
+Crosbyton,48107,Crosby,Central / Rural Texas,1,33.654711,-101.236338
+Anton,48219,Hockley,Central / Rural Texas,0,33.793684,-102.148959
+Tennessee Colony,48001,Anderson,Central / Rural Texas,0,31.848702,-95.856061
+Jonesboro,48099,Coryell,Central / Rural Texas,0,31.612299,-97.898567
+Mccamey,48461,Upton,Central / Rural Texas,0,31.13484,-102.208947
+Throckmorton,48447,Throckmorton,Central / Rural Texas,0,33.170491,-99.178838
+Bon Wier,48351,Newton,Central / Rural Texas,0,30.699041,-93.701298
+Cactus,48341,Moore,Central / Rural Texas,0,36.032401,-101.994173
+Eden,48095,Concho,Central / Rural Texas,0,31.221076,-99.838991
+Ector,48147,Fannin,Central / Rural Texas,0,33.577376,-96.274637
+Newcastle,48503,Young,Central / Rural Texas,0,33.19909,-98.779218
+Bovina,48369,Parmer,Central / Rural Texas,0,34.515143,-102.881082
+Lincoln,48287,Lee,Central / Rural Texas,0,30.304508,-96.961096
+Bruceville Eddy,48309,McLennan,Central / Rural Texas,0,31.349247,-97.23438
+Moscow,48373,Polk,Central / Rural Texas,0,30.919674,-94.825645
+Ovalo,48441,Taylor,Panhandle / Plains,0,32.163697,-99.800052
+Sudan,48279,Lamb,Central / Rural Texas,0,34.034106,-102.608276
+Walnut Springs,48035,Bosque,Central / Rural Texas,0,32.078279,-97.77249
+Smiley,48177,Gonzales,Central / Rural Texas,0,29.261246,-97.617637
+Apple Springs,48455,Trinity,Central / Rural Texas,0,31.204976,-95.002014
+Paducah,48101,Cottle,Central / Rural Texas,1,33.948795,-100.244596
+Elysian Fields,48203,Harrison,Central / Rural Texas,1,32.399038,-94.196253
+Bronte,48081,Coke,Central / Rural Texas,0,31.879197,-100.280676
+Carlsbad,48451,Tom Green,Central / Rural Texas,0,31.603349,-100.650793
+East Tawakoni,48379,Rains,Central / Rural Texas,0,32.897004,-95.945293
+Markham,48321,Matagorda,Central / Rural Texas,0,28.960558,-96.070728
+Pickton,48223,Hopkins,Central / Rural Texas,0,33.048406,-95.392623
+Pattison,48473,Waller,Houston Metro,0,29.846089,-96.010836
+Sheridan,48089,Colorado,Central / Rural Texas,1,29.504844,-96.669453
+Gustine,48093,Comanche,Central / Rural Texas,0,31.835814,-98.387211
+Josephine,48085,Collin,Dallas-Fort Worth Metro,1,33.057434,-96.316157
+Blackwell,48081,Coke,Central / Rural Texas,0,32.080669,-100.300298
+Hermleigh,48415,Scurry,Central / Rural Texas,0,32.634095,-100.775565
+Zephyr,48333,Mills,Central / Rural Texas,0,31.693358,-98.779334
+Mcqueeney,48187,Guadalupe,San Antonio Metro,1,29.606325,-98.040243
+Lakeside,48439,Tarrant,Dallas-Fort Worth Metro,1,32.813733,-97.48854
+Batson,48199,Hardin,Central / Rural Texas,0,30.227927,-94.603302
+Bigfoot,48163,Frio,Central / Rural Texas,1,29.040894,-98.819091
+Coahoma,48227,Howard,Central / Rural Texas,0,32.309599,-101.300722
+Saratoga,48199,Hardin,Central / Rural Texas,0,30.3006,-94.534654
+Copper Canyon,48121,Denton,Dallas-Fort Worth Metro,1,33.085586,-97.094283
+Kopperl,48035,Bosque,Central / Rural Texas,0,32.100642,-97.539375
+Quemado,48323,Maverick,Border / Valley,0,28.939091,-100.594191
+Munday,48275,Knox,Central / Rural Texas,0,33.453238,-99.629356
+Niederwald,48209,Hays,Austin Metro,1,30.013675,-97.751894
+Douglassville,48067,Cass,Central / Rural Texas,1,33.167229,-94.36277
+Knox City,48275,Knox,Central / Rural Texas,0,33.41542,-99.814104
+Bloomburg,48067,Cass,Central / Rural Texas,0,33.139555,-94.061841
+Round Mountain,48031,Blanco,Central / Rural Texas,1,30.433995,-98.310689
+Vinton,48141,El Paso,Border / Valley,0,31.956534,-106.595527
+Gause,48331,Milam,Central / Rural Texas,0,30.783014,-96.745305
+Annona,48387,Red River,Central / Rural Texas,0,33.532481,-94.888769
+Laneville,48401,Rusk,Central / Rural Texas,0,32.002083,-94.82643
+Savannah,48121,Denton,Dallas-Fort Worth Metro,1,33.224387,-96.931518
+Holiday Lakes,48039,Brazoria,Houston Metro,0,29.203987,-95.508802
+Sebastian,48489,Willacy,Central / Rural Texas,0,26.349318,-97.782663
+Nordheim,48123,DeWitt,Central / Rural Texas,0,28.923578,-97.611641
+Aspermont,48433,Stonewall,Central / Rural Texas,0,33.14417,-100.236878
+Aurora,48497,Wise,Dallas-Fort Worth Metro,0,33.062923,-97.507133
+Chester,48373,Polk,Central / Rural Texas,0,30.924476,-94.596229
+Sundown,48219,Hockley,Central / Rural Texas,0,33.455307,-102.479497
+Asherton,48127,Dimmit,Central / Rural Texas,0,28.443031,-99.758569
+Brookside Village,48039,Brazoria,Houston Metro,1,29.590089,-95.31448
+Center Pt,48265,Kerr,Central / Rural Texas,0,29.939955,-99.026728
+White Deer,48065,Carson,Central / Rural Texas,0,35.421267,-101.171574
+Wallisville,48071,Chambers,Houston Metro,0,29.852201,-94.695921
+Oglesby,48099,Coryell,Central / Rural Texas,0,31.427867,-97.538241
+West Point,48149,Fayette,Central / Rural Texas,0,29.925057,-97.023131
+Arthur City,48277,Lamar,Central / Rural Texas,0,33.859311,-95.592093
+Hankamer,48071,Chambers,Houston Metro,0,29.863134,-94.614624
+La Villa,48215,Hidalgo,Border / Valley,0,26.29786,-97.929762
+Marietta,48067,Cass,Central / Rural Texas,0,33.166191,-94.513992
+Mclean,48179,Gray,Central / Rural Texas,0,35.227202,-100.596737
+Rochelle,48411,San Saba,Central / Rural Texas,1,31.315205,-99.159218
+Clear Lake Shores,48167,Galveston,Houston Metro,1,29.546497,-95.032343
+Brookston,48277,Lamar,Central / Rural Texas,0,33.648656,-95.692311
+Port Mansfield,48489,Willacy,Central / Rural Texas,0,26.554107,-97.430468
+Iredell,48035,Bosque,Central / Rural Texas,0,31.982943,-97.872368
+Van Horn,48109,Culberson,Central / Rural Texas,0,31.047432,-104.819827
+Progreso,48215,Hidalgo,Border / Valley,0,26.094172,-97.959926
+Iraan,48371,Pecos,Central / Rural Texas,0,30.913447,-101.906089
+Muldoon,48149,Fayette,Central / Rural Texas,0,29.822352,-97.066763
+Sterling City,48431,Sterling,Central / Rural Texas,0,31.839465,-100.990415
+El Lago,48201,Harris,Houston Metro,1,29.573093,-95.042977
+Windthorst,48009,Archer,Central / Rural Texas,0,33.558089,-98.447147
+China,48245,Jefferson,East Texas,0,30.057152,-94.34521
+Brock,48367,Parker,Dallas-Fort Worth Metro,0,32.666933,-97.909216
+Booker,48389,Reeves,Central / Rural Texas,0,36.385002,-100.501041
+Montague,48337,Montague,Central / Rural Texas,0,33.647424,-97.709371
+Lorenzo,48107,Crosby,Central / Rural Texas,0,33.669149,-101.540376
+Leona,48289,Leon,Central / Rural Texas,0,31.141487,-95.917598
+Petersburg,48189,Hale,Central / Rural Texas,0,33.874594,-101.601725
+Shenandoah,48339,Montgomery,Houston Metro,1,30.187405,-95.459582
+Garden City,48173,Glasscock,Central / Rural Texas,0,31.839134,-101.517036
+Tye,48441,Taylor,Panhandle / Plains,0,32.445146,-99.867736
+Deport,48277,Lamar,Central / Rural Texas,0,33.518895,-95.313754
+Roby,48151,Fisher,Central / Rural Texas,0,32.729028,-100.382816
+Lindsay,48097,Cooke,Central / Rural Texas,0,33.630996,-97.234118
+Batesville,48507,Zavala,Central / Rural Texas,0,28.955282,-99.6124
+Devers,48291,Liberty,Houston Metro,0,29.990207,-94.595094
+Pt Isabel,48061,Cameron,Border / Valley,0,26.090098,-97.252977
+Roxton,48277,Lamar,Central / Rural Texas,0,33.539031,-95.739516
+Chireno,48347,Nacogdoches,Central / Rural Texas,0,31.500782,-94.393113
+Hillister,48457,Tyler,Central / Rural Texas,0,30.683965,-94.32459
+Terlingua,48043,Brewster,Central / Rural Texas,1,29.444754,-103.494924
+Loraine,48335,Mitchell,Central / Rural Texas,0,32.402361,-100.72079
+Happy,48437,Swisher,Central / Rural Texas,0,34.752881,-101.871744
+Stonewall,48171,Gillespie,Central / Rural Texas,0,30.214275,-98.644692
+Briggs,48053,Burnet,Central / Rural Texas,1,30.925271,-97.938957
+Tivoli,48391,Refugio,Central / Rural Texas,0,28.459939,-96.902429
+Rankin,48461,Upton,Central / Rural Texas,0,31.234305,-101.93464
+China Grove,48029,Bexar,San Antonio Metro,1,29.396144,-98.345657
+Stowell,48071,Chambers,Houston Metro,0,29.787264,-94.378462
+Saltillo,48223,Hopkins,Central / Rural Texas,0,33.158219,-95.357715
+Old River Winfree,48071,Chambers,Houston Metro,1,29.881527,-94.824829
+Gruver,48195,Hansford,Central / Rural Texas,0,36.267267,-101.42799
+Fred,48457,Tyler,Central / Rural Texas,0,30.57004,-94.210513
+Kendleton,48157,Fort Bend,Houston Metro,0,29.45192,-96.001333
+Combes,48061,Cameron,Border / Valley,0,26.255598,-97.724517
+Montalba,48001,Anderson,Central / Rural Texas,0,31.92478,-95.790867
+Richland Springs,48411,San Saba,Central / Rural Texas,0,31.299183,-98.941829
+Wilson,48305,Lynn,Central / Rural Texas,0,33.315984,-101.759121
+Pattonville,48277,Lamar,Central / Rural Texas,0,33.539583,-95.408858
+Crowell,48155,Foard,Central / Rural Texas,0,33.97447,-99.703983
+Ransom Canyon,48303,Lubbock,Panhandle / Plains,0,33.532448,-101.683217
+Mc Kinney,48085,Collin,Dallas-Fort Worth Metro,1,33.187959,-96.689339
+Vega,48359,Oldham,Central / Rural Texas,0,35.226904,-102.413105
+Arcola,48157,Fort Bend,Houston Metro,1,29.482389,-95.455614
+Donie,48161,Freestone,Central / Rural Texas,0,31.483848,-96.258348
+Encinal,48283,La Salle,Central / Rural Texas,0,28.061045,-99.335699
+Wiergate,48351,Newton,Central / Rural Texas,0,30.975629,-93.775399
+Paint Rock,48095,Concho,Central / Rural Texas,1,31.495869,-99.874755
+Knippa,48463,Uvalde,Central / Rural Texas,0,29.302433,-99.637558
+Powell,48349,Navarro,Central / Rural Texas,0,32.165311,-96.351353
+Industry,48015,Austin,Central / Rural Texas,0,29.989125,-96.49478
+Klondike,48119,Delta,Central / Rural Texas,0,33.322933,-95.80091
+Orchard,48157,Fort Bend,Houston Metro,1,29.607914,-95.964087
+San Ygnacio,48505,Zapata,Central / Rural Texas,0,27.051692,-99.427254
+Sanderson,48443,Terrell,Central / Rural Texas,0,30.145909,-102.379939
+Lolita,48239,Jackson,Central / Rural Texas,0,28.848739,-96.528435
+Hart,48069,Castro,Central / Rural Texas,0,34.374121,-102.107687
+Kress,48437,Swisher,Central / Rural Texas,0,34.361664,-101.743161
+Santa Maria,48061,Cameron,Border / Valley,0,26.08081,-97.841112
+Bagwell,48387,Red River,Central / Rural Texas,0,33.768712,-95.148266
+Cranfills Gap,48193,Hamilton,Central / Rural Texas,0,31.772604,-97.81276
+Justiceburg,48169,Garza,Central / Rural Texas,0,33.047442,-101.12225
+Odonnell,48033,Borden,Central / Rural Texas,0,32.965426,-101.815834
+Mc Camey,48461,Upton,Central / Rural Texas,0,31.135455,-102.21873
+Richland,48349,Navarro,Central / Rural Texas,0,31.912951,-96.4286
+Yancey,48325,Medina,San Antonio Metro,1,29.157044,-99.156651
+Bayside,48391,Refugio,Central / Rural Texas,0,28.099635,-97.210295
+Hobson,48255,Karnes,Central / Rural Texas,0,28.958284,-97.958511
+Fort Hancock,48229,Hudspeth,Central / Rural Texas,0,31.328805,-105.807647
+Rule,48207,Haskell,Central / Rural Texas,0,33.184397,-99.893744
+Comstock,48465,Val Verde,Central / Rural Texas,0,29.753167,-101.180463
+Hargill,48215,Hidalgo,Border / Valley,0,26.44243,-98.013021
+Earth,48279,Lamb,Central / Rural Texas,1,34.213711,-102.333335
+Carbon,48133,Eastland,Central / Rural Texas,0,32.253037,-98.839594
+New Home,48305,Lynn,Central / Rural Texas,0,33.325787,-101.90323
+Reno,48277,Lamar,Central / Rural Texas,1,33.642121,-95.54572
+Pt Lavaca,48057,Calhoun,Central / Rural Texas,0,28.614731,-96.581359
+Simonton,48015,Austin,Central / Rural Texas,0,29.67708,-95.986331
+Long Branch,48401,Rusk,Central / Rural Texas,0,32.039718,-94.541037
+Pt Arthur,48245,Jefferson,East Texas,0,29.90364,-93.953693
+Big Wells,48127,Dimmit,Central / Rural Texas,0,28.563842,-99.571978
+Seven Points,48213,Henderson,Central / Rural Texas,0,32.330549,-96.213205
+Nome,48245,Jefferson,East Texas,0,30.030364,-94.410939
+Point Blank,48407,San Jacinto,Central / Rural Texas,0,30.775518,-95.207124
+Wink,48495,Winkler,Central / Rural Texas,0,31.751985,-103.15707
+Agua Dulce,48355,Nueces,Central / Rural Texas,0,27.790626,-97.925811
+Redwater,48037,Bowie,East Texas,0,33.362122,-94.254595
+Rio Medina,48325,Medina,San Antonio Metro,1,29.47793,-98.888985
+Chillicothe,48197,Hardeman,Central / Rural Texas,0,34.251316,-99.515037
+Bryson,48237,Jack,Central / Rural Texas,0,33.155168,-98.375367
+Follett,48295,Lipscomb,Central / Rural Texas,0,36.295112,-100.18929
+Groom,48065,Carson,Central / Rural Texas,0,35.223498,-101.115982
+Mt Vernon,48159,Franklin,Central / Rural Texas,0,33.143291,-95.204939
+Carlton,48093,Comanche,Central / Rural Texas,0,31.900409,-98.190475
+Fm,48037,Bowie,East Texas,1,31.440027,-97.076356
+Coolidge,48293,Limestone,Central / Rural Texas,0,31.726862,-96.659764
+Petrolia,48077,Clay,Central / Rural Texas,0,34.014442,-98.233579
+Sutherland Springs,48493,Wilson,San Antonio Metro,1,29.279734,-98.059704
+Meyersville,48469,Victoria,Central / Rural Texas,0,28.895086,-97.281741
+Palm Valley,48061,Cameron,Border / Valley,0,26.201064,-97.753644
+Windom,48147,Fannin,Central / Rural Texas,0,33.580071,-95.997812
+Highland Haven,48053,Burnet,Central / Rural Texas,1,30.601814,-98.39039
+Kendalia,48259,Kendall,San Antonio Metro,1,29.99218,-98.516533
+Lakewood Village,48121,Denton,Dallas-Fort Worth Metro,1,33.142264,-96.972008
+Mansfiel,48251,Johnson,Dallas-Fort Worth Metro,1,32.525303,-97.100075
+Nemo,48425,Somervell,Central / Rural Texas,0,32.259978,-97.64784
+Howardwick,48129,Donley,Central / Rural Texas,0,35.032748,-100.90802
+Mcdade,48287,Lee,Central / Rural Texas,1,30.297776,-97.217905
+Bynum,48217,Hill,Central / Rural Texas,0,31.987462,-96.989688
+Pilot Pt,48121,Denton,Dallas-Fort Worth Metro,1,33.358585,-96.933696
+Laguna Heights,48061,Cameron,Border / Valley,0,26.078616,-97.24922
+Rio Frio,48385,Real,Central / Rural Texas,0,29.654423,-99.74252
+Brookesmith,48049,Brown,Central / Rural Texas,0,31.531685,-99.116037
+Hill Country Village,48029,Bexar,San Antonio Metro,1,29.585354,-98.490584
+Smyer,48219,Hockley,Central / Rural Texas,0,33.586451,-102.165723
+Malone,48217,Hill,Central / Rural Texas,0,31.938606,-96.913128
+Trent,48441,Taylor,Panhandle / Plains,0,32.497854,-100.137104
+Byers,48077,Clay,Central / Rural Texas,0,34.072282,-98.191405
+Lawn,48441,Taylor,Panhandle / Plains,0,32.130517,-99.753852
+Texline,48111,Dallam,Central / Rural Texas,0,36.353401,-102.981489
+Cedar Lane,48321,Matagorda,Central / Rural Texas,0,28.938226,-95.738257
+Woodson,48447,Throckmorton,Central / Rural Texas,0,33.020646,-99.046996
+Amherst,48279,Lamb,Central / Rural Texas,0,34.016746,-102.408258
+Westhoff,48123,DeWitt,Central / Rural Texas,0,29.173712,-97.483959
+Mingus,48363,Palo Pinto,Central / Rural Texas,0,32.501696,-98.406697
+Miami,48393,Roberts,Central / Rural Texas,0,35.692741,-100.645668
+Era,48097,Cooke,Central / Rural Texas,0,33.493587,-97.295366
+Purmela,48099,Coryell,Central / Rural Texas,0,31.487945,-97.984716
+Encino,48047,Brooks,Central / Rural Texas,0,26.936715,-98.191817
+Moran,48417,Shackelford,Central / Rural Texas,0,32.556947,-99.158945
+Cost,48177,Gonzales,Central / Rural Texas,0,29.42694,-97.570194
+Gillett,48255,Karnes,Central / Rural Texas,0,29.101375,-97.781298
+Point Comfort,48057,Calhoun,Central / Rural Texas,0,28.677986,-96.555661
+Wadsworth,48321,Matagorda,Central / Rural Texas,0,28.830504,-95.934641
+Burlington,48331,Milam,Central / Rural Texas,0,30.991235,-97.056535
+Heathridge,48257,Kaufman,Dallas-Fort Worth Metro,1,32.800567,-96.462746
+Morgans Point Resort,48027,Bell,Central / Rural Texas,0,31.149629,-97.4574
+Nazareth,48069,Castro,Central / Rural Texas,0,34.538743,-102.112983
+Co,48257,Kaufman,Dallas-Fort Worth Metro,1,30.822645,-97.118779
+Knollwood,48181,Grayson,Central / Rural Texas,0,33.681288,-96.618302
+Marathon,48043,Brewster,Central / Rural Texas,0,30.204262,-103.244108
+Reklaw,48401,Rusk,Central / Rural Texas,0,31.889224,-94.977895
+Meadow,48445,Terry,Central / Rural Texas,1,33.273338,-102.11291
+Tilden,48311,McMullen,Central / Rural Texas,0,28.419281,-98.543769
+Rock Island,48089,Colorado,Central / Rural Texas,0,29.54299,-96.591688
+Thicket,48199,Hardin,Central / Rural Texas,0,30.401449,-94.632235
+Winchester,48149,Fayette,Central / Rural Texas,0,30.005107,-96.996429
+Quitaque,48045,Briscoe,Central / Rural Texas,0,34.369639,-101.047907
+Bruni,48479,Webb,Border / Valley,0,27.480075,-98.835749
+Tarpley,48019,Bandera,Central / Rural Texas,0,29.67968,-99.332298
+London,48267,Kimble,Central / Rural Texas,0,30.576766,-99.563753
+Doss,48171,Gillespie,Central / Rural Texas,0,30.44456,-99.124435
+High Island,48167,Galveston,Houston Metro,0,29.578501,-94.403617
+Driscoll,48355,Nueces,Central / Rural Texas,0,27.676025,-97.748157
+Winfield,48449,Titus,Central / Rural Texas,0,33.164283,-95.099474
+Avalon,48139,Ellis,Dallas-Fort Worth Metro,1,32.215571,-96.790899
+Millersview,48095,Concho,Central / Rural Texas,0,31.482961,-99.700542
+Krugerville,48121,Denton,Dallas-Fort Worth Metro,1,33.276634,-96.977222
+Ellinger,48149,Fayette,Central / Rural Texas,0,29.841831,-96.703215
+Lane City,48481,Wharton,Central / Rural Texas,0,29.223632,-96.035634
+Volente,48491,Williamson,Austin Metro,1,30.45857,-97.90411
+Mustang Ridge,48453,Travis,Central / Rural Texas,1,30.057413,-97.691945
+Pecan Gap,48119,Delta,Central / Rural Texas,0,33.424019,-95.8395
+Rainbow,48425,Somervell,Central / Rural Texas,0,32.260897,-97.695905
+La Grulla,48427,Starr,Border / Valley,0,26.287619,-98.649857
+Mccoy,48493,Wilson,San Antonio Metro,1,28.897214,-98.259208
+Bayview,48061,Cameron,Border / Valley,1,26.171019,-97.375056
+Leesville,48177,Gonzales,Central / Rural Texas,0,29.435502,-97.720614
+Daisetta,48291,Liberty,Houston Metro,1,30.115552,-94.654485
+Turkey,48191,Hall,Central / Rural Texas,0,34.395785,-100.879697
+Placedo,48469,Victoria,Central / Rural Texas,0,28.698411,-96.833674
+Skellytown,48065,Carson,Central / Rural Texas,0,35.572658,-101.160336
+Goldsmith,48135,Ector,Panhandle / Plains,0,31.935115,-102.591236
+Lake City,48409,San Patricio,Central / Rural Texas,0,28.084989,-97.881096
+Cherokee,48411,San Saba,Central / Rural Texas,0,30.974776,-98.719826
+Ave,48309,McLennan,Central / Rural Texas,1,30.39029,-97.816189
+Loop,48271,Kinney,Central / Rural Texas,1,32.247665,-100.748625
+New Deal,48303,Lubbock,Panhandle / Plains,0,33.72577,-101.841929
+Jayton,48263,Kent,Central / Rural Texas,0,33.240743,-100.590532
+Penelope,48217,Hill,Central / Rural Texas,0,31.862306,-96.948216
+Wildorado,48381,Randall,Panhandle / Plains,1,35.139053,-102.175881
+Matador,48345,Motley,Central / Rural Texas,0,34.018941,-100.820707
+Midfield,48321,Matagorda,Central / Rural Texas,0,28.940599,-96.208999
+Sierra Blanca,48229,Hudspeth,Central / Rural Texas,0,31.202334,-105.291904
+Deweyville,48351,Newton,Central / Rural Texas,0,30.331477,-93.763076
+New London,48401,Rusk,Central / Rural Texas,0,32.244269,-94.939507
+Pettus,48025,Bee,Central / Rural Texas,0,28.607178,-97.809357
+Desdemona,48133,Eastland,Central / Rural Texas,0,32.272673,-98.551486
+Lasara,48489,Willacy,Central / Rural Texas,0,26.462007,-97.903069
+Horizon,48141,El Paso,Border / Valley,0,31.695472,-106.197232
+Balcones Heights,48029,Bexar,San Antonio Metro,1,29.485423,-98.552037
+Bardwell,48139,Ellis,Dallas-Fort Worth Metro,1,32.268824,-96.693672
+Garciasville,48427,Starr,Border / Valley,0,26.341101,-98.691504
+Willow City,48171,Gillespie,Central / Rural Texas,0,30.439315,-98.71159
+Austwell,48391,Refugio,Central / Rural Texas,0,28.382353,-96.84468
+Banquete,48355,Nueces,Central / Rural Texas,0,27.804712,-97.796784
+Voss,48083,Coleman,Central / Rural Texas,0,31.549326,-99.618264
+Indian Lake,48061,Cameron,Border / Valley,0,26.087888,-97.501613
+Telferner,48469,Victoria,Central / Rural Texas,0,28.844852,-96.893442
+Mountain City,48209,Hays,Austin Metro,1,30.038258,-97.892177
+Bergheim,48259,Kendall,San Antonio Metro,1,29.842349,-98.555083
+Rochester,48207,Haskell,Central / Rural Texas,0,33.308284,-99.855285
+El Indio,48323,Maverick,Border / Valley,1,28.58317,-100.271817
+Glen Flora,48481,Wharton,Central / Rural Texas,1,29.360604,-96.184347
+Loving,48503,Young,Central / Rural Texas,0,33.274863,-98.514375
+Road,48117,Deaf Smith,Central / Rural Texas,1,30.842731,-97.864101
+Leming,48013,Atascosa,Central / Rural Texas,1,29.072486,-98.486676
+Sunset Valley,48453,Travis,Austin Metro,1,30.224063,-97.813748
+Wall,48451,Tom Green,Central / Rural Texas,0,31.377042,-100.285813
+Bleiblerville,48015,Austin,Central / Rural Texas,0,30.026831,-96.458056
+Balmorhea,48389,Reeves,Central / Rural Texas,0,31.006952,-103.719525
+Grandfalls,48475,Ward,Central / Rural Texas,0,31.384187,-102.912692
+Westbrook,48335,Mitchell,Central / Rural Texas,0,32.350775,-101.022571
+Campbellton,48013,Atascosa,Central / Rural Texas,0,28.748008,-98.265134
+Lohn,48307,McCulloch,Central / Rural Texas,0,31.356853,-99.394368
+Wickett,48475,Ward,Central / Rural Texas,0,31.569625,-103.004016
+Granite Shls,48053,Burnet,Central / Rural Texas,0,30.587512,-98.381654
+Ira,48415,Scurry,Central / Rural Texas,0,32.584574,-101.029162
+Pt O Connor,48057,Calhoun,Central / Rural Texas,0,28.441179,-96.43443
+Rowena,48399,Runnels,Central / Rural Texas,0,31.641136,-100.043112
+Christine,48013,Atascosa,Central / Rural Texas,1,28.798836,-98.498358
+Callisburg,48097,Cooke,Central / Rural Texas,0,33.688237,-97.023747
+Forreston,48139,Ellis,Dallas-Fort Worth Metro,0,32.250264,-96.858854
+Mirando City,48479,Webb,Border / Valley,0,27.447387,-99.018919
+New Summerfield,48073,Cherokee,Central / Rural Texas,0,31.976903,-95.100903
+Votaw,48199,Hardin,Central / Rural Texas,0,30.436638,-94.678416
+Pottsville,48193,Hamilton,Central / Rural Texas,0,31.66609,-98.321541
+Wichita County,48485,Wichita,Panhandle / Plains,0,33.918895,-98.616258
+Danevang,48481,Wharton,Central / Rural Texas,0,29.070007,-96.221495
+Hedley,48129,Donley,Central / Rural Texas,0,34.872397,-100.659298
+Sidney,48093,Comanche,Central / Rural Texas,0,31.968619,-98.776523
+Barstow,48475,Ward,Central / Rural Texas,0,31.471856,-103.352906
+Gouldbusk,48083,Coleman,Central / Rural Texas,0,31.565377,-99.482459
+Swinney Switch,48297,Live Oak,Central / Rural Texas,0,28.200753,-97.90628
+Pledger,48321,Matagorda,Central / Rural Texas,0,29.177414,-95.891779
+Mt Enterprise,48401,Rusk,Central / Rural Texas,0,31.953546,-94.690577
+Fentress,48055,Caldwell,Austin Metro,0,29.771962,-97.781331
+Imperial,48371,Pecos,Central / Rural Texas,0,31.25358,-102.694202
+Scotland,48009,Archer,Central / Rural Texas,0,33.650237,-98.471207
+Briarcliff,48453,Travis,Austin Metro,1,30.41583,-98.058617
+Bailey,48147,Fannin,Central / Rural Texas,0,33.432601,-96.164267
+Glidden,48089,Colorado,Central / Rural Texas,0,29.699656,-96.58977
+Riverside,48471,Walker,Central / Rural Texas,0,30.835848,-95.438572
+Melvin,48307,McCulloch,Central / Rural Texas,0,31.193399,-99.581393
+Southmayd,48181,Grayson,Central / Rural Texas,0,33.625149,-96.762787
+Caddo,48363,Palo Pinto,Central / Rural Texas,0,32.775,-98.672247
+Concepcion,48131,Duval,Central / Rural Texas,0,27.455376,-98.315681
+Mobeetie,48483,Wheeler,Central / Rural Texas,0,35.525215,-100.442487
+Burkett,48083,Coleman,Central / Rural Texas,0,32.000845,-99.255152
+Log Cabin,48213,Henderson,Central / Rural Texas,1,32.225863,-96.022903
+Bruceville,48309,McLennan,Central / Rural Texas,0,31.346611,-97.237758
+Talpa,48083,Coleman,Central / Rural Texas,0,31.802444,-99.651567
+Lefors,48179,Gray,Central / Rural Texas,0,35.439798,-100.807366
+Valentine,48243,Jeff Davis,Central / Rural Texas,0,30.593129,-104.500213
+Ft Worth,48439,Tarrant,Dallas-Fort Worth Metro,1,32.829569,-97.384934
+Novice,48083,Coleman,Central / Rural Texas,0,31.982865,-99.641686
+Wingate,48441,Taylor,Panhandle / Plains,0,32.123169,-100.111632
+Atascocita,48201,Harris,Houston Metro,1,29.983,-95.185148
+Chatfield,48349,Navarro,Central / Rural Texas,0,32.260945,-96.393061
+Roman Forest,48339,Montgomery,Houston Metro,1,30.172567,-95.147207
+Whiteface,48079,Cochran,Central / Rural Texas,0,33.593572,-102.618755
+Brookside Vl,48039,Brazoria,Houston Metro,1,29.576711,-95.28161
+Lyons,48051,Burleson,Central / Rural Texas,0,30.386451,-96.573723
+Whitsett,48297,Live Oak,Central / Rural Texas,0,28.61405,-98.231242
+Hartley,48205,Hartley,Central / Rural Texas,0,35.879662,-102.403113
+Lake Creek,48119,Delta,Central / Rural Texas,0,33.412442,-95.518434
+Ackerly,48227,Howard,Central / Rural Texas,0,32.531806,-101.746312
+Cistern,48149,Fayette,Central / Rural Texas,0,29.815105,-97.201199
+Grulla,48427,Starr,Border / Valley,0,26.289806,-98.651264
+Creedmoor,48453,Travis,Austin Metro,1,30.083302,-97.736493
+Sanford,48233,Hutchinson,Central / Rural Texas,0,35.70859,-101.547516
+Fredonia,48319,Mason,Central / Rural Texas,0,30.904227,-99.122865
+Channing,48205,Hartley,Central / Rural Texas,0,35.720018,-102.317392
+Dickens,48125,Dickens,Central / Rural Texas,0,33.62885,-100.824165
+Leggett,48373,Polk,Central / Rural Texas,0,30.816791,-94.825803
+Santa Elena,48427,Starr,Border / Valley,0,26.681713,-98.53267
+Pennington,48455,Trinity,Central / Rural Texas,0,31.209506,-95.283825
+Bushland,48375,Potter,Panhandle / Plains,0,35.198235,-102.055026
+San Isidro,48427,Starr,Border / Valley,0,26.693046,-98.469994
+Smith Point,48071,Chambers,Houston Metro,0,29.581019,-94.730928
+Tuleta,48025,Bee,Central / Rural Texas,0,28.643142,-97.848534
+Vanderpool,48019,Bandera,Central / Rural Texas,1,29.765022,-99.54705
+Rio Bravo,48479,Webb,Border / Valley,0,27.374722,-99.472728
+Sulphur Bluff,48223,Hopkins,Central / Rural Texas,1,33.298132,-95.395974
+Rose Hill Acres,48199,Hardin,Central / Rural Texas,0,30.194749,-94.193374
+West Orange,48361,Orange,East Texas,0,30.081469,-93.759544
+Ben Franklin,48119,Delta,Central / Rural Texas,0,33.451606,-95.756534
+Lueders,48253,Jones,Central / Rural Texas,0,32.814952,-99.59339
+Enchanted Oaks,48213,Henderson,Central / Rural Texas,0,32.263904,-96.105567
+Pt Neches,48403,Sabine,Central / Rural Texas,0,30.020751,-93.948439
+Reagan,48145,Falls,Central / Rural Texas,0,31.202201,-96.789608
+Stagecoach,48339,Montgomery,Houston Metro,1,30.15142,-95.725676
+Bluffton,48299,Llano,Central / Rural Texas,0,30.820961,-98.478964
+Higgins,48295,Lipscomb,Central / Rural Texas,0,36.117992,-100.034654
+Mc Leod,48067,Cass,Central / Rural Texas,0,32.94493,-94.08267
+San Perlita,48489,Willacy,Central / Rural Texas,0,26.496658,-97.644621
+Altair,48089,Colorado,Central / Rural Texas,0,29.604534,-96.513775
+Mertens,48217,Hill,Central / Rural Texas,0,32.046574,-96.903398
+Realitos,48131,Duval,Central / Rural Texas,0,27.425345,-98.516294
+Priddy,48333,Mills,Central / Rural Texas,0,31.650745,-98.521381
+Randolph,48147,Fannin,Central / Rural Texas,1,33.458058,-96.268103
+Lissie,48481,Wharton,Central / Rural Texas,0,29.548433,-96.213989
+Sheffield,48371,Pecos,Central / Rural Texas,0,30.69222,-101.874582
+Thompsons,48157,Fort Bend,Houston Metro,1,29.485747,-95.588096
+Falcon Heights,48427,Starr,Border / Valley,1,26.643131,-99.034317
+Streeter,48319,Mason,Central / Rural Texas,0,30.778498,-99.366765
+La Paloma,48061,Cameron,Border / Valley,0,26.0515,-97.659004
+Barksdale,48385,Real,Central / Rural Texas,0,29.79277,-100.020669
+Park Row,48201,Harris,Houston Metro,1,29.871238,-95.819617
+Weir,48491,Williamson,Austin Metro,1,30.666789,-97.601126
+High Hill,48149,Fayette,Central / Rural Texas,0,29.723408,-96.933138
+Los Indios,48061,Cameron,Border / Valley,0,26.083155,-97.742463
+Megargel,48009,Archer,Central / Rural Texas,0,33.451789,-98.918379
+Webberville,48021,Bastrop,Austin Metro,1,30.244184,-97.485003
+Los Ebanos,48215,Hidalgo,Border / Valley,0,26.247727,-98.539639
+Prairie Lea,48055,Caldwell,Austin Metro,1,29.731081,-97.76115
+Ringgold,48337,Montague,Central / Rural Texas,0,33.813749,-97.927155
+Sarita,48261,Kenedy,Central / Rural Texas,0,27.192131,-97.798367
+Bolivar Peninsula,48167,Galveston,Houston Metro,0,29.473153,-94.631452
+Linn,48215,Hidalgo,Border / Valley,1,26.678737,-98.210023
+Magnolia Springs,48241,Jasper,Central / Rural Texas,0,30.729045,-94.120375
+Oakland,48071,Chambers,Houston Metro,0,29.638114,-95.60147
+St Paul,48085,Collin,Dallas-Fort Worth Metro,1,32.86882,-96.587358
+Oquinn,48149,Fayette,Central / Rural Texas,0,29.838932,-96.968955
+Rosser,48257,Kaufman,Dallas-Fort Worth Metro,1,32.462986,-96.451263
+Oilton,48479,Webb,Border / Valley,1,27.495215,-99.001074
+Dell City,48229,Hudspeth,Central / Rural Texas,0,31.898263,-105.181754
+Delmita,48427,Starr,Border / Valley,0,26.676584,-98.435741
+Mclendon Chisholm,48397,Rockwall,Dallas-Fort Worth Metro,1,32.179771,-96.569551
+Lakeview,48191,Hall,Central / Rural Texas,0,34.110458,-100.256786
+Clemville,48321,Matagorda,Central / Rural Texas,0,28.968378,-96.133011
+Forsan,48227,Howard,Central / Rural Texas,0,32.110064,-101.366044
+Roaring Springs,48345,Motley,Central / Rural Texas,0,33.905458,-100.844933
+San Felipe,48015,Austin,Central / Rural Texas,0,29.802367,-96.109874
+Camden,48373,Polk,Central / Rural Texas,0,30.887896,-94.753616
+Caradan,48333,Mills,Central / Rural Texas,0,31.522401,-98.557797
+Oak Leaf,48139,Ellis,Dallas-Fort Worth Metro,1,32.516946,-96.851403
+Possum Kingdom Lake,48503,Young,Central / Rural Texas,0,32.864825,-98.443907
+City By The Sea,48409,San Patricio,Central / Rural Texas,0,27.951513,-97.105447
+Corp Christi,48355,Nueces,Central / Rural Texas,0,27.746414,-97.490067
+Todd Mission,48185,Grimes,Central / Rural Texas,0,30.261732,-95.81038
+Avoca,48253,Jones,Central / Rural Texas,0,32.882043,-99.697128
+Calliham,48311,McMullen,Central / Rural Texas,0,28.460531,-98.383552
+Elmaton,48321,Matagorda,Central / Rural Texas,0,28.856407,-96.128815
+Fort Mc Kavett,48327,Menard,Central / Rural Texas,0,30.820478,-100.072813
+Pontotoc,48319,Mason,Central / Rural Texas,0,30.888684,-98.986126
+Boys Ranch,48375,Potter,Panhandle / Plains,0,35.449663,-102.091222
+Piney Point Village,48201,Harris,Houston Metro,1,29.760901,-95.515561
+La Blanca,48215,Hidalgo,Border / Valley,0,26.294004,-98.032782
+Burke,48005,Angelina,Central / Rural Texas,0,31.243128,-94.773667
+Freyburg,48149,Fayette,Central / Rural Texas,0,29.744944,-96.986626
+Collegeport,48321,Matagorda,Central / Rural Texas,0,28.72064,-96.146565
+Dodge,48471,Walker,Central / Rural Texas,0,30.748088,-95.401766
+Hext,48327,Menard,Central / Rural Texas,0,30.864899,-99.55171
+Port O'connor,48057,Calhoun,Central / Rural Texas,0,28.437584,-96.441263
+Rutersville,48149,Fayette,Central / Rural Texas,0,29.950529,-96.808873
+Valley Spring,48299,Llano,Central / Rural Texas,0,30.856314,-98.838911
+Egypt,48481,Wharton,Central / Rural Texas,0,29.390928,-96.235724
+Tynan,48025,Bee,Central / Rural Texas,0,28.216193,-97.758618
+Edroy,48409,San Patricio,Central / Rural Texas,0,27.971649,-97.675368
+Hye,48031,Blanco,Central / Rural Texas,0,30.229803,-98.552186
+Normanna,48025,Bee,Central / Rural Texas,0,28.521739,-97.781943
+Coyanosa,48371,Pecos,Central / Rural Texas,0,31.227916,-103.051561
+Cross Roads,48121,Denton,Dallas-Fort Worth Metro,0,33.22845,-96.988892
+Mc Caulley,48151,Fisher,Central / Rural Texas,0,32.770626,-100.213515
+Fluvanna,48033,Borden,Central / Rural Texas,0,32.878562,-101.173204
+Harrold,48487,Wilbarger,Central / Rural Texas,0,34.11337,-99.03834
+Lacy Lakeview,48309,McLennan,Central / Rural Texas,0,31.624899,-97.133117
+Vanderbilt,48239,Jackson,Central / Rural Texas,0,28.824253,-96.626676
+Catarina,48127,Dimmit,Central / Rural Texas,0,28.348207,-99.616682
+Lenorah,48317,Martin,Central / Rural Texas,0,32.326441,-101.850466
+Sansom Park,48439,Tarrant,Dallas-Fort Worth Metro,0,32.803569,-97.404082
+Pawnee,48025,Bee,Central / Rural Texas,0,28.666792,-97.976888
+Pyote,48475,Ward,Central / Rural Texas,0,31.531596,-103.103802
+Santa Clara,48187,Guadalupe,San Antonio Metro,1,29.599524,-98.177062
+Bellmead,48309,McLennan,Central / Rural Texas,0,31.617392,-97.103615
+Benjamin,48275,Knox,Central / Rural Texas,0,33.511159,-99.78046
+Camp Verde,48265,Kerr,Central / Rural Texas,0,29.901664,-99.101254
+Valera,48083,Coleman,Central / Rural Texas,0,31.70437,-99.534415
+Jermyn,48237,Jack,Central / Rural Texas,0,33.267296,-98.38947
+Springlake,48279,Lamb,Central / Rural Texas,0,34.180592,-102.106811
+Barnhart,48235,Irion,Central / Rural Texas,0,31.144815,-101.155305
+Goree,48275,Knox,Central / Rural Texas,0,33.473326,-99.528136
+Petty,48277,Lamar,Central / Rural Texas,0,33.601766,-95.80138
+Rye,48199,Hardin,Central / Rural Texas,0,30.45079,-94.744945
+Myra,48097,Cooke,Central / Rural Texas,0,33.623528,-97.31709
+Double Bayou,48071,Chambers,Houston Metro,0,29.679705,-94.638169
+Eola,48095,Concho,Central / Rural Texas,0,31.395726,-100.093883
+Gail,48033,Borden,Central / Rural Texas,0,32.74817,-101.437317
+Quintana,48039,Brazoria,Houston Metro,0,28.933869,-95.324637
+Shive,48193,Hamilton,Central / Rural Texas,0,31.599415,-98.236237
+Engle,48149,Fayette,Central / Rural Texas,0,29.677056,-97.007009
+Sabine Pass,48245,Jefferson,East Texas,0,29.723966,-93.90982
+Whitt,48363,Palo Pinto,Central / Rural Texas,0,32.951396,-97.983421
+Cedar Lake,48321,Matagorda,Central / Rural Texas,0,28.886346,-95.658993
+Doucette,48457,Tyler,Central / Rural Texas,0,30.859266,-94.424383
+Pelican Bay,48439,Tarrant,Dallas-Fort Worth Metro,0,32.921313,-97.517833
+Weinert,48207,Haskell,Central / Rural Texas,0,33.318827,-99.664969
+Elm Grove,48481,Wharton,Central / Rural Texas,0,29.489387,-96.356321
+Sylvester,48151,Fisher,Central / Rural Texas,0,32.674266,-100.170999
+Fair Oaks,48029,Bexar,San Antonio Metro,1,29.782272,-98.684289
+Plum,48149,Fayette,Central / Rural Texas,0,29.963868,-96.965294
+St Hedwig,48029,Bexar,San Antonio Metro,1,29.447426,-98.218721
+Flynn,48289,Leon,Central / Rural Texas,0,31.155261,-96.132292
+Rockwood,48083,Coleman,Central / Rural Texas,0,31.486187,-99.353551
+Swiss Alp,48149,Fayette,Central / Rural Texas,0,29.792186,-96.925848
+Dodson,48087,Collingsworth,Central / Rural Texas,0,34.760033,-100.040603
+Shiro,48185,Grimes,Central / Rural Texas,0,30.60662,-95.894239
+Hardin,48291,Liberty,Houston Metro,0,30.19634,-94.763378
+Lajitas,48043,Brewster,Central / Rural Texas,1,29.337982,-103.607985
+Leroy,48309,McLennan,Central / Rural Texas,0,31.881314,-96.762383
+Praha,48149,Fayette,Central / Rural Texas,0,29.659046,-97.065084
+Progreso Lakes,48215,Hidalgo,Border / Valley,0,26.090533,-97.964632
+Grape Creek,48451,Tom Green,Central / Rural Texas,0,31.565096,-100.550104
+Nursery,48469,Victoria,Central / Rural Texas,0,28.939022,-97.103649
+Lavernia,48493,Wilson,San Antonio Metro,1,29.345537,-98.107244
+Rosston,48097,Cooke,Central / Rural Texas,0,33.482339,-97.401203
+Briscoe,48483,Wheeler,Central / Rural Texas,0,35.620743,-100.23651
+Prairie Hill,48293,Limestone,Central / Rural Texas,0,31.651326,-96.775925
+Warda,48149,Fayette,Central / Rural Texas,0,30.046854,-96.916853
+Cut And Shoot,48339,Montgomery,Houston Metro,0,30.325478,-95.325111
+Kildare,48067,Cass,Central / Rural Texas,0,32.934125,-94.250297
+La Salle,48239,Jackson,Central / Rural Texas,0,28.780641,-96.667854
+Lozano,48061,Cameron,Border / Valley,0,26.189073,-97.542339
+Oak Island,48071,Chambers,Houston Metro,0,29.66092,-94.69142
+Gober,48147,Fannin,Central / Rural Texas,0,33.46892,-96.101429
+Dorchester,48181,Grayson,Central / Rural Texas,0,33.54495,-96.700993
+Oklaunion,48487,Wilbarger,Central / Rural Texas,0,34.138138,-99.126811
+Darrouzett,48295,Lipscomb,Central / Rural Texas,0,36.445158,-100.328296
+Knott,48227,Howard,Central / Rural Texas,0,32.390278,-101.675358
+Midkiff,48461,Upton,Central / Rural Texas,0,31.561949,-101.919959
+Wellman,48445,Terry,Central / Rural Texas,0,33.055147,-102.419807
+Cuney,48073,Cherokee,Central / Rural Texas,0,32.029974,-95.411665
+Odell,48197,Hardeman,Central / Rural Texas,0,34.353,-99.411411
+Waldeck,48149,Fayette,Central / Rural Texas,0,30.076529,-96.792742
+Hedwig,48029,Bexar,San Antonio Metro,1,29.422795,-98.17652
+Salineno,48427,Starr,Border / Valley,0,26.519886,-99.110243
+Antonio,48029,Bexar,Central / Rural Texas,1,29.453996,-98.586794
+Estelline,48191,Hall,Central / Rural Texas,0,34.521773,-100.519779
+Indian Gap,48193,Hamilton,Central / Rural Texas,0,31.661472,-98.393048
+Panorama Village,48339,Montgomery,Houston Metro,0,30.375695,-95.488594
+Raywood,48291,Liberty,Houston Metro,0,30.045498,-94.676084
+Sagerton,48207,Haskell,Central / Rural Texas,0,33.071013,-99.94383
+Sienna,48157,Fort Bend,Central / Rural Texas,1,29.473415,-95.507897
+Voca,48307,McCulloch,Central / Rural Texas,0,31.020811,-99.182363
+Lopeno,48505,Zapata,Central / Rural Texas,0,26.688622,-99.109306
+Morgans Pt,48201,Harris,Houston Metro,1,29.74127,-95.113186
+West Pt,48149,Fayette,Central / Rural Texas,0,29.928965,-97.0308
+West University Place,48201,Harris,Houston Metro,1,29.716688,-95.432277
+Sam Rayburn,48241,Jasper,Central / Rural Texas,0,31.079821,-94.023488
+Enloe,48119,Delta,Central / Rural Texas,0,33.431145,-95.660478
+Maryneal,48353,Nolan,Central / Rural Texas,0,32.229831,-100.450607
+Oak Ridge North,48339,Montgomery,Houston Metro,1,30.192221,-95.433508
+Tarzan,48317,Martin,Central / Rural Texas,0,32.380051,-101.98749
+Grey Forest,48029,Bexar,San Antonio Metro,1,29.618527,-98.684706
+Pt Mansfield,48489,Willacy,Central / Rural Texas,0,26.558801,-97.434223
+Rollingwood,48453,Travis,Austin Metro,1,30.275897,-97.78705
+Way,48309,McLennan,Central / Rural Texas,1,31.55485,-97.268948
+Lane,48113,Dallas,Dallas-Fort Worth Metro,1,30.711494,-96.780199
+Andice,48491,Williamson,Austin Metro,1,30.618094,-97.77452
+Holman,48149,Fayette,Central / Rural Texas,0,29.805144,-96.798012
+Ormy,48029,Bexar,San Antonio Metro,1,29.173571,-98.610085
+Point Venture,48453,Travis,Austin Metro,1,30.385336,-97.996972
+Afton,48125,Dickens,Central / Rural Texas,0,33.754816,-100.7888
+Allison,48483,Wheeler,Central / Rural Texas,0,35.606401,-100.101263
+Cr,48333,Mills,Central / Rural Texas,1,31.794638,-98.539801
+Mcleod,48067,Cass,Central / Rural Texas,0,32.950635,-94.078399
+Star,48193,Hamilton,Central / Rural Texas,0,31.557352,-98.24169
+Jeffersontown,48439,Tarrant,Dallas-Fort Worth Metro,1,32.411152,-97.45462
+Brandon,48217,Hill,Central / Rural Texas,0,32.03986,-96.967941
+Gallatin,48073,Cherokee,Central / Rural Texas,0,31.90578,-95.15665
+Mile,48215,Hidalgo,Border / Valley,0,26.370139,-98.076427
+Roganville,48241,Jasper,Central / Rural Texas,0,30.784849,-93.919869
+Whitharral,48219,Hockley,Central / Rural Texas,0,33.741524,-102.32631
+Armstrong,48261,Kenedy,Central / Rural Texas,0,26.935007,-97.695694
+Goldsboro,48083,Coleman,Central / Rural Texas,0,32.055511,-99.695986
+Guthrie,48269,King,Central / Rural Texas,0,33.646415,-100.331303
+Irene,48217,Hill,Central / Rural Texas,1,31.888456,-96.935954
+Mentone,48301,Loving,Central / Rural Texas,0,31.741936,-103.577409
+Morse,48195,Hansford,Central / Rural Texas,0,36.032472,-101.500202
+Deanville,48051,Burleson,Central / Rural Texas,0,30.430631,-96.754661
+Edom,48213,Henderson,Central / Rural Texas,0,32.380011,-95.614569
+Latexo,48225,Houston,Central / Rural Texas,0,31.399625,-95.556152
+Decordova,48221,Hood,Central / Rural Texas,0,32.426297,-97.685264
+Lillian,48251,Johnson,Dallas-Fort Worth Metro,1,32.508048,-97.18294
+Oakalla,48053,Burnet,Central / Rural Texas,0,30.979906,-97.922003
+Southland,48169,Garza,Central / Rural Texas,0,33.362071,-101.551068
+Water Valley,48451,Tom Green,Central / Rural Texas,0,31.657297,-100.721514
+Adrian,48359,Oldham,Central / Rural Texas,0,35.174187,-102.686065
+Castell,48299,Llano,Central / Rural Texas,0,30.715573,-98.931788
+Weston,48085,Collin,Dallas-Fort Worth Metro,0,33.334384,-96.663645

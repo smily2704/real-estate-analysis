@@ -1,0 +1,6 @@
+price_band_key,price_band_label,min_price,max_price,sort_order
+band_1,1. Under $150k,0.0,150000.0,1
+band_2,2. $150k - $300k,150000.0,300000.0,2
+band_3,3. $300k - $500k,300000.0,500000.0,3
+band_4,4. $500k - $1M,500000.0,1000000.0,4
+band_5,5. Over $1M,1000000.0,500000000.0,5

@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "Bar_OpportunityScreeningDistribution",
+  "position": {
+    "x": 16,
+    "y": 210,
+    "z": 10,
+    "height": 224,
+    "width": 394
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_valuation_status"
+                    }
+                  },
+                  "Property": "valuation_status_label"
+                }
+              },
+              "queryRef": "dim_valuation_status.valuation_status_label",
+              "nativeQueryRef": "valuation_status_label",
+              "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "Sample Valuation Status Share %"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.Sample Valuation Status Share %",
+              "nativeQueryRef": "Sample Valuation Status Share %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "Sample Average Actual Listing Price"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.Sample Average Actual Listing Price",
+              "nativeQueryRef": "Sample Average Actual Listing Price"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "Sample Average Smearing-Adjusted Model Estimate"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.Sample Average Smearing-Adjusted Model Estimate",
+              "nativeQueryRef": "Sample Average Smearing-Adjusted Model Estimate"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "Sample Property Count"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.Sample Property Count",
+              "nativeQueryRef": "Sample Property Count"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {}
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Opportunity Screening Distribution (5 Tiers)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

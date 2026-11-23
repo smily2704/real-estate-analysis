@@ -1,0 +1,2126 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"dim_property_type\",\"dim_price_band\",\"dim_geography\",\"dim_age_group\",\"dim_valuation_status\",\"dim_model\",\"fact_property_type_summary\",\"fact_city_summary\",\"fact_county_summary\",\"fact_price_band_summary\",\"fact_metro_distance_gradient\",\"fact_property_valuation_sample\",\"fact_subgroup_diagnostics\",\"fact_model_leaderboard\",\"fact_feature_importance\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "1"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "R1_fact_property_valuation_sample_dim_property_type",
+        "fromColumn": "property_type_key",
+        "fromTable": "fact_property_valuation_sample",
+        "toColumn": "property_type_key",
+        "toTable": "dim_property_type"
+      },
+      {
+        "name": "R2_fact_property_valuation_sample_dim_geography",
+        "fromColumn": "city_name",
+        "fromTable": "fact_property_valuation_sample",
+        "toColumn": "city_name",
+        "toTable": "dim_geography"
+      },
+      {
+        "name": "R3_fact_property_valuation_sample_dim_valuation_status",
+        "fromColumn": "valuation_status_key",
+        "fromTable": "fact_property_valuation_sample",
+        "toColumn": "valuation_status_key",
+        "toTable": "dim_valuation_status"
+      },
+      {
+        "name": "R4_fact_property_type_summary_dim_property_type",
+        "fromColumn": "property_type_key",
+        "fromTable": "fact_property_type_summary",
+        "toColumn": "property_type_key",
+        "toTable": "dim_property_type"
+      },
+      {
+        "name": "R5_fact_city_summary_dim_geography",
+        "fromColumn": "city_name",
+        "fromTable": "fact_city_summary",
+        "toColumn": "city_name",
+        "toTable": "dim_geography"
+      },
+      {
+        "name": "R6_fact_price_band_summary_dim_price_band",
+        "fromColumn": "price_band_key",
+        "fromTable": "fact_price_band_summary",
+        "toColumn": "price_band_key",
+        "toTable": "dim_price_band"
+      },
+      {
+        "name": "R7_fact_model_leaderboard_dim_model",
+        "fromColumn": "model_key",
+        "fromTable": "fact_model_leaderboard",
+        "toColumn": "model_key",
+        "toTable": "dim_model"
+      },
+      {
+        "name": "R8_fact_property_valuation_sample_dim_price_band",
+        "fromColumn": "price_band_key",
+        "fromTable": "fact_property_valuation_sample",
+        "toColumn": "price_band_key",
+        "toTable": "dim_price_band"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "dim_property_type",
+        "columns": [
+          {
+            "name": "property_type_key",
+            "dataType": "string",
+            "lineageTag": "ffd638cb-f291-4e7a-9d88-29b3d48915cf",
+            "sourceColumn": "property_type_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "property_type_label",
+            "dataType": "string",
+            "lineageTag": "f29e487b-6bcb-4b5c-91ca-7cc2472a2f8e",
+            "sortByColumn": "sort_order",
+            "sourceColumn": "property_type_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "property_category",
+            "dataType": "string",
+            "lineageTag": "9dd3c8b4-7056-49c1-9f56-9bbc0fb8d8be",
+            "sourceColumn": "property_category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "sort_order",
+            "dataType": "int64",
+            "lineageTag": "03c2fbbe-424b-45b7-8fa7-215d11f5f268",
+            "sourceColumn": "sort_order",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "50944ed9-2373-4a80-a46c-691097b44ccd",
+        "partitions": [
+          {
+            "name": "dim_property_type",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/dim_property_type.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"property_type_key\", type text}, {\"property_type_label\", type text}, {\"property_category\", type text}, {\"sort_order\", Int64.Type}})",
+                "in",
+                "    #\"Changed Types\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_price_band",
+        "columns": [
+          {
+            "name": "price_band_key",
+            "dataType": "string",
+            "lineageTag": "a43081af-3b48-4e54-8b81-eb57dc30c2e8",
+            "sourceColumn": "price_band_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "price_band_label",
+            "dataType": "string",
+            "lineageTag": "8811d10b-9972-4db6-b172-fcfabbea5b55",
+            "sortByColumn": "sort_order",
+            "sourceColumn": "price_band_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "min_price",
+            "dataType": "double",
+            "lineageTag": "c8a7840f-1fa7-4b13-a706-a81e0aa21e21",
+            "sourceColumn": "min_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "max_price",
+            "dataType": "double",
+            "lineageTag": "db8bfe01-75d6-417f-a0f6-4ef2389dfdf3",
+            "sourceColumn": "max_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "sort_order",
+            "dataType": "int64",
+            "lineageTag": "3ac19be0-3128-4ede-8f0a-dcd01b9e1336",
+            "sourceColumn": "sort_order",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "97aa5580-1721-46b2-9723-65ba60247555",
+        "partitions": [
+          {
+            "name": "dim_price_band",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/dim_price_band.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"price_band_key\", type text}, {\"price_band_label\", type text}, {\"min_price\", type number}, {\"max_price\", type number}, {\"sort_order\", Int64.Type}})",
+                "in",
+                "    #\"Changed Types\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_geography",
+        "columns": [
+          {
+            "name": "city_name",
+            "dataType": "string",
+            "lineageTag": "b9884c76-a1c1-4a4c-be79-f435aa51b20e",
+            "sourceColumn": "city_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "county_fips",
+            "dataType": "int64",
+            "lineageTag": "54d92b6d-9f13-47f0-8edb-bda5392c3918",
+            "sourceColumn": "county_fips",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "county_name",
+            "dataType": "string",
+            "lineageTag": "96d306a6-6faa-4d23-ad0e-b05f2a03d74a",
+            "sourceColumn": "county_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "metro_region",
+            "dataType": "string",
+            "lineageTag": "79b45075-deb0-43e7-bfca-ecc7587e8978",
+            "sourceColumn": "metro_region",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_metro_area",
+            "dataType": "int64",
+            "lineageTag": "114d01a0-8736-4172-bdd5-9c66f53116e9",
+            "sourceColumn": "is_metro_area",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "latitude",
+            "dataType": "double",
+            "lineageTag": "456ef5de-a75d-47a4-9df0-a9fd51452bcd",
+            "sourceColumn": "latitude",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "longitude",
+            "dataType": "double",
+            "lineageTag": "dbf62539-7c60-4c57-8624-8d2c1547dad6",
+            "sourceColumn": "longitude",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "6a4d44e6-8a8c-4a69-b7af-a2778f668190",
+        "partitions": [
+          {
+            "name": "dim_geography",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/dim_geography.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"city_name\", type text}, {\"county_fips\", Int64.Type}, {\"county_name\", type text}, {\"metro_region\", type text}, {\"is_metro_area\", Int64.Type}, {\"latitude\", type number}, {\"longitude\", type number}})",
+                "in",
+                "    #\"Changed Types\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_age_group",
+        "columns": [
+          {
+            "name": "age_group_key",
+            "dataType": "string",
+            "lineageTag": "20a37882-c3bb-49ed-955a-3a8194add2c8",
+            "sourceColumn": "age_group_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "age_group_label",
+            "dataType": "string",
+            "lineageTag": "efe04fc5-d907-4a03-be34-91d6cd0e3e22",
+            "sortByColumn": "sort_order",
+            "sourceColumn": "age_group_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "min_age",
+            "dataType": "double",
+            "lineageTag": "b8bdd188-b544-43eb-b71f-e3da5b5058d4",
+            "sourceColumn": "min_age",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "max_age",
+            "dataType": "double",
+            "lineageTag": "73a6c77a-c84d-4a3e-b5d6-7b9a4ea3c356",
+            "sourceColumn": "max_age",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "sort_order",
+            "dataType": "int64",
+            "lineageTag": "ba3d86b3-3ec5-42de-919a-006f2ecfad42",
+            "sourceColumn": "sort_order",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "44db7227-7298-400a-ae7a-15cf82fb43d2",
+        "partitions": [
+          {
+            "name": "dim_age_group",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/dim_age_group.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"age_group_key\", type text}, {\"age_group_label\", type text}, {\"min_age\", type number}, {\"max_age\", type number}, {\"sort_order\", Int64.Type}})",
+                "in",
+                "    #\"Changed Types\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_valuation_status",
+        "columns": [
+          {
+            "name": "valuation_status_key",
+            "dataType": "string",
+            "lineageTag": "6a31d3cf-bce5-4a66-9cf9-8ae35c10cee1",
+            "sourceColumn": "valuation_status_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "valuation_status_label",
+            "dataType": "string",
+            "lineageTag": "e76b19be-398d-4acd-a0c6-da5943a921dc",
+            "sortByColumn": "sort_order",
+            "sourceColumn": "valuation_status_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "min_deviation_pct",
+            "dataType": "double",
+            "lineageTag": "d20839ee-ae68-4856-ae8e-020d5f1fd711",
+            "sourceColumn": "min_deviation_pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "max_deviation_pct",
+            "dataType": "double",
+            "lineageTag": "ac3a1e90-c0a4-4607-9ce4-c2ca0c4eaf17",
+            "sourceColumn": "max_deviation_pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "sort_order",
+            "dataType": "int64",
+            "lineageTag": "f2e2610c-c029-4dff-9590-259c9f38ac2a",
+            "sourceColumn": "sort_order",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "opportunity_class",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "d3930acf-9978-47eb-9028-0ad26d30b415",
+            "sourceColumn": "opportunity_class",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "color_hex",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "7cb91cd8-6cf6-4cd2-9069-08a4b579721a",
+            "sourceColumn": "color_hex",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "3a7d86e4-befe-4000-882c-51a7850d9a80",
+        "partitions": [
+          {
+            "name": "dim_valuation_status",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/dim_valuation_status.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"valuation_status_key\", type text}, {\"valuation_status_label\", type text}, {\"sort_order\", Int64.Type}}),",
+                "    #\"Null min_deviation_pct\" = Table.AddColumn(#\"Changed Types\", \"min_deviation_pct\", each null, type number),",
+                "    #\"Null max_deviation_pct\" = Table.AddColumn(#\"Null min_deviation_pct\", \"max_deviation_pct\", each null, type number)",
+                "in",
+                "    #\"Null max_deviation_pct\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_model",
+        "columns": [
+          {
+            "name": "model_key",
+            "dataType": "string",
+            "lineageTag": "68fad49e-4fac-4bab-b7f5-755a7567b13b",
+            "sourceColumn": "model_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model_display_name",
+            "dataType": "string",
+            "lineageTag": "bfe56f04-906a-4118-b005-bbb33bfbf98d",
+            "sortByColumn": "model_rank",
+            "sourceColumn": "model_display_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model_family",
+            "dataType": "string",
+            "lineageTag": "b2e30cff-9b9f-4e1e-846c-13700838eee1",
+            "sourceColumn": "model_family",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model_rank",
+            "dataType": "int64",
+            "lineageTag": "db39f655-c85f-4279-b002-b7ed268aa91f",
+            "sourceColumn": "model_rank",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "is_champion",
+            "dataType": "int64",
+            "lineageTag": "af7fb3d7-6ca6-48cb-aa16-a39eceda564a",
+            "sourceColumn": "is_champion",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "14f24e08-6268-4ae8-b38e-c5c520f8dc45",
+        "partitions": [
+          {
+            "name": "dim_model",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/dim_model.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"model_key\", type text}, {\"model_display_name\", type text}, {\"model_family\", type text}, {\"model_rank\", Int64.Type}, {\"is_champion\", Int64.Type}})",
+                "in",
+                "    #\"Changed Types\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_property_type_summary",
+        "columns": [
+          {
+            "name": "property_type_key",
+            "dataType": "string",
+            "lineageTag": "eec96d9e-388f-41b1-89d0-d6557e84b6f3",
+            "sourceColumn": "property_type_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_properties",
+            "dataType": "int64",
+            "lineageTag": "de81ce90-4981-4c67-b4c3-d9c4683fb69c",
+            "sourceColumn": "total_properties",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "total_portfolio_value",
+            "dataType": "double",
+            "lineageTag": "009916c2-2aba-4eb5-9f41-a67007f1b9c9",
+            "sourceColumn": "total_portfolio_value",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "avg_listing_price",
+            "dataType": "double",
+            "lineageTag": "2f070f56-4983-4dcc-a8cd-8af58ce395fb",
+            "sourceColumn": "avg_listing_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "median_listing_price",
+            "dataType": "double",
+            "lineageTag": "2c741291-c00b-4e11-b3f0-a4d92895a326",
+            "sourceColumn": "median_listing_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "std_listing_price",
+            "dataType": "double",
+            "lineageTag": "58338c49-6627-48db-bd38-4896a7435455",
+            "sourceColumn": "std_listing_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "min_listing_price",
+            "dataType": "double",
+            "lineageTag": "7b529cbc-78d4-459a-8732-790bff08cc5f",
+            "sourceColumn": "min_listing_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "max_listing_price",
+            "dataType": "double",
+            "lineageTag": "a3654899-0b9a-40b4-9299-5867397eb6dc",
+            "sourceColumn": "max_listing_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "model_estimated_portfolio_value",
+            "dataType": "double",
+            "lineageTag": "0fc3e725-0b5d-4c0e-abad-04e63e2b4750",
+            "sourceColumn": "model_estimated_portfolio_value",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "smearing_adjusted_portfolio_estimate",
+            "dataType": "double",
+            "lineageTag": "bcd7d327-c7ce-44e0-987c-b7ba64f4b34b",
+            "sourceColumn": "smearing_adjusted_portfolio_estimate",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "portfolio_coverage_pct",
+            "dataType": "double",
+            "lineageTag": "2d1c3597-3c7a-4d8e-aa80-b606f1d342e7",
+            "sourceColumn": "portfolio_coverage_pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "listing_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "cf60b2ea-5454-4781-93a6-c38b5b9bb15e",
+            "sourceColumn": "listing_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "market_share_pct",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "e2997cf4-f139-4e05-9634-5eecfb7c44c0",
+            "sourceColumn": "market_share_pct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_sqft",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "00e17907-d699-4e0f-b281-3e13a20d6206",
+            "sourceColumn": "avg_sqft",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_price_per_sqft",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "ee18cb1e-7864-4e71-a589-4a4981967b48",
+            "sourceColumn": "avg_price_per_sqft",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_portfolio_usd",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "71fe898f-5eea-48fe-9a0c-fce0d8d5d780",
+            "sourceColumn": "total_portfolio_usd",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "naive_portfolio_usd",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "ec9a2666-cf3c-4f10-84c5-4b208d403014",
+            "sourceColumn": "naive_portfolio_usd",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "smeared_portfolio_usd",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "b8d39bfa-ac3e-4625-a0d7-c14aaaa60bda",
+            "sourceColumn": "smeared_portfolio_usd",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "smeared_coverage_pct",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "e7cba014-df22-4be2-ba06-a559677187d3",
+            "sourceColumn": "smeared_coverage_pct",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "1cccaf3d-8d00-432a-9d45-ab8b5e5bf28f",
+        "partitions": [
+          {
+            "name": "fact_property_type_summary",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/fact_property_type_summary.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"property_type_key\", type text}, {\"avg_listing_price\", type number}, {\"median_listing_price\", type number}}),",
+                "    #\"Null total_properties\" = Table.AddColumn(#\"Changed Types\", \"total_properties\", each null, Int64.Type),",
+                "    #\"Null total_portfolio_value\" = Table.AddColumn(#\"Null total_properties\", \"total_portfolio_value\", each null, type number),",
+                "    #\"Null std_listing_price\" = Table.AddColumn(#\"Null total_portfolio_value\", \"std_listing_price\", each null, type number),",
+                "    #\"Null min_listing_price\" = Table.AddColumn(#\"Null std_listing_price\", \"min_listing_price\", each null, type number),",
+                "    #\"Null max_listing_price\" = Table.AddColumn(#\"Null min_listing_price\", \"max_listing_price\", each null, type number),",
+                "    #\"Null model_estimated_portfolio_value\" = Table.AddColumn(#\"Null max_listing_price\", \"model_estimated_portfolio_value\", each null, type number),",
+                "    #\"Null smearing_adjusted_portfolio_estimate\" = Table.AddColumn(#\"Null model_estimated_portfolio_value\", \"smearing_adjusted_portfolio_estimate\", each null, type number),",
+                "    #\"Null portfolio_coverage_pct\" = Table.AddColumn(#\"Null smearing_adjusted_portfolio_estimate\", \"portfolio_coverage_pct\", each null, type number)",
+                "in",
+                "    #\"Null portfolio_coverage_pct\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_city_summary",
+        "columns": [
+          {
+            "name": "city_name",
+            "dataType": "string",
+            "lineageTag": "251d05f2-c55b-43e5-bf2b-a927a90296a2",
+            "sourceColumn": "city_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_properties",
+            "dataType": "int64",
+            "lineageTag": "29cb5005-1496-4117-b380-588238f1ada0",
+            "sourceColumn": "total_properties",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "total_portfolio_value",
+            "dataType": "double",
+            "lineageTag": "7d042a29-dd11-4880-9ac8-b207f985185e",
+            "sourceColumn": "total_portfolio_value",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "avg_listing_price",
+            "dataType": "double",
+            "lineageTag": "974b5300-5ac5-4a69-9fde-de04e6a802bc",
+            "sourceColumn": "avg_listing_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "median_listing_price",
+            "dataType": "double",
+            "lineageTag": "ec66f5bb-4d3b-4ae5-8d0d-79fa8c6aff4a",
+            "sourceColumn": "median_listing_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "model_estimated_portfolio_value",
+            "dataType": "double",
+            "lineageTag": "824e9e3a-2f1d-488b-949f-0c133a0eb271",
+            "sourceColumn": "model_estimated_portfolio_value",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "smearing_adjusted_portfolio_estimate",
+            "dataType": "double",
+            "lineageTag": "8669899d-5fe0-4c44-b30e-fe674953239f",
+            "sourceColumn": "smearing_adjusted_portfolio_estimate",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "portfolio_coverage_pct",
+            "dataType": "double",
+            "lineageTag": "04a4d2c1-9925-495f-bf32-56c55120c6b4",
+            "sourceColumn": "portfolio_coverage_pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "listing_density_per_sqmi",
+            "dataType": "double",
+            "lineageTag": "be7b3ae5-28a8-44bb-81a3-61e7d4f928c2",
+            "sourceColumn": "listing_density_per_sqmi",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "avg_distance_to_metro_miles",
+            "dataType": "double",
+            "lineageTag": "92ce79f8-3b73-48db-8cb8-866a5800624b",
+            "sourceColumn": "avg_distance_to_metro_miles",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "amenity_prevalence_score",
+            "dataType": "double",
+            "lineageTag": "3279157f-66a9-4e6a-9326-caecb6dec482",
+            "sourceColumn": "amenity_prevalence_score",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "county_fips",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "c97a7a8f-8fc6-4bc8-9d79-cf4d97df274f",
+            "sourceColumn": "county_fips",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "listing_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "fcb39340-25b4-405c-90fe-4763104b5423",
+            "sourceColumn": "listing_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "market_share_pct",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "2832b49e-0a03-48bd-89f6-05cc68b012e6",
+            "sourceColumn": "market_share_pct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_sqft",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "17918d9a-c1f8-4c23-8201-24724def1d80",
+            "sourceColumn": "avg_sqft",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_price_per_sqft",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "d9926224-68e0-4889-9835-1b678caf2759",
+            "sourceColumn": "avg_price_per_sqft",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dist_to_nearest_metro",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "c2a0b3c4-6022-418e-a1b7-4241eaff3853",
+            "sourceColumn": "dist_to_nearest_metro",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_portfolio_usd",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "ddbffc1f-3ffd-4c96-acf1-4bfb5b00fdc1",
+            "sourceColumn": "total_portfolio_usd",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "smeared_portfolio_usd",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "c389ce6a-8f3d-490e-b156-dc59493554d8",
+            "sourceColumn": "smeared_portfolio_usd",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "de46e012-cb3e-4f7b-bf0e-1b856c17784e",
+        "partitions": [
+          {
+            "name": "fact_city_summary",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/fact_city_summary.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"city_name\", type text}, {\"avg_listing_price\", type number}, {\"median_listing_price\", type number}}),",
+                "    #\"Null total_properties\" = Table.AddColumn(#\"Changed Types\", \"total_properties\", each null, Int64.Type),",
+                "    #\"Null total_portfolio_value\" = Table.AddColumn(#\"Null total_properties\", \"total_portfolio_value\", each null, type number),",
+                "    #\"Null model_estimated_portfolio_value\" = Table.AddColumn(#\"Null total_portfolio_value\", \"model_estimated_portfolio_value\", each null, type number),",
+                "    #\"Null smearing_adjusted_portfolio_estimate\" = Table.AddColumn(#\"Null model_estimated_portfolio_value\", \"smearing_adjusted_portfolio_estimate\", each null, type number),",
+                "    #\"Null portfolio_coverage_pct\" = Table.AddColumn(#\"Null smearing_adjusted_portfolio_estimate\", \"portfolio_coverage_pct\", each null, type number),",
+                "    #\"Null listing_density_per_sqmi\" = Table.AddColumn(#\"Null portfolio_coverage_pct\", \"listing_density_per_sqmi\", each null, type number),",
+                "    #\"Null avg_distance_to_metro_miles\" = Table.AddColumn(#\"Null listing_density_per_sqmi\", \"avg_distance_to_metro_miles\", each null, type number),",
+                "    #\"Null amenity_prevalence_score\" = Table.AddColumn(#\"Null avg_distance_to_metro_miles\", \"amenity_prevalence_score\", each null, type number)",
+                "in",
+                "    #\"Null amenity_prevalence_score\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_county_summary",
+        "columns": [
+          {
+            "name": "county_fips",
+            "dataType": "int64",
+            "lineageTag": "004b3842-162b-4e23-98da-bbe2eff0186f",
+            "sourceColumn": "county_fips",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "county_name",
+            "dataType": "string",
+            "lineageTag": "1ca91086-956c-41c0-8337-a683a9a3cac7",
+            "sourceColumn": "county_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_properties",
+            "dataType": "int64",
+            "lineageTag": "62e3d1b6-55b8-479b-ab9b-6c96960d0ec7",
+            "sourceColumn": "total_properties",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "total_portfolio_value",
+            "dataType": "double",
+            "lineageTag": "4432d8cf-41d3-49f2-af1d-b427c457df1a",
+            "sourceColumn": "total_portfolio_value",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "avg_listing_price",
+            "dataType": "double",
+            "lineageTag": "1765c10b-11b3-4a44-894f-471544a092af",
+            "sourceColumn": "avg_listing_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "median_listing_price",
+            "dataType": "double",
+            "lineageTag": "ea79f03c-c0de-4f85-9b54-da12fa94a4f5",
+            "sourceColumn": "median_listing_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "model_estimated_portfolio_value",
+            "dataType": "double",
+            "lineageTag": "d656fa15-91a3-4db8-afd0-cf0cf4966f54",
+            "sourceColumn": "model_estimated_portfolio_value",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "smearing_adjusted_portfolio_estimate",
+            "dataType": "double",
+            "lineageTag": "baf18f74-039f-4bb3-a879-d49bfba32deb",
+            "sourceColumn": "smearing_adjusted_portfolio_estimate",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "portfolio_coverage_pct",
+            "dataType": "double",
+            "lineageTag": "d18ca7ef-430c-487a-a57e-67216edb1680",
+            "sourceColumn": "portfolio_coverage_pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "listing_density_per_sqmi",
+            "dataType": "double",
+            "lineageTag": "d969159e-1f98-4150-97af-48bc7ed1764b",
+            "sourceColumn": "listing_density_per_sqmi",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "listing_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "d6a35dc8-d36b-471f-b239-c0ab83a1bf64",
+            "sourceColumn": "listing_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "county_density_rank",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "ff886f6d-6254-4f51-a49c-2078db27535e",
+            "sourceColumn": "county_density_rank",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "market_share_pct",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "ff84285c-0d51-4ead-a14d-a08ed0d3dce2",
+            "sourceColumn": "market_share_pct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_price_per_sqft",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "a250ac1c-ea90-4b96-a7f2-56eac959b827",
+            "sourceColumn": "avg_price_per_sqft",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_metro_county",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "f79f63c8-f7d6-468c-ad49-6c1f9b4087c4",
+            "sourceColumn": "is_metro_county",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_portfolio_usd",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "caeb4bc2-9a8f-4c34-b6e7-0c4b318cb25c",
+            "sourceColumn": "total_portfolio_usd",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "741eaecd-c7e7-4c3e-add9-751718a86ae0",
+        "partitions": [
+          {
+            "name": "fact_county_summary",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/fact_county_summary.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"county_fips\", Int64.Type}, {\"county_name\", type text}, {\"avg_listing_price\", type number}, {\"median_listing_price\", type number}}),",
+                "    #\"Null total_properties\" = Table.AddColumn(#\"Changed Types\", \"total_properties\", each null, Int64.Type),",
+                "    #\"Null total_portfolio_value\" = Table.AddColumn(#\"Null total_properties\", \"total_portfolio_value\", each null, type number),",
+                "    #\"Null model_estimated_portfolio_value\" = Table.AddColumn(#\"Null total_portfolio_value\", \"model_estimated_portfolio_value\", each null, type number),",
+                "    #\"Null smearing_adjusted_portfolio_estimate\" = Table.AddColumn(#\"Null model_estimated_portfolio_value\", \"smearing_adjusted_portfolio_estimate\", each null, type number),",
+                "    #\"Null portfolio_coverage_pct\" = Table.AddColumn(#\"Null smearing_adjusted_portfolio_estimate\", \"portfolio_coverage_pct\", each null, type number),",
+                "    #\"Null listing_density_per_sqmi\" = Table.AddColumn(#\"Null portfolio_coverage_pct\", \"listing_density_per_sqmi\", each null, type number)",
+                "in",
+                "    #\"Null listing_density_per_sqmi\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_price_band_summary",
+        "columns": [
+          {
+            "name": "price_band_key",
+            "dataType": "string",
+            "lineageTag": "fb704682-0f19-4f82-b357-2709a3ded598",
+            "sourceColumn": "price_band_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_properties",
+            "dataType": "int64",
+            "lineageTag": "684c406b-232f-4851-b5d6-6b46e321a68b",
+            "sourceColumn": "total_properties",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "total_portfolio_value",
+            "dataType": "double",
+            "lineageTag": "66d47669-8490-4f28-baee-9c0693d7dd64",
+            "sourceColumn": "total_portfolio_value",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "avg_listing_price",
+            "dataType": "double",
+            "lineageTag": "104d6ee5-55b6-4d32-ba9a-1b581e39c146",
+            "sourceColumn": "avg_listing_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "median_listing_price",
+            "dataType": "double",
+            "lineageTag": "ab0baf05-dd87-47aa-a1b1-dbdd4af8b60b",
+            "sourceColumn": "median_listing_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "model_estimated_portfolio_value",
+            "dataType": "double",
+            "lineageTag": "556aa35e-d445-460d-ab8d-6d227a24e030",
+            "sourceColumn": "model_estimated_portfolio_value",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "smearing_adjusted_portfolio_estimate",
+            "dataType": "double",
+            "lineageTag": "172efbbe-f2e6-4201-87d3-ea5b267507ea",
+            "sourceColumn": "smearing_adjusted_portfolio_estimate",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "portfolio_coverage_pct",
+            "dataType": "double",
+            "lineageTag": "bdeb47ee-98a5-425e-9903-8d1421852414",
+            "sourceColumn": "portfolio_coverage_pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "price_band_label",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "4a71c931-d962-4242-8dfe-7258e94d5f6c",
+            "sourceColumn": "price_band_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "listing_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "87c89913-9fc0-4d27-bf4e-82a2e171cb9d",
+            "sourceColumn": "listing_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "market_share_pct",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "0dd9d568-283e-4016-9986-0a07b5017a7a",
+            "sourceColumn": "market_share_pct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_portfolio_usd",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "4cf39ac6-741d-461d-8c6a-7960b26978aa",
+            "sourceColumn": "total_portfolio_usd",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "naive_portfolio_usd",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "67d5d474-26de-429e-a003-76ccfa4ef15f",
+            "sourceColumn": "naive_portfolio_usd",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "smeared_portfolio_usd",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "6498ea08-af14-45a3-93fe-486ffe405325",
+            "sourceColumn": "smeared_portfolio_usd",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "smeared_coverage_pct",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "2aacc2b5-bd77-4a1f-8ca0-839925fa62e4",
+            "sourceColumn": "smeared_coverage_pct",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "fa14e7b6-2056-4a61-b121-e70431b91c5d",
+        "partitions": [
+          {
+            "name": "fact_price_band_summary",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/fact_price_band_summary.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"price_band_key\", type text}}),",
+                "    #\"Null total_properties\" = Table.AddColumn(#\"Changed Types\", \"total_properties\", each null, Int64.Type),",
+                "    #\"Null total_portfolio_value\" = Table.AddColumn(#\"Null total_properties\", \"total_portfolio_value\", each null, type number),",
+                "    #\"Null avg_listing_price\" = Table.AddColumn(#\"Null total_portfolio_value\", \"avg_listing_price\", each null, type number),",
+                "    #\"Null median_listing_price\" = Table.AddColumn(#\"Null avg_listing_price\", \"median_listing_price\", each null, type number),",
+                "    #\"Null model_estimated_portfolio_value\" = Table.AddColumn(#\"Null median_listing_price\", \"model_estimated_portfolio_value\", each null, type number),",
+                "    #\"Null smearing_adjusted_portfolio_estimate\" = Table.AddColumn(#\"Null model_estimated_portfolio_value\", \"smearing_adjusted_portfolio_estimate\", each null, type number),",
+                "    #\"Null portfolio_coverage_pct\" = Table.AddColumn(#\"Null smearing_adjusted_portfolio_estimate\", \"portfolio_coverage_pct\", each null, type number)",
+                "in",
+                "    #\"Null portfolio_coverage_pct\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_metro_distance_gradient",
+        "columns": [
+          {
+            "name": "distance_band",
+            "dataType": "string",
+            "lineageTag": "2f204e25-fb20-404b-a50c-baacfb607fee",
+            "sourceColumn": "distance_band",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "distance_band_order",
+            "dataType": "int64",
+            "lineageTag": "c1472432-63a6-440a-b964-d66c07e64c07",
+            "sourceColumn": "distance_band_order",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "total_properties",
+            "dataType": "int64",
+            "lineageTag": "def2fef6-7704-482f-a75d-f6f03529dc3a",
+            "sourceColumn": "total_properties",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "total_portfolio_value",
+            "dataType": "double",
+            "lineageTag": "dafedb25-8545-4d85-bc2c-95a1ccaf51e3",
+            "sourceColumn": "total_portfolio_value",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "avg_listing_price",
+            "dataType": "double",
+            "lineageTag": "23dcba59-7f21-4811-a9af-4f8a02ddb255",
+            "sourceColumn": "avg_listing_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "median_listing_price",
+            "dataType": "double",
+            "lineageTag": "87e933fe-3546-425f-9ecf-a09b5434affe",
+            "sourceColumn": "median_listing_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "model_estimated_portfolio_value",
+            "dataType": "double",
+            "lineageTag": "a38c3def-f3cf-4809-818b-6f38d044a94a",
+            "sourceColumn": "model_estimated_portfolio_value",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "smearing_adjusted_portfolio_estimate",
+            "dataType": "double",
+            "lineageTag": "8da1a118-9efb-44ab-aff5-1c1fec626f7d",
+            "sourceColumn": "smearing_adjusted_portfolio_estimate",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "distance_band_key",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "987efa99-86e4-419f-a2a4-05783c1ce7c2",
+            "sourceColumn": "distance_band_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "distance_band_label",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "f5bb9ac0-b9f2-4bf3-b704-0eef3e665731",
+            "sourceColumn": "distance_band_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "listing_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "ab21fab5-181d-4f6c-8914-834d5bdba80f",
+            "sourceColumn": "listing_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "market_share_pct",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "981623c2-4771-436e-b7f6-85d7411b676c",
+            "sourceColumn": "market_share_pct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_price_per_sqft",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "687b8549-eea5-423b-b9eb-6919015e841f",
+            "sourceColumn": "avg_price_per_sqft",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_portfolio_usd",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "6f63227e-40ad-4613-8463-766ae73fa3b8",
+            "sourceColumn": "total_portfolio_usd",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "f0c403cd-3774-401b-abe4-3cd53205edef",
+        "partitions": [
+          {
+            "name": "fact_metro_distance_gradient",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/fact_metro_distance_gradient.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"avg_listing_price\", type number}, {\"median_listing_price\", type number}}),",
+                "    #\"Null distance_band\" = Table.AddColumn(#\"Changed Types\", \"distance_band\", each null, type text),",
+                "    #\"Null distance_band_order\" = Table.AddColumn(#\"Null distance_band\", \"distance_band_order\", each null, Int64.Type),",
+                "    #\"Null total_properties\" = Table.AddColumn(#\"Null distance_band_order\", \"total_properties\", each null, Int64.Type),",
+                "    #\"Null total_portfolio_value\" = Table.AddColumn(#\"Null total_properties\", \"total_portfolio_value\", each null, type number),",
+                "    #\"Null model_estimated_portfolio_value\" = Table.AddColumn(#\"Null total_portfolio_value\", \"model_estimated_portfolio_value\", each null, type number),",
+                "    #\"Null smearing_adjusted_portfolio_estimate\" = Table.AddColumn(#\"Null model_estimated_portfolio_value\", \"smearing_adjusted_portfolio_estimate\", each null, type number)",
+                "in",
+                "    #\"Null smearing_adjusted_portfolio_estimate\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_property_valuation_sample",
+        "columns": [
+          {
+            "name": "property_id",
+            "dataType": "string",
+            "lineageTag": "0bea0f32-ef5d-4370-bbbb-b896b4dc0394",
+            "sourceColumn": "property_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "city_name",
+            "dataType": "string",
+            "lineageTag": "3267d58f-71fd-480f-8e4b-8414a845d866",
+            "sourceColumn": "city_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "property_type_key",
+            "dataType": "string",
+            "lineageTag": "ea1d644c-5dbd-44bd-863d-1c640b3b3f0d",
+            "sourceColumn": "property_type_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "price_band_key",
+            "dataType": "string",
+            "lineageTag": "59d1c851-de9b-4060-aa29-680714517d05",
+            "sourceColumn": "price_band_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "age_group_key",
+            "dataType": "string",
+            "lineageTag": "2692d26e-c393-42e9-90d2-9afd6ac32b9e",
+            "sourceColumn": "age_group_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "street_address",
+            "dataType": "string",
+            "lineageTag": "ced395c4-f131-40d2-954d-a4809820909b",
+            "sourceColumn": "street_address",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "latitude",
+            "dataType": "double",
+            "lineageTag": "cacdc214-8152-43d6-87be-f6015d78ac76",
+            "sourceColumn": "latitude",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "longitude",
+            "dataType": "double",
+            "lineageTag": "fed9995b-fe4f-4259-be19-3b17ded0afa0",
+            "sourceColumn": "longitude",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "beds",
+            "dataType": "int64",
+            "lineageTag": "18d3e999-5ef0-4d8b-972d-30f23d982b1f",
+            "sourceColumn": "beds",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "baths",
+            "dataType": "double",
+            "lineageTag": "7c8a150f-5222-4312-ad49-9a5b1149644a",
+            "sourceColumn": "baths",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "sqft",
+            "dataType": "double",
+            "lineageTag": "a26f7444-0605-4350-9687-7f5750053c9d",
+            "sourceColumn": "sqft",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "lot_sqft",
+            "dataType": "double",
+            "lineageTag": "abcb33ab-725f-4d27-a786-0b5c64f7412c",
+            "sourceColumn": "lot_sqft",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "year_built",
+            "dataType": "int64",
+            "lineageTag": "1cdcdb76-adb8-4385-b1d4-f32f040cf53b",
+            "sourceColumn": "year_built",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "actual_price",
+            "dataType": "double",
+            "lineageTag": "25cb436e-acef-4327-a1b7-12db2bdda094",
+            "sourceColumn": "actual_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "predicted_log_price",
+            "dataType": "double",
+            "lineageTag": "eb57f9a9-0de7-4fbc-8a3d-0fbaa6ea706d",
+            "sourceColumn": "predicted_log_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "predicted_price_naive",
+            "dataType": "double",
+            "lineageTag": "ad4b1357-3169-442e-af34-ec03022f5854",
+            "sourceColumn": "predicted_price_naive",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "predicted_price_smeared",
+            "dataType": "double",
+            "lineageTag": "62335071-8689-4a3b-abe3-d0eede81898e",
+            "sourceColumn": "predicted_price_smeared",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "price_difference",
+            "dataType": "double",
+            "lineageTag": "51368b5e-8b5b-4604-b63a-7bdcc119369b",
+            "sourceColumn": "price_difference",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "valuation_deviation_pct",
+            "dataType": "double",
+            "lineageTag": "6bdd4e63-dd93-4b95-a505-da40aabdaa22",
+            "sourceColumn": "valuation_deviation_pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "valuation_status_key",
+            "dataType": "string",
+            "lineageTag": "90b40058-497d-483e-8ca4-3bcd74225ea2",
+            "sourceColumn": "valuation_status_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_opportunity_flag",
+            "dataType": "int64",
+            "lineageTag": "1b8ed006-c148-40b1-a6cc-26ae247a08f6",
+            "sourceColumn": "is_opportunity_flag",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "opportunity_tier",
+            "dataType": "string",
+            "lineageTag": "4fac763e-3773-49cf-ab1f-6bfdde436210",
+            "sourceColumn": "opportunity_tier",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "distance_to_nearest_metro_miles",
+            "dataType": "double",
+            "lineageTag": "97059709-b00a-45a8-a5e4-457df66416ab",
+            "sourceColumn": "distance_to_nearest_metro_miles",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "amenity_score",
+            "dataType": "int64",
+            "lineageTag": "e894dc07-3bb1-4362-a4d2-20df80aaeb19",
+            "sourceColumn": "amenity_score",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "parcel_apn",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "1ab13e23-ba56-401a-a6fa-8699912abe52",
+            "sourceColumn": "parcel_apn",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "zip_code",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "fbca4d67-6f1c-4866-8002-f51b322555ff",
+            "sourceColumn": "zip_code",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "county_fips",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "5a696a76-396d-4e42-8541-4cf82f382d00",
+            "sourceColumn": "county_fips",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "property_age",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "1ed575ae-e628-4f69-8a05-aa6e682e7b88",
+            "sourceColumn": "property_age",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "valuation_status_label",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "6da95534-cbe9-49c1-a7a6-baa400be53cd",
+            "sourceColumn": "valuation_status_label",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "a8a97d68-977e-48fa-be96-39f7ae6d7323",
+        "partitions": [
+          {
+            "name": "fact_property_valuation_sample",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/fact_property_valuation_sample.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"property_id\", type text}, {\"city_name\", type text}, {\"property_type_key\", type text}, {\"street_address\", type text}, {\"latitude\", type number}, {\"longitude\", type number}, {\"beds\", Int64.Type}, {\"baths\", type number}, {\"sqft\", type number}, {\"year_built\", Int64.Type}, {\"actual_price\", type number}, {\"predicted_price_naive\", type number}, {\"predicted_price_smeared\", type number}, {\"price_difference\", type number}, {\"valuation_deviation_pct\", type number}, {\"valuation_status_key\", type text}}),",
+                "    #\"Null price_band_key\" = Table.AddColumn(#\"Changed Types\", \"price_band_key\", each null, type text),",
+                "    #\"Null age_group_key\" = Table.AddColumn(#\"Null price_band_key\", \"age_group_key\", each null, type text),",
+                "    #\"Null lot_sqft\" = Table.AddColumn(#\"Null age_group_key\", \"lot_sqft\", each null, type number),",
+                "    #\"Null predicted_log_price\" = Table.AddColumn(#\"Null lot_sqft\", \"predicted_log_price\", each null, type number),",
+                "    #\"Null is_opportunity_flag\" = Table.AddColumn(#\"Null predicted_log_price\", \"is_opportunity_flag\", each null, Int64.Type),",
+                "    #\"Null opportunity_tier\" = Table.AddColumn(#\"Null is_opportunity_flag\", \"opportunity_tier\", each null, type text),",
+                "    #\"Null distance_to_nearest_metro_miles\" = Table.AddColumn(#\"Null opportunity_tier\", \"distance_to_nearest_metro_miles\", each null, type number),",
+                "    #\"Null amenity_score\" = Table.AddColumn(#\"Null distance_to_nearest_metro_miles\", \"amenity_score\", each null, Int64.Type)",
+                "in",
+                "    #\"Null amenity_score\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_subgroup_diagnostics",
+        "columns": [
+          {
+            "name": "dimension_type",
+            "dataType": "string",
+            "lineageTag": "308be44e-ff86-4ba9-a545-9d38a063f267",
+            "sourceColumn": "dimension_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "subgroup_label",
+            "dataType": "string",
+            "lineageTag": "75ffb4db-268e-48f8-b0ec-035adc2c9e8d",
+            "sourceColumn": "subgroup_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "record_count",
+            "dataType": "int64",
+            "lineageTag": "1ba090ef-6cac-4f42-8a0d-5f92b00c35ff",
+            "sourceColumn": "record_count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "pct_of_test",
+            "dataType": "double",
+            "lineageTag": "6b627c28-ad4f-4d58-a12d-94e6b292e7c3",
+            "sourceColumn": "pct_of_test",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "actual_usd",
+            "dataType": "double",
+            "lineageTag": "0834e15b-30e2-4106-aaac-ff39b48f8a81",
+            "sourceColumn": "actual_usd",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "log_mae",
+            "dataType": "double",
+            "lineageTag": "b4ce9ddb-36c4-43f0-80b6-45f9e34c6a10",
+            "sourceColumn": "log_mae",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "log_rmse",
+            "dataType": "double",
+            "lineageTag": "cd62f1a8-506b-43ac-9ace-4de97807994c",
+            "sourceColumn": "log_rmse",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "naive_dollar_mae",
+            "dataType": "double",
+            "lineageTag": "97a020d5-9222-4a71-aa5d-ab679a72073b",
+            "sourceColumn": "naive_dollar_mae",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "naive_dollar_rmse",
+            "dataType": "double",
+            "lineageTag": "98504539-f93e-49ac-b1e0-fa3c9a75d918",
+            "sourceColumn": "naive_dollar_rmse",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "naive_dollar_mape",
+            "dataType": "double",
+            "lineageTag": "dd98d23a-a069-474e-b98d-4df1cf729c6d",
+            "sourceColumn": "naive_dollar_mape",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "smeared_dollar_mae",
+            "dataType": "double",
+            "lineageTag": "df0e3523-715e-49c1-ab18-d35f2c957a1c",
+            "sourceColumn": "smeared_dollar_mae",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "smeared_dollar_rmse",
+            "dataType": "double",
+            "lineageTag": "b83751d9-cb72-475e-874b-1bb652e5dfc2",
+            "sourceColumn": "smeared_dollar_rmse",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "smeared_dollar_mape",
+            "dataType": "double",
+            "lineageTag": "bd3f6a76-f63a-4a8d-90d6-2e7ea80cbcba",
+            "sourceColumn": "smeared_dollar_mape",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "smeared_coverage_pct",
+            "dataType": "double",
+            "lineageTag": "cb0e60b0-a173-42ac-970c-efece5ed544d",
+            "sourceColumn": "smeared_coverage_pct",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "79b81811-fed2-45bc-9043-7c381ffcac1c",
+        "measures": [
+          {
+            "name": "Subgroup Dollar MAPE",
+            "displayFolder": "Folder 4: Model Governance",
+            "expression": "IF(HASONEVALUE(fact_subgroup_diagnostics[subgroup_label]), SELECTEDVALUE(fact_subgroup_diagnostics[naive_dollar_mape]) / 100, DIVIDE(SUMX(fact_subgroup_diagnostics, fact_subgroup_diagnostics[naive_dollar_mape] * fact_subgroup_diagnostics[record_count]), SUM(fact_subgroup_diagnostics[record_count]) * 100, BLANK()))",
+            "formatString": "0.00%",
+            "lineageTag": "c2dab005-2bf0-41be-802f-3d1d52c0671a"
+          },
+          {
+            "name": "Subgroup Log RMSE",
+            "displayFolder": "Folder 4: Model Governance",
+            "expression": "IF(HASONEVALUE(fact_subgroup_diagnostics[subgroup_label]), SELECTEDVALUE(fact_subgroup_diagnostics[log_rmse]), SQRT(DIVIDE(SUMX(fact_subgroup_diagnostics, (fact_subgroup_diagnostics[log_rmse] ^ 2) * fact_subgroup_diagnostics[record_count]), SUM(fact_subgroup_diagnostics[record_count]), BLANK())))",
+            "formatString": "0.0000",
+            "lineageTag": "5f08f717-c62d-46db-bea1-3e26772f3269"
+          },
+          {
+            "name": "Subgroup Smeared Coverage %",
+            "displayFolder": "Folder 4: Model Governance",
+            "expression": "IF(HASONEVALUE(fact_subgroup_diagnostics[subgroup_label]), SELECTEDVALUE(fact_subgroup_diagnostics[smeared_coverage_pct]) / 100, BLANK())",
+            "formatString": "0.00%",
+            "lineageTag": "7e7e6d7e-b2f8-4918-8446-5ba2f984a8cf"
+          },
+          {
+            "name": "Subgroup Record Count",
+            "displayFolder": "Folder 4: Model Governance",
+            "expression": "SUM(fact_subgroup_diagnostics[record_count])",
+            "formatString": "#,##0",
+            "lineageTag": "1ec6f056-9b68-43e5-b06b-4ace9bf533bd"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_subgroup_diagnostics",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/fact_subgroup_diagnostics.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"dimension_type\", type text}, {\"subgroup_label\", type text}, {\"record_count\", Int64.Type}, {\"pct_of_test\", type number}, {\"actual_usd\", type number}, {\"log_mae\", type number}, {\"log_rmse\", type number}, {\"naive_dollar_mae\", type number}, {\"naive_dollar_rmse\", type number}, {\"naive_dollar_mape\", type number}, {\"smeared_dollar_mae\", type number}, {\"smeared_dollar_rmse\", type number}, {\"smeared_dollar_mape\", type number}, {\"smeared_coverage_pct\", type number}})",
+                "in",
+                "    #\"Changed Types\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_model_leaderboard",
+        "columns": [
+          {
+            "name": "model_key",
+            "dataType": "string",
+            "lineageTag": "5af75f2e-ff4b-4d68-a1fd-08d1df49ad79",
+            "sourceColumn": "model_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model_name",
+            "dataType": "string",
+            "lineageTag": "7ec0ef42-24ec-4aa5-b4f9-63df19a7550f",
+            "sourceColumn": "model_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model_family",
+            "dataType": "string",
+            "lineageTag": "8d8e245c-e0ab-46f1-bab4-7c55fbe92f10",
+            "sourceColumn": "model_family",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "predictor_count",
+            "dataType": "int64",
+            "lineageTag": "bffc40d4-55d4-4400-93c4-f2d87a5d075f",
+            "sourceColumn": "predictor_count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "val_log_rmse",
+            "dataType": "double",
+            "lineageTag": "76d14681-8859-43a9-92b0-f40b3376988e",
+            "sourceColumn": "val_log_rmse",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "val_log_mae",
+            "dataType": "double",
+            "lineageTag": "83d28506-1b22-4a89-9624-8d39120a3bdf",
+            "sourceColumn": "val_log_mae",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "val_log_r2",
+            "dataType": "double",
+            "lineageTag": "2e114688-62fd-4e98-830b-71961aa2f8e3",
+            "sourceColumn": "val_log_r2",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "val_dollar_mae",
+            "dataType": "double",
+            "lineageTag": "f4414e86-6b36-4f08-b315-667fbe67ec1b",
+            "sourceColumn": "val_dollar_mae",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "val_dollar_rmse",
+            "dataType": "double",
+            "lineageTag": "5e705cd1-160a-4a3e-957d-e14652c53f8c",
+            "sourceColumn": "val_dollar_rmse",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "val_dollar_mape",
+            "dataType": "double",
+            "lineageTag": "ca2a69b1-ab99-4c72-90ac-6ea0f22e3e9b",
+            "sourceColumn": "val_dollar_mape",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "val_portfolio_coverage_pct",
+            "dataType": "double",
+            "lineageTag": "cb6fb1ad-fd5c-46c5-a889-a3e274e978b9",
+            "sourceColumn": "val_portfolio_coverage_pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "smearing_factor",
+            "dataType": "double",
+            "lineageTag": "127f31b6-0043-4583-bd1a-27740c4fc271",
+            "sourceColumn": "smearing_factor",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "smeared_coverage_pct",
+            "dataType": "double",
+            "lineageTag": "f521f5b6-a611-4dad-b075-78ae69f0ee79",
+            "sourceColumn": "smeared_coverage_pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "test_log_rmse",
+            "dataType": "double",
+            "lineageTag": "3e5053ff-05da-46bd-b6e0-76be3f0f0891",
+            "sourceColumn": "test_log_rmse",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "test_log_mae",
+            "dataType": "double",
+            "lineageTag": "dec26e44-f9c6-4946-aa20-bcbd291cfefe",
+            "sourceColumn": "test_log_mae",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "test_log_r2",
+            "dataType": "double",
+            "lineageTag": "ec38c4d7-2ff7-4d7c-a621-e26aebc9d8dd",
+            "sourceColumn": "test_log_r2",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "test_dollar_mae",
+            "dataType": "double",
+            "lineageTag": "79bdf130-e532-43c1-bba1-532e49fdbe6d",
+            "sourceColumn": "test_dollar_mae",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "test_dollar_rmse",
+            "dataType": "double",
+            "lineageTag": "40548514-2412-4ace-a008-718a83ea0080",
+            "sourceColumn": "test_dollar_rmse",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "test_dollar_mape",
+            "dataType": "double",
+            "lineageTag": "af9ff945-c199-43bb-94a0-7d0894f0d198",
+            "sourceColumn": "test_dollar_mape",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "test_smeared_coverage_pct",
+            "dataType": "double",
+            "lineageTag": "1bec2e93-6c3e-4cf7-bc1d-183d5501a533",
+            "sourceColumn": "test_smeared_coverage_pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "model_status",
+            "dataType": "string",
+            "lineageTag": "dd14b98a-a36e-4f5f-98dd-af3f612243ab",
+            "sourceColumn": "model_status",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "1dd62e90-aea5-42cb-9363-7ddbcfa9614d",
+        "measures": [
+          {
+            "name": "Certified Test Log MAE",
+            "displayFolder": "Folder 4: Model Governance",
+            "expression": "CALCULATE(MAX(fact_model_leaderboard[test_log_mae]), dim_model[model_key] = \"tree_gbt\")",
+            "formatString": "0.0000",
+            "lineageTag": "d50794ec-b065-4357-97c7-91490d9cd700"
+          },
+          {
+            "name": "Certified Test Log RMSE",
+            "displayFolder": "Folder 4: Model Governance",
+            "expression": "CALCULATE(MAX(fact_model_leaderboard[test_log_rmse]), dim_model[model_key] = \"tree_gbt\")",
+            "formatString": "0.0000",
+            "lineageTag": "8b4328fd-4bbe-494f-86b8-92d1ffd7b0bc"
+          },
+          {
+            "name": "Certified Test R2",
+            "displayFolder": "Folder 4: Model Governance",
+            "expression": "CALCULATE(MAX(fact_model_leaderboard[test_log_r2]), dim_model[model_key] = \"tree_gbt\")",
+            "formatString": "0.00%",
+            "lineageTag": "df0deeab-4f9c-43d9-a3e5-4bf841f1390d"
+          },
+          {
+            "name": "Certified Test Dollar MAE",
+            "displayFolder": "Folder 4: Model Governance",
+            "expression": "CALCULATE(MAX(fact_model_leaderboard[test_dollar_mae]), dim_model[model_key] = \"tree_gbt\")",
+            "formatString": "$#,##0.00",
+            "lineageTag": "5a53067c-dfef-47ca-b62c-1b041194269b"
+          },
+          {
+            "name": "Certified Test Dollar RMSE",
+            "displayFolder": "Folder 4: Model Governance",
+            "expression": "CALCULATE(MAX(fact_model_leaderboard[test_dollar_rmse]), dim_model[model_key] = \"tree_gbt\")",
+            "formatString": "$#,##0.00",
+            "lineageTag": "4ea10b23-a747-4175-9cf5-d77c6283e9e6"
+          },
+          {
+            "name": "Certified Test Dollar MAPE",
+            "displayFolder": "Folder 4: Model Governance",
+            "expression": "CALCULATE(MAX(fact_model_leaderboard[test_dollar_mape]) / 100, dim_model[model_key] = \"tree_gbt\")",
+            "formatString": "0.00%",
+            "lineageTag": "75e85213-91ef-48cd-8670-609c40641aca"
+          },
+          {
+            "name": "Certified Test Smeared Coverage %",
+            "displayFolder": "Folder 4: Model Governance",
+            "expression": "CALCULATE(MAX(fact_model_leaderboard[test_smeared_coverage_pct]) / 100, dim_model[model_key] = \"tree_gbt\")",
+            "formatString": "0.00%",
+            "lineageTag": "efb1e5be-7c8e-4e16-ab5f-2e1a9ff099c8"
+          },
+          {
+            "name": "Model Generalization Gap Log RMSE",
+            "displayFolder": "Folder 4: Model Governance",
+            "expression": "VAR ValRMSE = CALCULATE(MAX(fact_model_leaderboard[val_log_rmse]), dim_model[model_key] = \"tree_gbt\") VAR TestRMSE = [Certified Test Log RMSE] RETURN TestRMSE - ValRMSE",
+            "formatString": "+0.0000;-0.0000;0.0000",
+            "lineageTag": "339453d2-c60b-4720-b109-b5655eaaf625"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_model_leaderboard",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/fact_model_leaderboard.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"model_key\", type text}, {\"model_name\", type text}, {\"model_family\", type text}, {\"predictor_count\", Int64.Type}, {\"val_log_rmse\", type number}, {\"val_log_mae\", type number}, {\"val_log_r2\", type number}, {\"val_dollar_mae\", type number}, {\"val_dollar_rmse\", type number}, {\"val_dollar_mape\", type number}, {\"val_portfolio_coverage_pct\", type number}, {\"model_status\", type text}}),",
+                "    #\"Coerced Blanks\" = Table.TransformColumns(#\"Changed Types\",{{\"smearing_factor\", each try Number.From(_) otherwise null, type number}, {\"smeared_coverage_pct\", each try Number.From(_) otherwise null, type number}, {\"test_log_rmse\", each try Number.From(_) otherwise null, type number}, {\"test_log_mae\", each try Number.From(_) otherwise null, type number}, {\"test_log_r2\", each try Number.From(_) otherwise null, type number}, {\"test_dollar_mae\", each try Number.From(_) otherwise null, type number}, {\"test_dollar_rmse\", each try Number.From(_) otherwise null, type number}, {\"test_dollar_mape\", each try Number.From(_) otherwise null, type number}, {\"test_smeared_coverage_pct\", each try Number.From(_) otherwise null, type number}})",
+                "in",
+                "    #\"Coerced Blanks\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_feature_importance",
+        "columns": [
+          {
+            "name": "feature_name",
+            "dataType": "string",
+            "lineageTag": "d2483777-e8e0-4956-846f-068c59e06150",
+            "sourceColumn": "feature_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "importance_rank",
+            "dataType": "int64",
+            "lineageTag": "6928bc95-69a6-4f0b-a28f-6e0000552c0d",
+            "sourceColumn": "importance_rank",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "importance_weight",
+            "dataType": "double",
+            "lineageTag": "741dae7b-b292-4608-b8c0-8d61ed5ec1bd",
+            "sourceColumn": "importance_weight",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "importance_pct",
+            "dataType": "double",
+            "lineageTag": "694cdb73-d7f4-41b4-b0b0-099a1c8ea627",
+            "sourceColumn": "importance_pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "feature_category",
+            "dataType": "string",
+            "lineageTag": "baaf4e86-99ce-49ae-9749-f254f6379783",
+            "sourceColumn": "feature_category",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "85daa7c1-f5c6-45a8-8698-416d08e27f66",
+        "measures": [
+          {
+            "name": "Model Feature Importance %",
+            "displayFolder": "Folder 4: Model Governance",
+            "expression": "SUM(fact_feature_importance[importance_pct]) / 100",
+            "formatString": "0.00%",
+            "lineageTag": "1b16c761-9fc8-4710-81ef-b7172b1899e3"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_feature_importance",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:/Big Data Project/data/powerbi/fact_feature_importance.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"feature_name\", type text}, {\"importance_rank\", Int64.Type}, {\"importance_weight\", type number}, {\"importance_pct\", type number}, {\"feature_category\", type text}})",
+                "in",
+                "    #\"Changed Types\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

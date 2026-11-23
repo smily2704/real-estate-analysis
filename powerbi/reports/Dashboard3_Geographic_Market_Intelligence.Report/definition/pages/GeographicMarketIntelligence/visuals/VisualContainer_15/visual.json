@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_15",
+  "position": {
+    "x": 16,
+    "y": 676,
+    "z": 15,
+    "height": 36,
+    "width": 1248
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "GOVERNANCE & SPATIAL METHODOLOGY NOTICE: Geographic metrics reflect full cleaned population aggregates across 1,554 Texas municipalities and 254 certified counties (N = 10,088,402). Distance-to-metro measures straight-line Euclidean mileage to nearest Big-4 CBD; observed patterns reflect cross-sectional distributions rather than causal land-rent curves. County analytics reflect whole-county administrative aggregates and are decoupled from municipal city boundaries. Figures represent asking prices and spatial density only; no future property appreciation, rental yields, or investment returns are calculated or implied.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "7.5pt",
+                      "color": "#64748B"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

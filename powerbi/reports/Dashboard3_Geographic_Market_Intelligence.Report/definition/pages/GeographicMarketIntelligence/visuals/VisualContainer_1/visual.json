@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_1",
+  "position": {
+    "x": 16,
+    "y": 70,
+    "z": 1,
+    "height": 78,
+    "width": 238
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "Geo City Count"
+                }
+              },
+              "queryRef": "fact_city_summary.Geo City Count",
+              "nativeQueryRef": "Geo City Count"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

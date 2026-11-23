@@ -1,0 +1,9 @@
+{
+  "train_mean_log_price": 12.505719,
+  "train_median_log_price": 12.560244,
+  "exp_train_mean_log_price": 269876.21,
+  "exp_train_median_log_price": 284999.87,
+  "train_mean_dollar_price": 388482.29,
+  "train_median_dollar_price": 285000.0,
+  "calculation_duration_sec": 13.46
+}

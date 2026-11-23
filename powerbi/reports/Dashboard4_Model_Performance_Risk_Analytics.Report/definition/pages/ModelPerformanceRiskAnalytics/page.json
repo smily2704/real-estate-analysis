@@ -1,0 +1,23 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ModelPerformanceRiskAnalytics",
+  "displayName": "Model Performance & Risk Analytics",
+  "displayOption": "FitToPage",
+  "height": 768,
+  "width": 1024,
+  "objects": {
+    "outspacePane": [
+      {
+        "properties": {
+          "width": {
+            "expr": {
+              "Literal": {
+                "Value": "184L"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

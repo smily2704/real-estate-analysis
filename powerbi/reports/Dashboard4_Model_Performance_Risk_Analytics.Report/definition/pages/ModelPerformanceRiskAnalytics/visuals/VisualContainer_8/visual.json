@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_8",
+  "position": {
+    "x": 1016,
+    "y": 110,
+    "z": 8000,
+    "height": 72,
+    "width": 248
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_model_leaderboard"
+                    }
+                  },
+                  "Property": "Certified Test Smeared Coverage %"
+                }
+              },
+              "queryRef": "fact_model_leaderboard.Certified Test Smeared Coverage %",
+              "nativeQueryRef": "Certified Test Smeared Coverage %"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

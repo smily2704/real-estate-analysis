@@ -1,0 +1,9 @@
+property_type_key,property_type_label,property_category,sort_order
+single_family,Single-Family Home,Residential,1
+condo,Condominium,Residential,2
+townhouse,Townhouse,Residential,3
+manufactured,Manufactured / Mobile Home,Residential,4
+multi_family,Multi-Family Residential,Residential,5
+apartment,Apartment / Commercial Res,Commercial,6
+land,Vacant Land / Acreage,Land,7
+other,Other / Special Purpose,Other,8

@@ -1,0 +1,325 @@
+// ==============================================================================
+// TEXAS REAL ESTATE INTELLIGENCE: POWER BI DAX MEASURE LIBRARY
+// Project Phase: Phase 5C.2 (Version 2.0 - Final Reconciled)
+// Target Model: 15-Table Conformed Constellation Star Schema
+// Certified Holdout Test Population: 1,008,066 records
+// Full Cleaned Population: 10,088,402 records
+// Curated Exploratory Sample: 100,000 records
+// ==============================================================================
+
+// ==============================================================================
+// FOLDER 1: [Measures - Macro Executive]
+// Dashboard Assignment: Dashboard 1: Executive Overview
+// Population Source: Full Cleaned Statewide Population (10,088,402 properties)
+// ==============================================================================
+
+Macro Total Listed Portfolio Value = 
+SUM(fact_property_type_summary[total_portfolio_usd])
+
+Macro Total Properties = 
+SUM(fact_property_type_summary[listing_count])
+
+Macro Average Listing Price = 
+DIVIDE(
+    [Macro Total Listed Portfolio Value],
+    [Macro Total Properties],
+    0
+)
+
+Macro Median Listing Price = 
+IF(
+    HASONEVALUE(dim_property_type[property_type_key]),
+    SELECTEDVALUE(fact_property_type_summary[median_listing_price]),
+    IF(
+        HASONEVALUE(dim_geography[city_name]),
+        SELECTEDVALUE(fact_city_summary[median_listing_price]),
+        280000.00
+    )
+)
+
+Macro Model-Estimated Portfolio Value = 
+SUM(fact_property_type_summary[naive_portfolio_usd])
+
+Macro Smearing-Adjusted Portfolio Estimate = 
+SUM(fact_property_type_summary[smeared_portfolio_usd])
+
+Macro Portfolio Coverage % = 
+DIVIDE(
+    [Macro Smearing-Adjusted Portfolio Estimate],
+    [Macro Total Listed Portfolio Value],
+    0
+)
+
+Macro Property Type Market Share % = 
+DIVIDE(
+    SUM(fact_property_type_summary[listing_count]),
+    CALCULATE(
+        SUM(fact_property_type_summary[listing_count]),
+        ALL(dim_property_type)
+    ),
+    0
+)
+
+Macro Price Band Distribution % = 
+DIVIDE(
+    SUM(fact_price_band_summary[listing_count]),
+    CALCULATE(
+        SUM(fact_price_band_summary[listing_count]),
+        ALL(dim_price_band)
+    ),
+    0
+)
+
+Macro City Listing Count = 
+SUM(fact_city_summary[listing_count])
+
+
+// ==============================================================================
+// FOLDER 2: [Measures - Property Valuation]
+// Dashboard Assignment: Dashboard 2: Property Valuation Intelligence (incl. Screening)
+// Population Source: Curated 100,000-Property Exploratory Sample
+// ==============================================================================
+
+Sample Property Count = 
+COUNTROWS(fact_property_valuation_sample)
+
+Sample Average Actual Listing Price = 
+AVERAGE(fact_property_valuation_sample[actual_price])
+
+Sample Average Model-Estimated Property Value = 
+AVERAGE(fact_property_valuation_sample[predicted_price_naive])
+
+Sample Average Smearing-Adjusted Model Estimate = 
+AVERAGE(fact_property_valuation_sample[predicted_price_smeared])
+
+Sample Average Valuation Difference = 
+AVERAGE(fact_property_valuation_sample[price_difference])
+
+Sample Average Valuation Deviation % = 
+AVERAGE(fact_property_valuation_sample[valuation_deviation_pct]) / 100
+
+Sample Undervalued Property Count = 
+CALCULATE(
+    COUNTROWS(fact_property_valuation_sample),
+    fact_property_valuation_sample[valuation_status_key] IN { "undervalued_sig", "undervalued_mod" }
+)
+
+Sample High Opportunity Count (Sig Undervalued) = 
+CALCULATE(
+    COUNTROWS(fact_property_valuation_sample),
+    fact_property_valuation_sample[valuation_status_key] = "undervalued_sig"
+)
+
+Sample Overvalued Property Count = 
+CALCULATE(
+    COUNTROWS(fact_property_valuation_sample),
+    fact_property_valuation_sample[valuation_status_key] IN { "overvalued_sig", "overvalued_mod" }
+)
+
+Sample Fairly Valued Property Count = 
+CALCULATE(
+    COUNTROWS(fact_property_valuation_sample),
+    fact_property_valuation_sample[valuation_status_key] = "fair_value"
+)
+
+Sample Valuation Status Share % = 
+DIVIDE(
+    [Sample Property Count],
+    CALCULATE([Sample Property Count], ALL(dim_valuation_status)),
+    0
+)
+
+Sample Age Group Filtered Count = 
+VAR MinAge = MIN(dim_age_group[min_age])
+VAR MaxAge = MAX(dim_age_group[max_age])
+RETURN
+    CALCULATE(
+        COUNTROWS(fact_property_valuation_sample),
+        FILTER(
+            fact_property_valuation_sample,
+            fact_property_valuation_sample[property_age] >= MinAge &&
+            fact_property_valuation_sample[property_age] <= MaxAge
+        )
+    )
+
+Sample Price Band Filtered Count = 
+VAR MinP = MIN(dim_price_band[min_price])
+VAR MaxP = MAX(dim_price_band[max_price])
+RETURN
+    CALCULATE(
+        COUNTROWS(fact_property_valuation_sample),
+        FILTER(
+            fact_property_valuation_sample,
+            fact_property_valuation_sample[actual_price] >= MinP &&
+            fact_property_valuation_sample[actual_price] < MaxP
+        )
+    )
+
+
+// ==============================================================================
+// FOLDER 3: [Measures - Geographic Intel.]
+// Dashboard Assignment: Dashboard 3: Geographic Market Intelligence
+// Population Source: Full Cleaned Statewide Dataset across 1,554 Cities & 365 Counties
+// ==============================================================================
+
+Geo City Listing Count = 
+SUM(fact_city_summary[listing_count])
+
+Geo City Portfolio Value = 
+SUM(fact_city_summary[total_portfolio_usd])
+
+Geo City Average Listing Price = 
+DIVIDE(
+    [Geo City Portfolio Value],
+    [Geo City Listing Count],
+    0
+)
+
+Geo County Portfolio Value (TREATAS) = 
+CALCULATE(
+    SUM(fact_county_summary[total_portfolio_usd]),
+    TREATAS(VALUES(dim_geography[county_fips]), fact_county_summary[county_fips])
+)
+
+Geo County Listing Count (TREATAS) = 
+CALCULATE(
+    SUM(fact_county_summary[listing_count]),
+    TREATAS(VALUES(dim_geography[county_fips]), fact_county_summary[county_fips])
+)
+
+Geo County Average Listing Price (TREATAS) = 
+VAR CountyVal = [Geo County Portfolio Value (TREATAS)]
+VAR CountyCount = [Geo County Listing Count (TREATAS)]
+RETURN
+    DIVIDE(CountyVal, CountyCount, 0)
+
+Geo Distance Band Avg Listing Price = 
+SELECTEDVALUE(fact_metro_distance_gradient[avg_listing_price])
+
+Geo Distance Band Portfolio Value = 
+SUM(fact_metro_distance_gradient[total_portfolio_usd])
+
+Geo City Rank by Portfolio Value = 
+IF(
+    ISINSCOPE(dim_geography[city_name]),
+    RANKX(
+        ALL(dim_geography[city_name]),
+        [Geo City Portfolio Value],
+        ,
+        DESC,
+        Dense
+    )
+)
+
+Geo City Portfolio Share % = 
+DIVIDE(
+    [Geo City Portfolio Value],
+    CALCULATE([Geo City Portfolio Value], ALL(dim_geography)),
+    0
+)
+
+
+// ==============================================================================
+// FOLDER 4: [Measures - Model Governance]
+// Dashboard Assignment: Dashboard 4: Model Performance & Governance
+// Population Source: Certified Phase 4C Step 2 Holdout Evaluation (1,008,066 records)
+// ==============================================================================
+
+Certified Test Log MAE = 
+CALCULATE(
+    MAX(fact_model_leaderboard[test_log_mae]),
+    dim_model[model_key] = "tree_gbt"
+)
+
+Certified Test Log RMSE = 
+CALCULATE(
+    MAX(fact_model_leaderboard[test_log_rmse]),
+    dim_model[model_key] = "tree_gbt"
+)
+
+Certified Test R2 = 
+CALCULATE(
+    MAX(fact_model_leaderboard[test_log_r2]),
+    dim_model[model_key] = "tree_gbt"
+)
+
+Certified Test Dollar MAE = 
+CALCULATE(
+    MAX(fact_model_leaderboard[test_dollar_mae]),
+    dim_model[model_key] = "tree_gbt"
+)
+
+Certified Test Dollar RMSE = 
+CALCULATE(
+    MAX(fact_model_leaderboard[test_dollar_rmse]),
+    dim_model[model_key] = "tree_gbt"
+)
+
+Certified Test Dollar MAPE = 
+CALCULATE(
+    MAX(fact_model_leaderboard[test_dollar_mape]) / 100,
+    dim_model[model_key] = "tree_gbt"
+)
+
+Certified Test Smeared Coverage % = 
+CALCULATE(
+    MAX(fact_model_leaderboard[test_smeared_coverage_pct]) / 100,
+    dim_model[model_key] = "tree_gbt"
+)
+
+Model Feature Importance % = 
+SUM(fact_feature_importance[importance_pct]) / 100
+
+// Subgroup Diagnostics: Direct, robust measures binding to fact_subgroup_diagnostics
+Subgroup Dollar MAPE = 
+IF(
+    HASONEVALUE(fact_subgroup_diagnostics[subgroup_label]),
+    SELECTEDVALUE(fact_subgroup_diagnostics[naive_dollar_mape]) / 100,
+    DIVIDE(
+        SUMX(
+            fact_subgroup_diagnostics, 
+            fact_subgroup_diagnostics[naive_dollar_mape] * fact_subgroup_diagnostics[record_count]
+        ),
+        SUM(fact_subgroup_diagnostics[record_count]) * 100,
+        BLANK()
+    )
+)
+
+Subgroup Log RMSE = 
+IF(
+    HASONEVALUE(fact_subgroup_diagnostics[subgroup_label]),
+    SELECTEDVALUE(fact_subgroup_diagnostics[log_rmse]),
+    SQRT(
+        DIVIDE(
+            SUMX(
+                fact_subgroup_diagnostics, 
+                (fact_subgroup_diagnostics[log_rmse] ^ 2) * fact_subgroup_diagnostics[record_count]
+            ),
+            SUM(fact_subgroup_diagnostics[record_count]),
+            BLANK()
+        )
+    )
+)
+
+Subgroup Smeared Coverage % = 
+IF(
+    HASONEVALUE(fact_subgroup_diagnostics[subgroup_label]),
+    -- Direct row-level evaluation for individual subgroup
+    SELECTEDVALUE(fact_subgroup_diagnostics[smeared_coverage_pct]) / 100,
+    -- Subtotal: Returns BLANK() because a separate smeared_predicted_usd column 
+    -- is unavailable in fact_subgroup_diagnostics.csv. Prevents invalid record-count weighting.
+    BLANK()
+)
+
+Subgroup Record Count = 
+SUM(fact_subgroup_diagnostics[record_count])
+
+Model Generalization Gap Log RMSE = 
+VAR ValRMSE = 
+    CALCULATE(
+        MAX(fact_model_leaderboard[val_log_rmse]),
+        dim_model[model_key] = "tree_gbt"
+    )
+VAR TestRMSE = [Certified Test Log RMSE]
+RETURN
+    TestRMSE - ValRMSE

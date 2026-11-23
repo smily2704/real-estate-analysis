@@ -1,0 +1,75 @@
+{
+  "evaluation_timestamp": "2026-11-11T00:38:43+0530",
+  "model_name": "tree_gbt",
+  "model_title": "Gradient-Boosted Trees Regressor (GBT)",
+  "validation_records": 1007338,
+  "test_records": 1008066,
+  "smearing_factor": 1.097178,
+  "metrics_comparison": {
+    "log_rmse": {
+      "validation": 0.4226,
+      "test": 0.4215,
+      "absolute_gap": -0.0011,
+      "relative_gap_pct": -0.27
+    },
+    "log_mae": {
+      "validation": 0.2552,
+      "test": 0.2549,
+      "absolute_gap": -0.0003,
+      "relative_gap_pct": -0.12
+    },
+    "log_r2": {
+      "validation": 0.7555,
+      "test": 0.7569,
+      "absolute_gap": 0.0014,
+      "relative_gap_pct": 0.19
+    },
+    "naive_dollar_mae": {
+      "validation": 97136.59,
+      "test": 97208.26,
+      "absolute_gap": 71.67,
+      "relative_gap_pct": 0.07
+    },
+    "naive_dollar_rmse": {
+      "validation": 786471.85,
+      "test": 635425.68,
+      "absolute_gap": -151046.17,
+      "relative_gap_pct": -19.21
+    },
+    "naive_dollar_mape": {
+      "validation": 32.7,
+      "test": 32.58,
+      "absolute_gap": -0.12,
+      "relative_gap_pct": -0.36
+    },
+    "naive_portfolio_coverage_pct": {
+      "validation": 91.43,
+      "test": 91.41,
+      "absolute_gap": -0.02
+    },
+    "smeared_dollar_mae": {
+      "validation": 103112.2,
+      "test": 103264.33,
+      "absolute_gap": 152.13,
+      "relative_gap_pct": 0.15
+    },
+    "smeared_dollar_rmse": {
+      "validation": 785107.08,
+      "test": 631022.43,
+      "absolute_gap": -154084.65,
+      "relative_gap_pct": -19.63
+    },
+    "smeared_dollar_mape": {
+      "validation": 37.17,
+      "test": 37.04,
+      "absolute_gap": -0.13,
+      "relative_gap_pct": -0.36
+    },
+    "smeared_portfolio_coverage_pct": {
+      "validation": 100.31,
+      "test": 100.29,
+      "absolute_gap": -0.02
+    }
+  },
+  "generalization_conclusion": "EXCELLENT_GENERALIZATION: Test Log RMSE is within 0.5% of validation Log RMSE with virtually identical explanatory power (R\u00b2 = 0.75+), indicating robust real-world generalization without data snooping or overfitting."
+}

@@ -1,0 +1,48 @@
+feature_name,importance_rank,importance_weight,importance_pct,feature_category
+sqft,1,0.241064,24.1064,Physical Dimension
+lot_sqft,2,0.093605,9.3605,Physical Dimension
+property_type_idx,3,0.087075,8.7075,Property Structural Type
+top_city_idx,4,0.081399,8.1399,Geographic & Location
+dist_to_nearest_metro,5,0.063897,6.3897,Geographic & Location
+property_age,6,0.035397,3.5397,Age & Temporal
+amenity_score,7,0.034594,3.4594,Amenity Feature
+year_built,8,0.034107,3.4107,Age & Temporal
+county_listing_density,9,0.028968,2.8968,Market Density & Activity
+lot_sqft_is_missing,10,0.028266,2.8266,Data Quality Indicator
+lot_to_living_ratio,11,0.024083,2.4083,Physical Dimension
+hoa_fee,12,0.022363,2.2363,Financial & Transaction Flag
+dist_to_austin,13,0.02167,2.167,Geographic & Location
+lng,14,0.021251,2.1251,Geographic & Location
+dist_to_houston,15,0.019311,1.9311,Geographic & Location
+dist_to_dallas,16,0.016769,1.6769,Geographic & Location
+sqft_is_missing,17,0.016445,1.6445,Data Quality Indicator
+lat,18,0.015828,1.5828,Geographic & Location
+baths,19,0.015758,1.5758,Physical Dimension
+year_built_is_missing,20,0.014586,1.4586,Data Quality Indicator
+beds_is_missing,21,0.01349,1.349,Data Quality Indicator
+status_idx,22,0.012758,1.2758,Property Structural Type
+baths_is_missing,23,0.010486,1.0486,Data Quality Indicator
+sqft_per_room,24,0.007858,0.7858,Physical Dimension
+zip_listing_density,25,0.007758,0.7758,Market Density & Activity
+bed_bath_ratio,26,0.006035,0.6035,Physical Dimension
+dist_to_san_antonio,27,0.005587,0.5587,Geographic & Location
+heating_type_idx,28,0.004207,0.4207,Property Structural Type
+city_listing_density,29,0.00402,0.402,Market Density & Activity
+waterfront,30,0.002624,0.2624,Amenity Feature
+garage_is_missing,31,0.001855,0.1855,Data Quality Indicator
+hoa_fee_is_missing,32,0.001521,0.1521,Data Quality Indicator
+total_rooms,33,0.001001,0.1001,Physical Dimension
+has_previous_sale,34,0.00083,0.083,Financial & Transaction Flag
+central_air_is_missing,35,0.000815,0.0815,Data Quality Indicator
+central_air,36,0.000756,0.0756,Amenity Feature
+source_count,37,0.000696,0.0696,Market Density & Activity
+beds,38,0.000621,0.0621,Physical Dimension
+fireplace,39,0.000257,0.0257,Amenity Feature
+garage,40,0.000234,0.0234,Amenity Feature
+is_rural,41,0.000113,0.0113,Geographic & Location
+is_distressed_listing,42,4.4e-05,0.0044,Financial & Transaction Flag
+pool,43,1e-06,0.0001,Amenity Feature
+is_new_construction,44,0.0,0.0,Age & Temporal
+basement,45,0.0,0.0,Amenity Feature
+is_metro_area,46,0.0,0.0,Geographic & Location
+is_special_listing,47,0.0,0.0,Financial & Transaction Flag

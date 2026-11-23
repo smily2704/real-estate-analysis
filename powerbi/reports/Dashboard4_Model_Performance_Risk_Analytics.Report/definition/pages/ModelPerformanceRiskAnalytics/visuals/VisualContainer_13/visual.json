@@ -1,0 +1,76 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_13",
+  "position": {
+    "x": 736,
+    "y": 446,
+    "z": 13000,
+    "height": 230,
+    "width": 528
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "MODEL RISK, OPERATIONAL GOVERNANCE & PROJECT DISCLOSURE\n",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Bold",
+                      "fontSize": "9pt",
+                      "color": "#FFD166"
+                    }
+                  },
+                  {
+                    "value": "1. Sub-$150k Weakness: Dollar MAPE reaches 98.7% and Log RMSE rises to 0.7387 due to small denominators and unobserved property distress. Automated valuation without physical inspection is prohibited in this tier.\n",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "7.5pt",
+                      "color": "#CBD5E1"
+                    }
+                  },
+                  {
+                    "value": "2. Manufactured & Land Limitations: High error rates (72–75% MAPE) stem from chattel depreciation, unrecorded land leases, and absence of structural metrics (beds/baths/sqft).\n",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "7.5pt",
+                      "color": "#CBD5E1"
+                    }
+                  },
+                  {
+                    "value": "3. Luxury Tail Compression: In the Over $1M band, smeared coverage drops to 71.89% ($875.6k MAE) because tree leaf-node averaging caps predictions below extreme bespoke architectural outliers.\n",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "7.5pt",
+                      "color": "#CBD5E1"
+                    }
+                  },
+                  {
+                    "value": "4. Smearing Factor Limits: While S = 1.097178 achieves statewide portfolio value coverage (100.29%), residual variance is heteroscedastic across price tiers, causing low-tier over-correction and high-tier under-correction.\n",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "7.5pt",
+                      "color": "#CBD5E1"
+                    }
+                  },
+                  {
+                    "value": "5. Project-Scope Notice: Estimates do not constitute certified real estate appraisals under TREC, USPAP, or FIRREA regulations. No formal regulatory endorsement is claimed. Licensed appraisal required.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Italic",
+                      "fontSize": "7.5pt",
+                      "color": "#EF476F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

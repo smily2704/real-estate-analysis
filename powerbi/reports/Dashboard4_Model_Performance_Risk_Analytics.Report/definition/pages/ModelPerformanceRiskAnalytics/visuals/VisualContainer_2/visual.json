@@ -1,0 +1,44 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_2",
+  "position": {
+    "x": 266,
+    "y": 62,
+    "z": 2000,
+    "height": 42,
+    "width": 420
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_subgroup_diagnostics"
+                    }
+                  },
+                  "Property": "dimension_type"
+                }
+              },
+              "queryRef": "fact_subgroup_diagnostics.dimension_type",
+              "nativeQueryRef": "dimension_type",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

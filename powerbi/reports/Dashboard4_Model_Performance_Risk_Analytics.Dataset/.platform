@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Dashboard4_Model_Performance_Risk_Analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7d4032f5-e7c6-41f5-b89c-fd15c75d5179"
+  }
+}

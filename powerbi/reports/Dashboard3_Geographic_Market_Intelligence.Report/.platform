@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Dashboard3_Geographic_Market_Intelligence"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "60dfa94c-7474-49ec-b71f-1b89f553d685"
+  }
+}

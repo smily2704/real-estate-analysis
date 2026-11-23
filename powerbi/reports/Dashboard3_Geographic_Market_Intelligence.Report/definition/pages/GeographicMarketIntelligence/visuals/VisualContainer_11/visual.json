@@ -1,0 +1,122 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_11",
+  "position": {
+    "x": 566,
+    "y": 204,
+    "z": 11,
+    "height": 240,
+    "width": 698
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "city_name"
+                }
+              },
+              "queryRef": "fact_city_summary.city_name",
+              "nativeQueryRef": "city_name",
+              "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "avg_listing_price"
+                }
+              },
+              "queryRef": "fact_city_summary.avg_listing_price",
+              "nativeQueryRef": "avg_listing_price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "median_listing_price"
+                }
+              },
+              "queryRef": "fact_city_summary.median_listing_price",
+              "nativeQueryRef": "median_listing_price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "avg_price_per_sqft"
+                }
+              },
+              "queryRef": "fact_city_summary.avg_price_per_sqft",
+              "nativeQueryRef": "avg_price_per_sqft"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "dist_to_nearest_metro"
+                }
+              },
+              "queryRef": "fact_city_summary.dist_to_nearest_metro",
+              "nativeQueryRef": "dist_to_nearest_metro"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_city_summary"
+                    }
+                  },
+                  "Property": "listing_count"
+                }
+              },
+              "queryRef": "fact_city_summary.listing_count",
+              "nativeQueryRef": "listing_count"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

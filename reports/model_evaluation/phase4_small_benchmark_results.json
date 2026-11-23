@@ -1,0 +1,57 @@
+{
+  "status": "SUCCESS",
+  "benchmark_sample_train_count": 16349,
+  "benchmark_sample_val_count": 4064,
+  "linear_regression_time_sec": 9.71,
+  "linear_regression_metrics": {
+    "split": "val_sample",
+    "sample_count": 4064,
+    "log_metrics": {
+      "mae": 0.3822,
+      "rmse": 0.6019,
+      "r2": 0.4842
+    },
+    "dollar_metrics_naive": {
+      "mae": 152924.07,
+      "rmse": 984998.13,
+      "mape_pct": 59.62,
+      "actual_total_usd": 1514623453.0,
+      "predicted_total_usd": 1380363707.18,
+      "portfolio_coverage_pct": 91.14
+    },
+    "dollar_metrics_smeared": {
+      "smearing_factor": 1.213848,
+      "mae": 175858.08,
+      "rmse": 1136215.05,
+      "predicted_total_usd": 1675551364.85,
+      "portfolio_coverage_pct": 110.62
+    }
+  },
+  "decision_tree_time_sec": 7.23,
+  "decision_tree_metrics": {
+    "split": "val_sample",
+    "sample_count": 4064,
+    "log_metrics": {
+      "mae": 0.3571,
+      "rmse": 0.5696,
+      "r2": 0.5381
+    },
+    "dollar_metrics_naive": {
+      "mae": 138922.97,
+      "rmse": 737130.45,
+      "mape_pct": 50.1,
+      "actual_total_usd": 1514623453.0,
+      "predicted_total_usd": 1398220014.21,
+      "portfolio_coverage_pct": 92.31
+    },
+    "dollar_metrics_smeared": {
+      "smearing_factor": 1.116998,
+      "mae": 147375.24,
+      "rmse": 777569.61,
+      "predicted_total_usd": 1561808565.23,
+      "portfolio_coverage_pct": 103.12
+    }
+  },
+  "total_benchmark_time_sec": 43.47,
+  "peak_memory_used_gb": 6.16
+}

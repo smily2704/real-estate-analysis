@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Dashboard1_Executive_Overview"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "53eae73e-e450-4ad1-859e-985833608f4d"
+  }
+}

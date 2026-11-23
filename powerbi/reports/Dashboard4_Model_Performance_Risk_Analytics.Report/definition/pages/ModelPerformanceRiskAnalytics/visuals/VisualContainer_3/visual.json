@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_3",
+  "position": {
+    "x": 696,
+    "y": 62,
+    "z": 3000,
+    "height": 42,
+    "width": 568
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "CHAMPION STATUS: CERTIFIED GBT REGRESSOR  |  HOLDOUT TEST SET: 1,008,066 UNSEEN RECORDS  |  47 PREDICTORS",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Bold",
+                      "fontSize": "9pt",
+                      "color": "#06D6A0"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

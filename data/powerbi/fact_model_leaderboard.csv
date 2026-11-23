@@ -1,0 +1,8 @@
+model_key,model_name,model_family,predictor_count,val_log_rmse,val_log_mae,val_log_r2,val_dollar_mae,val_dollar_rmse,val_dollar_mape,val_portfolio_coverage_pct,smearing_factor,smeared_coverage_pct,test_log_rmse,test_log_mae,test_log_r2,test_dollar_mae,test_dollar_rmse,test_dollar_mape,test_smeared_coverage_pct,model_status
+tree_gbt,Gradient-Boosted Trees Regressor (GBT),tree,47,0.4226,0.2552,0.7555,97136.59,786471.85,32.7,91.43,1.097178,100.31,0.4215,0.2549,0.7569,97208.26,635425.68,32.58,100.29,CHAMPION_CERTIFIED
+tree_decision_tree,Decision Tree Regressor,tree,47,0.48,0.3055,0.6846,115943.42,795670.42,39.38,89.09,1.135003,101.12,,,,,,,,COMPLETED
+linear_regression_ols,Ordinary Least Squares (Linear Regression),linear,57,0.5772,0.3729,0.5439,176876.04,3068834.68,58.15,94.62,12047.700557,1139925.05,,,,,,,,COMPLETED
+linear_regression_ridge,Ridge Regression (L2 Regularized),linear,57,0.5885,0.384,0.526,165445.06,1850108.19,57.4,87.89,1.214886,106.78,,,,,,,,COMPLETED
+linear_regression_lasso,Lasso Regression (L1 Regularized),linear,57,0.5908,0.3834,0.5222,175702.43,2116751.78,61.17,90.9,1.216339,110.57,,,,,,,,COMPLETED
+baseline_mean,Baseline: Constant Mean Predictor,baseline,0,0.8547,0.6088,-0.0,216361.38,930760.66,100.95,69.41,1.439483,99.92,,,,,,,,COMPLETED
+baseline_median,Baseline: Constant Median Predictor,baseline,0,0.8565,0.6069,-0.0042,215837.47,928949.61,106.41,73.3,,,,,,,,,,COMPLETED

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "VisualContainer_0",
+  "position": {
+    "x": 16,
+    "y": 12,
+    "z": 0,
+    "height": 46,
+    "width": 1248
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "TEXAS REAL ESTATE — MODEL PERFORMANCE & RISK ANALYTICS",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "15pt",
+                      "color": "#00B4D8"
+                    }
+                  },
+                  {
+                    "value": "   |   Champion GBT Model Evaluation (1,008,066 Holdout Records)   |   Candidate Leaderboard   |   Subgroup Diagnostics",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "9.5pt",
+                      "color": "#94A3B8"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

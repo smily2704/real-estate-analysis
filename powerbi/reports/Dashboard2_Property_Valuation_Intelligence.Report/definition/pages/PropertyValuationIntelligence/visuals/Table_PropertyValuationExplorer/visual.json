@@ -1,0 +1,229 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "Table_PropertyValuationExplorer",
+  "position": {
+    "x": 16,
+    "y": 442,
+    "z": 13,
+    "height": 232,
+    "width": 1248
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "property_id"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.property_id",
+              "nativeQueryRef": "property_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "street_address"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.street_address",
+              "nativeQueryRef": "street_address"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "city_name"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.city_name",
+              "nativeQueryRef": "city_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_property_type"
+                    }
+                  },
+                  "Property": "property_type_label"
+                }
+              },
+              "queryRef": "dim_property_type.property_type_label",
+              "nativeQueryRef": "property_type_label"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "beds"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.beds",
+              "nativeQueryRef": "beds"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "baths"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.baths",
+              "nativeQueryRef": "baths"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "sqft"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.sqft",
+              "nativeQueryRef": "sqft"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "actual_price"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.actual_price",
+              "nativeQueryRef": "actual_price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "predicted_price_naive"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.predicted_price_naive",
+              "nativeQueryRef": "predicted_price_naive"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "predicted_price_smeared"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.predicted_price_smeared",
+              "nativeQueryRef": "predicted_price_smeared"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "price_difference"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.price_difference",
+              "nativeQueryRef": "price_difference"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "valuation_deviation_pct"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.valuation_deviation_pct",
+              "nativeQueryRef": "valuation_deviation_pct"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_valuation_status"
+                    }
+                  },
+                  "Property": "valuation_status_label"
+                }
+              },
+              "queryRef": "dim_valuation_status.valuation_status_label",
+              "nativeQueryRef": "valuation_status_label"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Property Valuation & Opportunity Screening Explorer (Exploratory Sample N = 100,000)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

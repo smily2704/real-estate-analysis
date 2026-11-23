@@ -1,0 +1,9 @@
+model_key,model_display_name,model_family,model_rank,is_champion
+tree_gbt,Gradient-Boosted Trees (GBT),Gradient Boosted Trees,1,1
+tree_decision_tree,Decision Tree Regressor,Decision Trees,2,0
+linear_regression_ols,Ordinary Least Squares (OLS),Linear Regression,3,0
+linear_regression_ridge,Ridge Regression (L2),Regularized Linear,4,0
+linear_regression_lasso,Lasso Regression (L1),Regularized Linear,5,0
+baseline_mean,Mean Baseline Predictor,Baseline,6,0
+baseline_median,Median Baseline Predictor,Baseline,7,0
+tree_random_forest,Random Forest Regressor (OOM),Random Forest,8,0

@@ -1,0 +1,123 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "Column_PriceDistribution",
+  "position": {
+    "x": 424,
+    "y": 210,
+    "z": 9000,
+    "height": 224,
+    "width": 420
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_price_band"
+                    }
+                  },
+                  "Property": "price_band_label"
+                }
+              },
+              "queryRef": "dim_price_band.price_band_label",
+              "nativeQueryRef": "price_band_label",
+              "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_price_band_summary"
+                    }
+                  },
+                  "Property": "listing_count"
+                }
+              },
+              "queryRef": "fact_price_band_summary.listing_count",
+              "nativeQueryRef": "listing_count"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_price_band_summary"
+                    }
+                  },
+                  "Property": "total_portfolio_usd"
+                }
+              },
+              "queryRef": "fact_price_band_summary.total_portfolio_usd",
+              "nativeQueryRef": "total_portfolio_usd"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_price_band_summary"
+                    }
+                  },
+                  "Property": "Price Band Listing Share %"
+                }
+              },
+              "queryRef": "fact_price_band_summary.Price Band Listing Share %",
+              "nativeQueryRef": "Price Band Listing Share %"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {}
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Listing Count & Portfolio Share by Price Band'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

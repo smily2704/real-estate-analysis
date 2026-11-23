@@ -1,0 +1,149 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "Column_ValuationDeviationHistogram",
+  "position": {
+    "x": 422,
+    "y": 210,
+    "z": 11,
+    "height": 224,
+    "width": 420
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "deviation_bin_label"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.deviation_bin_label",
+              "nativeQueryRef": "deviation_bin_label",
+              "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "Sample Valuation Status Share %"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.Sample Valuation Status Share %",
+              "nativeQueryRef": "Sample Valuation Status Share %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "Sample Average Valuation Deviation %"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.Sample Average Valuation Deviation %",
+              "nativeQueryRef": "Sample Average Valuation Deviation %"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_property_valuation_sample"
+                    }
+                  },
+                  "Property": "Sample Property Count"
+                }
+              },
+              "queryRef": "fact_property_valuation_sample.Sample Property Count",
+              "nativeQueryRef": "Sample Property Count"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {}
+            }
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Valuation Deviation % Histogram (Naive Basis)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {}
+            }
+          }
+        }
+      ]
+    }
+  }
+}
