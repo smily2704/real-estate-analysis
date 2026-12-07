@@ -22,7 +22,7 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI Bold",
                       "fontSize": "9pt",
-                      "color": "#FFD166"
+                      "color": "#B45309"
                     }
                   },
                   {
@@ -30,7 +30,7 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "7.5pt",
-                      "color": "#CBD5E1"
+                      "color": "#475569"
                     }
                   },
                   {
@@ -38,7 +38,7 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "7.5pt",
-                      "color": "#CBD5E1"
+                      "color": "#475569"
                     }
                   },
                   {
@@ -46,7 +46,7 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "7.5pt",
-                      "color": "#CBD5E1"
+                      "color": "#475569"
                     }
                   },
                   {
@@ -54,7 +54,7 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "7.5pt",
-                      "color": "#CBD5E1"
+                      "color": "#475569"
                     }
                   },
                   {
@@ -62,7 +62,7 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI Italic",
                       "fontSize": "7.5pt",
-                      "color": "#EF476F"
+                      "color": "#BE123C"
                     }
                   }
                 ]

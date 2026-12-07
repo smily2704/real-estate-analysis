@@ -3,9 +3,9 @@
   "name": "VisualContainer_11",
   "position": {
     "x": 916,
-    "y": 188,
+    "y": 182,
     "z": 11000,
-    "height": 252,
+    "height": 264,
     "width": 348
   },
   "visual": {
@@ -22,31 +22,31 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI Bold",
                       "fontSize": "9.5pt",
-                      "color": "#48CAE4"
+                      "color": "#0369A1"
                     }
                   },
                   {
                     "value": "Comparison of Validation (N=1,007,338) vs Holdout Test (N=1,008,066):\n\n",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "8pt",
-                      "color": "#CBD5E1"
+                      "fontSize": "7.5pt",
+                      "color": "#475569"
                     }
                   },
                   {
                     "value": "• Log RMSE: Val 0.4226  →  Test 0.4215 (Gap: -0.27%)\n• Log MAE: Val 0.2552  →  Test 0.2549 (Gap: -0.12%)\n• Log R²: Val 75.55%  →  Test 75.69% (Gap: +0.19%)\n• Dollar MAE: Val $97,137  →  Test $97,208 (+0.07%)\n• Dollar MAPE: Val 32.70%  →  Test 32.58% (-0.36%)\n• Smeared Cov: Val 100.31%  →  Test 100.29% (Portfolio Value Coverage)\n\n",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "8pt",
-                      "color": "#F8FAFC"
+                      "fontSize": "7.5pt",
+                      "color": "#475569"
                     }
                   },
                   {
                     "value": "Finding: Core metric differences are < 0.3%, indicating strong observed generalization across splits without claiming proof of zero data leakage.",
                     "textStyle": {
                       "fontFamily": "Segoe UI Italic",
-                      "fontSize": "7.5pt",
-                      "color": "#06D6A0"
+                      "fontSize": "7pt",
+                      "color": "#047857"
                     }
                   }
                 ]

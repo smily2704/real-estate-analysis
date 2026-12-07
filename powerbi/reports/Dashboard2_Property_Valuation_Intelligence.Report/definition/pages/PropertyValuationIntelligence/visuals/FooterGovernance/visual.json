@@ -3,9 +3,9 @@
   "name": "FooterGovernance",
   "position": {
     "x": 16,
-    "y": 680,
+    "y": 674,
     "z": 14,
-    "height": 32,
+    "height": 46,
     "width": 1248
   },
   "visual": {
@@ -21,16 +21,16 @@
                     "value": "GOVERNANCE & NON-APPRAISAL NOTICE: ",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "8.5pt",
-                      "color": "#475569"
+                      "fontSize": "7pt",
+                      "color": "#334155"
                     }
                   },
                   {
                     "value": "Curated exploratory sample (N = 100,000; 80k random market + 20k tail-enriched). Sample averages reflect extreme right-tail commercial developments and must NOT be cited as statewide averages (Statewide Population Average: $388,566 on Dashboard 1). Unadjusted estimates are naive GBT predictions; smearing-adjusted estimates apply fixed factor S = 1.0972. Estimates are statistical projections and do not constitute certified real estate appraisals. No rental yields, capitalization rates, cash flows, or appreciation projections are calculated or implied.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "8pt",
-                      "color": "#64748B"
+                      "fontSize": "7pt",
+                      "color": "#475569"
                     }
                   }
                 ]

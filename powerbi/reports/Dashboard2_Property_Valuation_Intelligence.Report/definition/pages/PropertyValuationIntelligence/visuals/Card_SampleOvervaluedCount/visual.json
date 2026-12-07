@@ -44,7 +44,15 @@
               }
             },
             "color": {
-              "solid": {}
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E11D48'"
+                    }
+                  }
+                }
+              }
             },
             "fontSize": {
               "expr": {
@@ -67,7 +75,15 @@
               }
             },
             "color": {
-              "solid": {}
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#475569'"
+                    }
+                  }
+                }
+              }
             }
           }
         }
@@ -99,7 +115,15 @@
               }
             },
             "fontColor": {
-              "solid": {}
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E11D48'"
+                    }
+                  }
+                }
+              }
             }
           }
         }

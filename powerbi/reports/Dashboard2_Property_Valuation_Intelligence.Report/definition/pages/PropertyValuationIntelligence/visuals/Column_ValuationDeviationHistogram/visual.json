@@ -88,7 +88,15 @@
         {
           "properties": {
             "fill": {
-              "solid": {}
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1E3A8A'"
+                    }
+                  }
+                }
+              }
             }
           }
         }
@@ -139,7 +147,22 @@
               }
             },
             "fontColor": {
-              "solid": {}
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
             }
           }
         }

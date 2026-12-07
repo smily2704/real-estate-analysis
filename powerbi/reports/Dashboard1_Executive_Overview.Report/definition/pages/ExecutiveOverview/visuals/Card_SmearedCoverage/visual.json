@@ -37,7 +37,15 @@
         {
           "properties": {
             "color": {
-              "solid": {}
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F766E'"
+                    }
+                  }
+                }
+              }
             },
             "fontSize": {
               "expr": {
@@ -60,7 +68,15 @@
               }
             },
             "color": {
-              "solid": {}
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#475569'"
+                    }
+                  }
+                }
+              }
             }
           }
         }
@@ -92,7 +108,15 @@
               }
             },
             "fontColor": {
-              "solid": {}
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0D9488'"
+                    }
+                  }
+                }
+              }
             }
           }
         }

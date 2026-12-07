@@ -3,9 +3,9 @@
   "name": "FooterGovernance",
   "position": {
     "x": 16,
-    "y": 680,
+    "y": 674,
     "z": 13000,
-    "height": 32,
+    "height": 46,
     "width": 1248
   },
   "visual": {
@@ -21,16 +21,16 @@
                     "value": "GOVERNANCE & METHODOLOGY NOTE: ",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "8.5pt",
-                      "color": "#475569"
+                      "fontSize": "9pt",
+                      "color": "#334155"
                     }
                   },
                   {
                     "value": "Statewide metrics reflect full cleaned population aggregates (N = 10,088,402). Model estimates are macroeconomic portfolio projections generated via Duan-smeared Gradient Boosted Trees (smearing factor = 1.0972) and do not constitute certified individual property appraisals. Exploratory sample analysis (N = 100,000) is isolated to Dashboard 2.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "8pt",
-                      "color": "#64748B"
+                      "fontSize": "9pt",
+                      "color": "#475569"
                     }
                   }
                 ]

@@ -3,9 +3,9 @@
   "name": "VisualContainer_14",
   "position": {
     "x": 16,
-    "y": 682,
+    "y": 676,
     "z": 14000,
-    "height": 30,
+    "height": 44,
     "width": 1248
   },
   "visual": {
@@ -21,8 +21,8 @@
                     "value": "NON-APPRAISAL & RESEARCH DISCLOSURE: Developed strictly for academic and macroeconomic portfolio analytics. Estimates DO NOT constitute a formal real estate appraisal under TREC, USPAP, or FIRREA guidelines. No legal or regulatory compliance certification is implied. Independent physical inspection and licensed appraisal are required for all mortgage and transaction decisions.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "7pt",
-                      "color": "#64748B"
+                      "fontSize": "9pt",
+                      "color": "#475569"
                     }
                   }
                 ]
